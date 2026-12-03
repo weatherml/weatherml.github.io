@@ -8,11 +8,37 @@ hide:
 
 # Downscaling
 
-<p class="page-meta" markdown="span">111 papers · page 1 of 4 · <a href="../../bib/downscaling.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">113 papers · page 1 of 4 · <a href="../../bib/downscaling.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges { #2611.40450 }
+
+    *Neelesh Rampal, José M. Gutiérrez, Jorge Baño-Medina, Maria Laura Bettolli, Antoine Doury et al.* · Nov 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2611.40450">The Coordinated Regional Climate Downscaling Experiment (CORDEX) has been instrumental in advancing regional climate modeling and in enabling the provision of high-resolution climate information for...</span><span class="abstract-full" id="full-2611.40450" hidden>The Coordinated Regional Climate Downscaling Experiment (CORDEX) has been instrumental in advancing regional climate modeling and in enabling the provision of high-resolution climate information for climate services worldwide. However, the high computational cost of regional climate models (RCMs) remains a significant barrier to producing large ensembles of continental-scale projections at fine spatial resolution. The computational barrier also hinders the ability of many regions (particularly across the Global South) to participate in these efforts. Over the past two decades, machine learning (ML) has emerged as a promising and computationally efficient alternative for climate downscaling, yet significant challenges remain in systematically assessing the performance, robustness and applicability of the diverse range of ML-based approaches across climatic regions. The current lack of coordination further hampers progress, and ultimately trust in the projection output, underscoring the need for improved standardization, benchmarking, and shared best practices. The CORDEX Task Force on Machine Learning was established to address these challenges by coordinating ML-based downscaling activities and ensuring alignment with other CORDEX activities. A key activity was CORDEX-ML-Bench, a lasting set of experiments, protocols, and datasets that supported an intercomparison of 40 models from over 20 institutions and yielded important findings on model comparison, extrapolation, and transferability. This paper presents the Task Force's outcomes: proposed terminology for a field with heterogeneous naming and framing, a mapping of the current landscape, and advances in benchmarking and evaluation. It also identifies open scientific challenges and future directions for a follow-up Task Team within CORDEX.</span> <span class="abstract-toggle" data-id="2611.40450">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.40450v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.40450v1) · [:material-content-copy: BibTeX](../../bibtex/2611.40450.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
+    { .paper-tags }
+
+-   #### Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions { #2611.37369 }
+
+    *Lewis Blunn, Alfie Bull Green, Tomas Wetherell, Ben Booth* · Nov 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2611.37369">High-resolution weather information is needed to understand local variations in hazards and impacts, but producing it with conventional numerical models is computationally expensive. Machine-learning...</span><span class="abstract-full" id="full-2611.37369" hidden>High-resolution weather information is needed to understand local variations in hazards and impacts, but producing it with conventional numerical models is computationally expensive. Machine-learning downscaling offers a faster alternative by learning to reconstruct fine-scale weather patterns from coarser model output. However, potential training datasets are available for only limited spatial domains, especially as we move to higher-resolution, urban-scale predictions, and it remains unclear whether the relationships they learn can be transferred reliably to locations with different land-surface and topographic characteristics. Here we show that a deep-learning model trained on only a few small areas can downscale near-surface air temperature from 2.2 km to 300 m resolution across previously unseen locations within the Paris region. Fine-scale temperature patterns associated with urban surfaces, water and terrain generalise rapidly, while overall performance stabilises after training on approximately five spatial patches and improves on the 2.2 km model by 5.6%. Successful transfer requires explicit high-resolution information about the land surface and the differences between coarse- and fine-resolution topography. The model generalises well to slopes outside its training range, but training solely on low-lying areas produces a warm bias over higher terrain, showing that representative elevation regimes remain necessary. These results identify the physical information and modest spatial diversity needed for transferable machine-learning downscaling, supporting its use to extend high-resolution weather information across regions where local training simulations are limited.</span> <span class="abstract-toggle" data-id="2611.37369">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.37369v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.37369v1) · [:material-content-copy: BibTeX](../../bibtex/2611.37369.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
+    { .paper-tags }
 
 -   #### Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling { #2611.27641 }
 
@@ -370,32 +396,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a> <a class="md-tag" href="/explore/?t=daily" data-tag="daily">Daily</a>
-    { .paper-tags }
-
--   #### CORDEX-ML-Bench: A Benchmark for Data-Driven Regional Climate Downscaling -Experiment Design and Overview { #2606.29172 }
-
-    *Neelesh Rampal, José González-Abad, Henry Addison, Jorge Baño-Medina, Maria Laura Bettolli et al.* · Jun 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2606.29172">Machine learning (ML) has emerged as a cost-effective approach to complement dynamical downscaling for producing high-resolution regional climate projections. However, the absence of standardised...</span><span class="abstract-full" id="full-2606.29172" hidden>Machine learning (ML) has emerged as a cost-effective approach to complement dynamical downscaling for producing high-resolution regional climate projections. However, the absence of standardised training and evaluation protocols, applied consistently across multiple domains, continues to hinder meaningful model intercomparison. We introduce CORDEX-ML-Bench, a benchmark aligned with CORDEX, which constitutes the first phase of a community initiative to advance data-driven downscaling toward operational readiness, and complement future dynamical downscaling efforts under CMIP7. The framework targets downscaled daily maximum temperature and precipitation to ~10 km resolution (20x increase) across three pilot regions; European Alps, New Zealand, and Southern Africa. Using a perfect-model experimental design, we evaluate 40 ML configurations developed independently, spanning traditional ML, convolutional U-Nets, vision transformers, graph neural networks, and generative models based on diffusion, flow matching, and generative adversarial networks. Models are trained under two experimental periods, an empirical-statistical downscaling pseudo-reality (historical period only) and Emulator (historical and future periods) -and are evaluated against a core set of metrics developed specifically for assessing downscaling skill. Generative models consistently outperform deterministic approaches for precipitation, better capturing fine-scale variability and extremes. For temperature, the generative advantage narrows and deterministic architectures remain competitive. Models trained solely on the historical period systematically underestimate future climate-change signals while those additionally trained on a future period perform better. These findings raise concerns about historically trained models widely used in an operational setting, underscoring the need for rigorous extrapolation testing.</span> <span class="abstract-toggle" data-id="2606.29172">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2606.29172v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2606.29172v1) · [:material-content-copy: BibTeX](../../bibtex/2606.29172.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=daily" data-tag="daily">Daily</a>
-    { .paper-tags }
-
--   #### Temporal Coverage over Density: Parsimonious Training-Set Design for ML Climate Downscaling { #2606.07898 }
-
-    *Karandeep Singh, Stefan Rahimi, Chad W. Thackeray, Stephen Cropper, Alex Hall* · Jun 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2606.07898">High-resolution regional climate simulations provide critical information for climate impacts assessments but remain computationally expensive, motivating the development of machine-learning...</span><span class="abstract-full" id="full-2606.07898" hidden>High-resolution regional climate simulations provide critical information for climate impacts assessments but remain computationally expensive, motivating the development of machine-learning downscalers and emulators. A key challenge is determining how limited high-resolution simulations should be distributed across a changing climate trajectory to capture both forced climate response and internal variability. Using the CESM2 Large Ensemble over the western United States, we compare three training-year selection strategies under fixed data budgets: a contiguous block of historical years, years drawn from both the beginning and end of the simulation period, and years distributed throughout the full climate trajectory. Including both historical and future years consistently outperforms training on historical years alone, demonstrating the importance of exposing downscaling models to climate states outside the historical record and highlighting limitations of stationarity assumptions common in statistical downscaling. Training on years distributed throughout the full climate trajectory performs best overall, indicating that broad sampling of internal variability provides additional information beyond exposure to the forced climate response alone. Models trained on temporally distributed subsets more successfully reproduce variability in unseen ensemble members while retaining strong performance across a wide range of climate diagnostics. Even when trained on only one-tenth of the available high-resolution years, temporally distributed models remain highly competitive with full-data training. These results suggest that, under fixed computational budgets, broad sampling of climate states is more valuable than temporal continuity when allocating scarce high-resolution simulations. The findings provide practical guidance for regional climate downscaling and large-ensemble projection workflows.</span> <span class="abstract-toggle" data-id="2606.07898">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2606.07898v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2606.07898v1) · [:material-content-copy: BibTeX](../../bibtex/2606.07898.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
     { .paper-tags }
 
 </div>

@@ -60,13 +60,23 @@ uv run python src/build_pages.py
 
 <!-- PAPERS_START -->
 
-## Papers (1682)
+## Papers (1704)
 
 Newest first.
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (401)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (411)</summary>
 
+- **Performance Evaluation of Machine Learning Methods for Forecasting the Daily Energy Yield of a Solar Power Plant Based on Meteorological Parameters** (Dec 2026) - [arXiv:2612.03398](https://arxiv.org/abs/2612.03398v1)
+- **Axolotl: Generation of Area Forecast Discussions From AI Weather Models** (Dec 2026) - [arXiv:2612.03043](https://arxiv.org/abs/2612.03043v1)
+- **Observation-space verification of AI weather models in JEDI** (Dec 2026) - [arXiv:2612.02723](https://arxiv.org/abs/2612.02723v1)
+- **A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences** (Dec 2026) - [arXiv:2612.00613](https://arxiv.org/abs/2612.00613v1)
+- **Language-model agents map and edit the weights of climate emulators** (Nov 2026) - [arXiv:2611.41428](https://arxiv.org/abs/2611.41428v1)
+- **Subseasonal Predictability and Atmospheric Dynamics of the 2025 Los Angeles Wildfires Revealed by Hybrid Machine-Learning Simulations** (Nov 2026) - [arXiv:2611.40166](https://arxiv.org/abs/2611.40166v1)
+- **AI Climate Emulators Reproduce Their Parents' Temperature Extremes but Lose Land Memory** (Nov 2026) - [arXiv:2611.40084](https://arxiv.org/abs/2611.40084v1)
+- **Enhancing Medium-range Global Weather Forecasting with Spherical Harmonic Test-Time Calibration** (Nov 2026) - [arXiv:2611.39581](https://arxiv.org/abs/2611.39581v1)
+- **Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models** (Nov 2026) - [arXiv:2611.38793](https://arxiv.org/abs/2611.38793v1)
+- **Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency** (Nov 2026) - [arXiv:2611.38495](https://arxiv.org/abs/2611.38495v1)
 - **Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments** (Nov 2026) - [arXiv:2611.31564](https://arxiv.org/abs/2611.31564v1)
 - **Stochastic climate emulation at reduced cost with ACE2.5-ERA5** (Nov 2026) - [arXiv:2611.28315](https://arxiv.org/abs/2611.28315v1)
 - **Adapting AI Weather Foundation Models to a Changing Climate** (Nov 2026) - [arXiv:2611.27605](https://arxiv.org/abs/2611.27605v1)
@@ -548,8 +558,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/nowcasting/">Nowcasting</a></b> (111)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/nowcasting/">Nowcasting</a></b> (113)</summary>
 
+- **Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model** (Dec 2026) - [arXiv:2612.02711](https://arxiv.org/abs/2612.02711v1)
+- **Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events** (Dec 2026) - [arXiv:2612.00839](https://arxiv.org/abs/2612.00839v1)
 - **AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting** (Nov 2026) - [arXiv:2611.34101](https://arxiv.org/abs/2611.34101v1)
 - **A plug-in energy-balance freezing module for transformer frost nowcasting without leaf-sensor inputs** (Nov 2026) - [arXiv:2611.20114](https://arxiv.org/abs/2611.20114v1)
 - **Discovering Equations for the Thermodynamics of South Asian Monsoon Precipitation** (Nov 2026) - [arXiv:2611.14401](https://arxiv.org/abs/2611.14401v1)
@@ -665,8 +677,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/downscaling/">Downscaling</a></b> (111)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/downscaling/">Downscaling</a></b> (113)</summary>
 
+- **Machine Learning for Climate Downscaling in CORDEX: Opportunities and Challenges** (Nov 2026) - [arXiv:2611.40450](https://arxiv.org/abs/2611.40450v1)
+- **Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions** (Nov 2026) - [arXiv:2611.37369](https://arxiv.org/abs/2611.37369v1)
 - **Beyond Resolution: Inference-Time Parameterized Temporal Consistency in Generative Regional Climate Downscaling** (Nov 2026) - [arXiv:2611.27641](https://arxiv.org/abs/2611.27641v1)
 - **A hybrid machine learning-analog framework for downscaling unprecedented climate extremes** (Nov 2026) - [arXiv:2611.15284](https://arxiv.org/abs/2611.15284v1)
 - **PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling** (Nov 2026) - [arXiv:2611.11318](https://arxiv.org/abs/2611.11318v1)
@@ -905,8 +919,13 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/climate-modeling/">Climate Modeling</a></b> (320)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/climate-modeling/">Climate Modeling</a></b> (325)</summary>
 
+- **Causal collapse in autoregressive AI emulators of the coupled Earth system** (Dec 2026) - [arXiv:2612.03601](https://arxiv.org/abs/2612.03601v1)
+- **Generative emulation of past and near-future climate variability** (Dec 2026) - [arXiv:2612.02227](https://arxiv.org/abs/2612.02227v1)
+- **A stage-by-stage checklist for responsible AI in weather and climate modelling** (Dec 2026) - [arXiv:2612.01953](https://arxiv.org/abs/2612.01953v1)
+- **VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble** (Nov 2026) - [arXiv:2611.41660](https://arxiv.org/abs/2611.41660v1)
+- **Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections** (Nov 2026) - [arXiv:2611.35198](https://arxiv.org/abs/2611.35198v1)
 - **A Comparison of Uncertainty in AI and Dynamical Climate Ensembles** (Nov 2026) - [arXiv:2611.31064](https://arxiv.org/abs/2611.31064v1)
 - **An exact and differentiable rewrite of a coupled weather and fire model** (Nov 2026) - [arXiv:2611.30866](https://arxiv.org/abs/2611.30866v1)
 - **ESM-Bench: A Benchmark for Evaluating Whether AI Agents Understand Earth System Model Physics and Code** (Nov 2026) - [arXiv:2611.28477](https://arxiv.org/abs/2611.28477v1)
@@ -1278,8 +1297,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/ocean-sea-ice/">Ocean & Sea Ice</a></b> (94)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/ocean-sea-ice/">Ocean & Sea Ice</a></b> (96)</summary>
 
+- **ENSO Simulation in a Coupled AI Climate Emulator** (Dec 2026) - [arXiv:2612.02784](https://arxiv.org/abs/2612.02784v1)
+- **Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations** (Nov 2026) - [arXiv:2611.35016](https://arxiv.org/abs/2611.35016v1)
 - **Improving Eddy Detection from Wide-Swath Altimetry with Multimodal Data-Driven Models** (Nov 2026) - [arXiv:2611.22601](https://arxiv.org/abs/2611.22601v1)
 - **DARWIN: a Geospatial Foundation Model for Marine Intelligence** (Nov 2026) - [arXiv:2611.22496](https://arxiv.org/abs/2611.22496v1)
 - **Data-driven Reconstruction of the Phase Dynamics for the El Niño-Southern Oscillation Reveals Seasonality and Statistical Synchronization with the Annual Cycle** (Nov 2026) - [arXiv:2611.14868](https://arxiv.org/abs/2611.14868v1)
@@ -1463,8 +1484,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/remote-sensing/">Remote Sensing</a></b> (113)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/remote-sensing/">Remote Sensing</a></b> (114)</summary>
 
+- **Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery** (Nov 2026) - [arXiv:2611.38037](https://arxiv.org/abs/2611.38037v1)
 - **Democratizing Cross-Project Knowledge for Transforming Water Governance and Climate Resilience: an Agentic AI Ecosystem** (Nov 2026) - [arXiv:2611.26398](https://arxiv.org/abs/2611.26398v1)
 - **GPROF V08: Improving Satellite Precipitation Estimates Across a Heterogeneous Constellation of Passive-Microwave Sensors** (Nov 2026) - [arXiv:2611.19978](https://arxiv.org/abs/2611.19978v1)
 - **Towards GPROF V08: A Machine-Learning Framework for Simulating Passive Microwave Observations of Precipitation** (Nov 2026) - [arXiv:2611.19966](https://arxiv.org/abs/2611.19966v1)

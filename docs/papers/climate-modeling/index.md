@@ -8,11 +8,70 @@ hide:
 
 # Climate Modeling
 
-<p class="page-meta" markdown="span">320 papers · page 1 of 11 · <a href="../../bib/climate-modeling.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">325 papers · page 1 of 11 · <a href="../../bib/climate-modeling.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Causal collapse in autoregressive AI emulators of the coupled Earth system { #2612.03601 }
+
+    *Elizabeth A. Barnes, Lucas Howard, Karen A. McKinnon* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.03601">While physics-based weather and climate models are composed of coupled Earth system components, AI emulators are trained on data from the coupled record, splitting out specific fields to train...</span><span class="abstract-full" id="full-2612.03601" hidden>While physics-based weather and climate models are composed of coupled Earth system components, AI emulators are trained on data from the coupled record, splitting out specific fields to train specific components and then potentially coupling them again. Crucially, an emulator of one component (e.g., the atmosphere) is trained on data already imprinted by the others (e.g., land, ocean, ice, etc.). We explore this in the two-component Lorenz-96 system, a system that is simple enough to compute the correct causal relationships exactly, but complex enough to exhibit coupling and chaotic behaviour. We show that the emulators trained on the coupled Lorenz-96 system are unable to learn the correct causal sensitivity between the different components, and that this causal collapse is expected and well-supported by the causal inference and machine learning literature. We identify two routes to this collapse. The first operates whenever one component can be largely recovered from the emulator's other inputs, and the second when a hidden part of one component covaries with another. We show that using a training record built with a purposefully non-physical forcing sequence removes the imprinting and restores the ability of the emulator to learn the true sensitivity. While we do not believe that causal collapse explains all of the problems encountered when building AI emulators of the Earth system, we do believe it is lurking in every emulator trained on Earth system data. It remains to be seen to what extent it outweighs the many other challenges that arise during model development and use.</span> <span class="abstract-toggle" data-id="2612.03601">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.03601v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.03601v1) · [:material-content-copy: BibTeX](../../bibtex/2612.03601.bib){ .bibtex-link }
+    { .paper-links }
+
+-   #### Generative emulation of past and near-future climate variability { #2612.02227 }
+
+    *Violette Launeau, Mathieu Vrac, Francesco Immorlano, Léo Lemordant, Stephan Mandt, Pierre Gentine* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.02227">Recent climate extremes have exceeded many historical observational records. Yet, estimating changes in those extremes with Earth System Models is limited by their biases and the cost of those...</span><span class="abstract-full" id="full-2612.02227" hidden>Recent climate extremes have exceeded many historical observational records. Yet, estimating changes in those extremes with Earth System Models is limited by their biases and the cost of those simulations, inherently limiting the sampling of the rarest extreme events. To address this gap, we train Genevra, a flow-matching generative model on an Earth System Model large ensemble to learn the joint distribution of monthly temperature and precipitation anomalies as a function of CO2 concentration, aerosols, and month, and fine-tune on reanalysis correcting both mean and rare-event statistics. On mean state, extreme-value statistics and temperature-precipitation dependence, the fine-tuned model performs on par with established statistical bias correction methods. Whereas these methods are limited to the number of realizations the Earth System Model provides, Genevra is able to achieve unprecedented sampling of past and future climate variability at the global scale, including the simulation of rare extreme events.</span> <span class="abstract-toggle" data-id="2612.02227">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.02227v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.02227v1) · [:material-content-copy: BibTeX](../../bibtex/2612.02227.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=monthly" data-tag="monthly">Monthly</a>
+    { .paper-tags }
+
+-   #### A stage-by-stage checklist for responsible AI in weather and climate modelling { #2612.01953 }
+
+    *Amirpasha Mozaffari, Filippo Dainelli, Marina Castaño, Lluís Palma, Alessio Melli et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.01953">As machine learning and artificial intelligence find their way into nearly every aspect of climate, weather, and Earth system modelling, it is worth analysing how our design decisions shape the...</span><span class="abstract-full" id="full-2612.01953" hidden>As machine learning and artificial intelligence find their way into nearly every aspect of climate, weather, and Earth system modelling, it is worth analysing how our design decisions shape the science, the computational resources required, and the communities affected by our models. A growing body of literature discusses the ethical, equitable, green, transparent, and trustworthy implementation of ML/AI in Earth and environmental sciences, yet translating these principles into day-to-day research practice remains a challenge. Here, we distill these discussions into a practical checklist that ML/AI and Earth science practitioners can use to assess their own applications across three dimensions of responsible AI: environmental sustainability, equity and fairness, and trustworthiness and transparency. For each question, we point to concrete examples and actionable suggestions from recent literature, in order to bridge the gap between aspirational principles and the decisions researchers face at every stage of the model development pipeline.</span> <span class="abstract-toggle" data-id="2612.01953">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.01953v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.01953v1) · [:material-content-copy: BibTeX](../../bibtex/2612.01953.bib){ .bibtex-link }
+    { .paper-links }
+
+-   #### VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble { #2611.41660 }
+
+    *Zhewen Hou, Chuang Wang* · Nov 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2611.41660">Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster preparedness in a changing climate. However, it remains challenging due to the chaotic nature of the...</span><span class="abstract-full" id="full-2611.41660" hidden>Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster preparedness in a changing climate. However, it remains challenging due to the chaotic nature of the atmosphere. Deterministic AI models suffer from oversmoothing and error accumulation, while generative models are too costly for optimization and inference. In this paper, we present VistaCast, a global forecasting model that couples a deterministic Spherical Fourier Neural Operator with a one-step generator to produce 44-day ensemble forecasts. With flow matching, our generator maps source noise to state-dependent forecast residuals in a single network evaluation, making it computationally tractable to finetune multi-member ensembles across long autoregressive trajectories using the continuous ranked probability score (CRPS). We initialize generation from a physics-informed source distribution that encodes the cross-variable spectral covariance, spatial error variance, and temporal correlation of forecast residuals. Extensive experiments on the ERA5 reanalysis dataset demonstrate that our model matches or exceeds the forecast skill of traditional numerical methods and leading data-driven models, with only a fraction of the training and inference cost. Ablation studies show that our ensemble finetuning over long rollouts improves accuracy and that our noise source design better preserves physical consistency.</span> <span class="abstract-toggle" data-id="2611.41660">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.41660v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.41660v1) · [:material-content-copy: BibTeX](../../bibtex/2611.41660.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=neural-operators" data-tag="neural-operators">Neural operators</a> <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
+    { .paper-tags }
+
+-   #### Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections { #2611.35198 }
+
+    *Shahine Bouabid, Pedram Hassanzadeh, Raffaele Ferrari* · Nov 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2611.35198">Earth System Model (ESM) simulations underpin future climate risk assessment, but available projections are limited to a few scenarios due to their computational cost, and they display known biases,...</span><span class="abstract-full" id="full-2611.35198" hidden>Earth System Model (ESM) simulations underpin future climate risk assessment, but available projections are limited to a few scenarios due to their computational cost, and they display known biases, particularly for precipitation extremes. ESM emulators offer inexpensive surrogates for rapidly exploring extremes in future climate scenarios, but they inherit biases from their parent ESM. Here, we show that fine-tuning an ESM emulator, trained on simulations of current and future climates, using historical data, not only corrects the biases for the current climate, but also for a much warmer climate. Because no observations of a warmer climate exist, the approach is first validated in a controlled experiment using high-resolution simulations as a proxy. Results show that fine-tuning corrects extreme precipitation biases over land, and this correction extrapolates successfully to out-of-distribution future warming scenarios. This encouraging result indicates that historical fine-tuning preserves the response of extreme precipitation to warming learned from the ESM. The tropical sensitivity of extreme precipitation is corrected, but its spatial pattern remains largely inherited from the ESM, highlighting the importance of selecting a credible ESM to train the emulator. The same recipe is then applied using observation-based historical data to project changes in extreme precipitation under future warming. With this approach, projected increases in the frequency of rare extreme precipitation events lie at the upper end of, or above, current projections. These results demonstrate that combining ESM simulations and observations within an emulator offers a new pathway to fast, observation-constrained projections of impact-relevant phenomena, with the potential to narrow projection uncertainties.</span> <span class="abstract-toggle" data-id="2611.35198">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.35198v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.35198v1) · [:material-content-copy: BibTeX](../../bibtex/2611.35198.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a>
+    { .paper-tags }
 
 -   #### A Comparison of Uncertainty in AI and Dynamical Climate Ensembles { #2611.31064 }
 
@@ -317,62 +376,6 @@ hide:
 
     <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
     { .paper-tags }
-
--   #### ClimateBench v2.0: Probabilistic Climate Model Benchmarking { #2610.04558 }
-
-    *Duncan Watson-Parris, Willa Tobin, Aytaç Paçal, Manuel Schlund, V. Balaji, Kevin Bowman et al.* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.04558">We present ClimateBench v2, a standardized protocol for evaluating climate models on diagnostics expected to be informative for their skill in projecting mid-century regional temperature and...</span><span class="abstract-full" id="full-2610.04558" hidden>We present ClimateBench v2, a standardized protocol for evaluating climate models on diagnostics expected to be informative for their skill in projecting mid-century regional temperature and precipitation changes. The protocol is designed to evaluate any physics-based, data-driven, or hybrid climate model on equal footing using a common set of observational and out-of-distribution tests. We define three tiers of evaluation. Tier I establishes physical credibility through entry-ticket tests of energy conservation, coupled (co-)variability, and basic forced responses. Tier II scores models against post-2015 observations of surface temperature, precipitation, radiative fluxes, sea ice, and key modes of variability using fair CRPS as the primary probabilistic score, complemented by distributional and ensemble-consistency diagnostics. Tier III tests out-of-distribution generalization through paleoclimate simulations spanning the Last Interglacial, Last Glacial Maximum, and Mid-Holocene, and through perfect-model experiments in which data-driven models must predict the future climate of existing Earth system models from historical data alone. We reserve all observational data after 2015 for testing, and submissions must include multiple ensemble members to enable probabilistic evaluation. This reservation exploits a new opportunity provided by the decade of observations accumulated since the end of the CMIP6 historical experiment, which constitutes an out-of-sample record of forced climate change (and internal variability) for the current generation of models, and we quantify, in an idealized setting, the information it carries about mid-century warming. We provide the evaluation code, observational reference datasets, and perfect-model training data as an open benchmark to drive measurable progress in climate projection across all modeling approaches.</span> <span class="abstract-toggle" data-id="2610.04558">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.04558v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.04558v1) · [:material-content-copy: BibTeX](../../bibtex/2610.04558.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
-    { .paper-tags }
-
--   #### AEGIS: Differentiable Mars Climate Model with Neural Closures { #2610.04081 }
-
-    *Sameera S Kashyap, Victor Cruz, Angel Yepez, Razvan Marinescu* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.04081">General circulation models (GCMs) are the primary tool for simulating planetary atmospheres. They play a vital role in understanding Mars's atmosphere, as forecasting its unique weather is...</span><span class="abstract-full" id="full-2610.04081" hidden>General circulation models (GCMs) are the primary tool for simulating planetary atmospheres. They play a vital role in understanding Mars's atmosphere, as forecasting its unique weather is mission-critical for operations such as entry, descent, and landing. Mars poses unusual challenges for these models, as observations are sparse compared to Earth. In addition, a thin \co{} atmosphere alongside a radiatively active dust cycle creates a volatile atmosphere with large diurnal temperature swings and no true terrestrial analog for validation. Existing Mars GCMs, including the LMD PCM, the NASA Ames Mars GCM, and PlanetWRF, are mature and physically detailed but are implemented in legacy Fortran with finite-difference or finite-volume solvers, and they do not expose gradients for calibration or machine learning. Here we present AEGIS, a modular differentiable Mars climate model that couples Mars's unique atmospheric physics to the Dinosaur dynamical core, with interfaces for neural closures. We showcase stable ten-Mars-year simulations that reproduce the seasonal \co{} cycle while conserving the total \co{} inventory, capture realistic large-scale surface-temperature structure, and produce surface pressure that follows Mars Orbiter Laser Altimeter (MOLA) topography. Gradients through coupled trajectories agree with finite differences and support physical calibration and neural training. We compare with conventional GCMs, highlighting the framework's computational efficiency and differentiability.</span> <span class="abstract-toggle" data-id="2610.04081">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.04081v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.04081v1) · [:material-content-copy: BibTeX](../../bibtex/2610.04081.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### S2S-JEPA: Predicting the Predictable at Subseasonal-to-Seasonal Timescales { #2610.03106 }
-
-    *Chenyu Dong, Gianmarco Mengaldo* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.03106">The subseasonal-to-seasonal (S2S) timescale, roughly from two weeks to two months ahead, is a critical forecast window for sectors such as agriculture, energy, and water management. Yet, it is widely...</span><span class="abstract-full" id="full-2610.03106" hidden>The subseasonal-to-seasonal (S2S) timescale, roughly from two weeks to two months ahead, is a critical forecast window for sectors such as agriculture, energy, and water management. Yet, it is widely known as the ‘predictability desert’. Recent AI weather models excel up to two weeks ahead but deteriorate beyond, largely because they are trained to predict fine-scale details that are neither predictable nor essential at S2S timescales. We argue that a more physically grounded objective is to forecast only the slowly varying components that remain predictable. Computer vision reached the same conclusion with the Joint-Embedding Predictive Architecture (JEPA), which predicts in latent space, discarding unpredictable details. In this work, we introduce S2S-JEPA, which brings the JEPA paradigm to S2S forecasting. It is tailored to this task through design elements from state-of-the-art AI weather models. S2S-JEPA achieves comparable skill to the gold-standard ECMWF physics-based ensemble and surpasses it on multiple metrics at weeks 5 to 6.</span> <span class="abstract-toggle" data-id="2610.03106">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.03106v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.03106v1) · [:material-content-copy: BibTeX](../../bibtex/2610.03106.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
-    { .paper-tags }
-
--   #### Safe Greenhouse Climate Control Using Lagrangian-Constrained PPO with Kolmogorov-Arnold Networks { #2609.34966 }
-
-    *Hangzun Liu, Yuling Fan, Fang Tian, Zhilong Bie, Zaiwen Feng, Yongliang Qiao* · Sep 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2609.34966">Greenhouse climate control balances economic return with maintaining temperature, humidity and CO2 within crop-adapted growth ranges. Conventional reinforcement learning (RL) greenhouse controllers...</span><span class="abstract-full" id="full-2609.34966" hidden>Greenhouse climate control balances economic return with maintaining temperature, humidity and CO2 within crop-adapted growth ranges. Conventional reinforcement learning (RL) greenhouse controllers use fixed reward penalties to limit climate constraint violations, yet such heuristic penalties cannot explicitly constrain long-term cumulative violations. Poorly tuned weights either lead to overly conservative policies and lower yields, or fail to suppress persistent climate deviations that harm photosynthesis and induce crop diseases. To address this issue, we formulate greenhouse climate regulation as a Constrained Markov Decision Process (CMDP) and use a Lagrangian safe RL framework RCPO-PPO to separate economic optimization and cumulative safety constraints, enabling adaptive penalty adjustment without manual tuning. To handle strong nonlinear, time-varying coupling between greenhouse microclimate and crop growth, Kolmogorov-Arnold Networks (KANs) replace Multi-Layer Perceptrons (MLPs) as policy and value approximators for improved nonlinear representation. Sinusoidal cyclic time features are embedded in observations to capture diurnal environmental periodicity. Simulations use a classic winter lettuce greenhouse model driven by 40-day real weather disturbances. Compared with vanilla penalty-based PPO, our method cuts cumulative climate violations by 18.65% and raises lettuce economic profit by 2.91%, keeping violations stable near the safety threshold. This decoupled CMDP optimization with KAN-based policy representation mitigates long-term climate risks and boosts planting profits, offering a constraint-aware control strategy for precision greenhouse cultivation.</span> <span class="abstract-toggle" data-id="2609.34966">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2609.34966v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2609.34966v1) · [:material-content-copy: BibTeX](../../bibtex/2609.34966.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### Learning Hierarchical Causal Representations of the Effects of Forcings on Temperature in Climate Models { #2609.30995 }
-
-    *Shan Zhao, Ilija Trajkovic, Julia Kaltenborn, Yaniv Gurwicz, Peer Nowack, David Rolnick et al.* · Sep 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2609.30995">Machine learning (ML) emulators provide a fast and cost-effective method to simulate climate change scenarios after being trained on Earth System Models projections. However, the black-box nature of...</span><span class="abstract-full" id="full-2609.30995" hidden>Machine learning (ML) emulators provide a fast and cost-effective method to simulate climate change scenarios after being trained on Earth System Models projections. However, the black-box nature of those data-driven approaches limit the usability and trustworthiness of their outputs and in particular their use as causal attribution tools. Here, we develop a hierarchical causal representation learning framework applied to sea surface temperature fields from a state-of-the-art global climate model. As a key advance over previous work, our framework explicitly models both atmospheric dynamical interactions arising from internal climate variability and forced responses due to changes in atmospheric greenhouse gas and aerosol concentrations. When trained on future climate change scenarios, our method accurately predicts the long-term global mean and regional temperature evolution and shows physically realistic responses to perturbations in greenhouse gas and aerosol concentrations when evaluated on unseen scenarios. Our results underline the potential of causal representation learning frameworks for advancing climate model emulation.</span> <span class="abstract-toggle" data-id="2609.30995">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2609.30995v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2609.30995v1) · [:material-content-copy: BibTeX](../../bibtex/2609.30995.bib){ .bibtex-link }
-    { .paper-links }
 
 </div>
 

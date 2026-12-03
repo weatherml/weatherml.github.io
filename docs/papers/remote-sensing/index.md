@@ -8,11 +8,24 @@ hide:
 
 # Remote Sensing
 
-<p class="page-meta" markdown="span">113 papers · page 1 of 4 · <a href="../../bib/remote-sensing.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">114 papers · page 1 of 4 · <a href="../../bib/remote-sensing.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery { #2611.38037 }
+
+    *Ipshita Ahmed Moon, Jack Barbieri, Alfred Kalyanapu, Susmit Shannigrahi* · Nov 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2611.38037">Flood detection systems typically treat hydrometers, rainfall sensors, cameras, and satellite imagery as separate streams, which delays alerts and destabilizes stage transitions whenever a single...</span><span class="abstract-full" id="full-2611.38037" hidden>Flood detection systems typically treat hydrometers, rainfall sensors, cameras, and satellite imagery as separate streams, which delays alerts and destabilizes stage transitions whenever a single sensor is noisy or unavailable. This work presents a multimodal forecasting framework fusing all four modalities into one temporal model, converting camera and satellite imagery into continuous depth signals learned alongside physical sensor readings. Unlike formulations that classify the current flood stage from concurrent readings, the system forecasts the stage several steps ahead from only past observations, removing the circularity between what the model observes and what it predicts. Six architectures (LSTM, GRU, TCN, Transformer, Random Forest, XGBoost) are compared under identical conditions across three forecast horizons, with early- and late-fusion variants and five-seed statistical testing throughout. Multimodal fusion significantly outperforms the best single-sensor baseline at short and medium horizons, though this advantage does not hold at every horizon, a finding reported directly rather than hidden behind a best-case result. A lightweight, rule-based reasoning layer requiring no training data reduces stage oscillations by 25% while improving macro F1, evaluated directly against real field data from a flood-prone site, not simulation alone. That evaluation surfaces a specific limitation: tree-based architectures, despite strong aggregate accuracy, fail to detect severe flood events at longer horizons, a blind spot invisible in the aggregate score but confirmed on genuine field measurements. A robustness evaluation shows the system tolerates missing readings far better than corrupted ones. These results demonstrate a forecasting system tested under realistic, imperfect conditions, not idealized simulation alone.</span> <span class="abstract-toggle" data-id="2611.38037">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.38037v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.38037v1) · [:material-content-copy: BibTeX](../../bibtex/2611.38037.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=recurrent-networks" data-tag="recurrent-networks">Recurrent networks</a> <a class="md-tag" href="/explore/?t=classical-ml" data-tag="classical-ml">Classical ML</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a>
+    { .paper-tags }
 
 -   #### Democratizing Cross-Project Knowledge for Transforming Water Governance and Climate Resilience: an Agentic AI Ecosystem { #2611.26398 }
 
@@ -380,19 +393,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=graph-neural-networks" data-tag="graph-neural-networks">Graph neural networks</a> <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a>
-    { .paper-tags }
-
--   #### GlacierCastAI: Predicting Glacier Retreat from Multi-Modal Satellite Imagery and Climate Signals { #2607.04117 }
-
-    *Arunkumar Ramachandran* · Jul 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2607.04117">ERA5 seasonal climate variables contain predictive information about future glacier retreat beyond what satellite imagery alone provides, yet existing deep learning methods focus on mapping current...</span><span class="abstract-full" id="full-2607.04117" hidden>ERA5 seasonal climate variables contain predictive information about future glacier retreat beyond what satellite imagery alone provides, yet existing deep learning methods focus on mapping current boundaries rather than forecasting future ones. This paper presents GlacierCastAI, which reframes glacier boundary prediction as a multi-modal spatiotemporal forecasting problem, fusing multi-temporal Landsat imagery with ERA5 reanalysis climate variables and Copernicus DEM terrain features to forecast glacier boundaries across five glaciers spanning four climate regimes. The architecture couples a ResNet50 spatial encoder with a ConvLSTM temporal model and a cross-attention climate fusion module. Because forecasting is inherently more uncertain than mapping current boundaries, the reported IoU values (0.320-0.337) are not directly comparable to state-of-the-art mapping models. Comparisons are against traditional baselines and experimental conditions. Through a pre-registered ablation study, adding ERA5 climate signals improves image-only IoU from 0.326 to 0.337 (+3.4%), suggesting that atmospheric forcing carries predictive information beyond imagery alone. All deep learning models substantially outperform persistence and linear trend baselines (IoU 0.160 and 0.169 respectively), with improvements of 89-99% relative IoU. A lightweight climate-only MLP baseline (661K parameters) achieves an IoU of 0.320 (98% of image-only performance) using 85x fewer parameters, suggesting that ERA5 variables encode substantial predictive signal independently of satellite imagery. SHAP attribution analysis suggests that spring solar radiation (MAM) is the dominant climate driver, consistent with the known role of spring insolation in setting melt season trajectories.</span> <span class="abstract-toggle" data-id="2607.04117">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2607.04117v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2607.04117v1) · [:material-content-copy: BibTeX](../../bibtex/2607.04117.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=recurrent-networks" data-tag="recurrent-networks">Recurrent networks</a>
     { .paper-tags }
 
 </div>

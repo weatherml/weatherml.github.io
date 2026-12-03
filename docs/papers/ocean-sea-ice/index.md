@@ -8,11 +8,37 @@ hide:
 
 # Ocean & Sea Ice
 
-<p class="page-meta" markdown="span">94 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">96 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### ENSO Simulation in a Coupled AI Climate Emulator { #2612.02784 }
+
+    *Gerardo A. Rivera Tello, Jake W. Casselman, Christina Karamperidou* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.02784">Coupled climate emulators based on artificial intelligence simulate centuries of climate at a fraction of the cost of their training models. Their evaluation has focused on El Niño-Southern...</span><span class="abstract-full" id="full-2612.02784" hidden>Coupled climate emulators based on artificial intelligence simulate centuries of climate at a fraction of the cost of their training models. Their evaluation has focused on El Niño-Southern Oscillation (ENSO) statistics, and whether they reproduce the processes that generate it remains largely untested. We evaluate ENSO in five 500-yr control simulations of SamudrACE against its training model GFDL-CM4, reanalyses, and 37 CMIP6 models. We examine its feedbacks, recharge oscillator dynamics, and heat budget together with its statistics and teleconnections. SamudrACE largely inherits the tropical Pacific mean state, the ENSO feedbacks, and the recharge oscillator period of GFDL-CM4. It also retains the frequency of eastern Pacific and coastal El Niño events and the relationship between ENSO amplitude and the zonal sea surface temperature gradient. Its main departure is a weaker stochastic forcing, consistent with its lower ENSO amplitude and the near absence of very strong events. This weaker ENSO is more regular, with most of its variability near 3 years and El Niño events that tend to recur at that interval, consistent with locking to a subharmonic of the annual cycle. Such a regular oscillation affects predictability, with a decrease in the autocorrelation of Niño-3.4 anomalies across boreal spring about twice as large as in its training model. With weaker warm anomalies in the eastern Pacific, the tropical rainfall response is displaced westward, while boreal winter teleconnections are otherwise retained. These results suggest that although coupled emulators can reproduce ENSO statistics, some of the processes that generate it may need improvement.</span> <span class="abstract-toggle" data-id="2612.02784">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.02784v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.02784v1) · [:material-content-copy: BibTeX](../../bibtex/2612.02784.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
+    { .paper-tags }
+
+-   #### Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations { #2611.35016 }
+
+    *Mingqiang Wang, Xiubao Yi, Yanhai Gan, Feng Gao, Junyu Dong* · Nov 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2611.35016">Accurate short-term forecasts of Arctic sea ice and upper-ocean conditions are essential for polar navigation and offshore operations. Most data-driven forecasting models are initialized from gridded...</span><span class="abstract-full" id="full-2611.35016" hidden>Accurate short-term forecasts of Arctic sea ice and upper-ocean conditions are essential for polar navigation and offshore operations. Most data-driven forecasting models are initialized from gridded reanalysis or retrieval products, which constrains initialization timeliness and decouples observation processing from forecast objectives. We propose Arctic E2E, an end-to-end framework that forecasts Arctic sea-ice and upper-ocean states directly from heterogeneous observations. From seven days of gridded AMSR and SSMIS brightness temperatures and sparse in situ temperature-salinity profiles, a density-aware observation encoder reconstructs historical physical states, a Swin Transformer-based processor predicts the following seven days in a single pass, and two parallel decoders perform multiscale grid refinement and coordinate-conditioned point prediction. The model jointly forecasts sea-ice concentration (SIC), sea-ice thickness (SIT), and potential temperature and salinity at ten levels in the upper 0-40m on a 12km grid, and supports coordinate-conditioned temperature and salinity queries within the modeled upper ocean. Staged pretraining followed by joint optimization allows forecast errors to update the observation encoder. Training uses GLORYS12 reanalysis for processor pretraining, gridded supervision, and profile augmentation, whereas inference initializes forecasts solely from historical satellite brightness temperatures and available in situ profiles without a gridded reanalysis initial state. Across 961 validation initializations from 2023 to 2025, Arctic E2E achieves the lowest errors in six of eight metrics against six observation-to-forecast baselines, reducing seven-day window-pooled SIC and SIT root-mean-square error (RMSE) by 32.0% and 22.3%, respectively, relative to the best baseline for each metric.</span> <span class="abstract-toggle" data-id="2611.35016">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.35016v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.35016v1) · [:material-content-copy: BibTeX](../../bibtex/2611.35016.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=station-point" data-tag="station-point">Station / point</a>
+    { .paper-tags }
 
 -   #### Improving Eddy Detection from Wide-Swath Altimetry with Multimodal Data-Driven Models { #2611.22601 }
 
@@ -362,32 +388,6 @@ hide:
 
     [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.03292v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.03292v1) · [:material-content-copy: BibTeX](../../bibtex/2604.03292.bib){ .bibtex-link }
     { .paper-links }
-
--   #### High-resolution probabilistic estimation of three-dimensional regional ocean dynamics from sparse surface observations { #2604.02850 }
-
-    *Niloofar Asefi, Tianning Wu, Ruoying He, Ashesh Chattopadhyay* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.02850">The ocean interior regulates Earth's climate but remains sparsely observed due to limited in situ measurements, while satellite observations are restricted to the surface. We present a depth-aware...</span><span class="abstract-full" id="full-2604.02850" hidden>The ocean interior regulates Earth's climate but remains sparsely observed due to limited in situ measurements, while satellite observations are restricted to the surface. We present a depth-aware generative framework for reconstructing high-resolution three-dimensional ocean states from extremely sparse surface data. Our approach employs a conditional denoising diffusion probabilistic model (DDPM) trained on sea surface height and temperature observations with up to 99.9 percent sparsity, without reliance on a background dynamical model. By incorporating continuous depth embeddings, the model learns a unified vertical representation of the ocean states and generalizes to previously unseen depths. Applied to the Gulf of Mexico, the framework accurately reconstructs subsurface temperature, salinity, and velocity fields across multiple depths. Evaluations using statistical metrics, spectral analysis, and heat transport diagnostics demonstrate recovery of both large-scale circulation and multiscale variability. These results establish generative diffusion models as a scalable approach for probabilistic ocean reconstruction in data-limited regimes, with implications for climate monitoring and forecasting.</span> <span class="abstract-toggle" data-id="2604.02850">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.02850v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.02850v1) · [:material-content-copy: BibTeX](../../bibtex/2604.02850.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
-    { .paper-tags }
-
--   #### CNN-based forecasting of early winter NAO using sea surface temperature { #2603.16312 }
-
-    *Elena Provenzano, Guillaume Gastineau, Carlos Mejia, Didier Swingedouw, Sylvie Thiria* · Mar 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2603.16312">The North Atlantic Oscillation (NAO) is the dominant mode of atmospheric variability over the North Atlantic sector, influencing temperature and precipitation across Europe. While the NAO's impact on...</span><span class="abstract-full" id="full-2603.16312" hidden>The North Atlantic Oscillation (NAO) is the dominant mode of atmospheric variability over the North Atlantic sector, influencing temperature and precipitation across Europe. While the NAO's impact on North Atlantic sea surface temperatures (SSTs) is well understood, the NAO can also be driven by SST anomalies. However, this NAO response to SST anomalies is believed to be weak and nonlinear. Former studies highlight that during early winter (November-December), El Nino Southern Oscillation (ENSO) events modulate the NAO, with El Nino (La Nina) events being linked to positive (negative) NAO phases, and an opposite effect observed in late winter (January-February). Indian Ocean SSTs and the North Atlantic Horseshoe SST anomaly have also been suggested as contributors to early winter NAO variability. However, climate models often struggle to capture these SST-NAO teleconnections, particularly in early winter. To address this, a statistical framework based on convolutional neural networks (CNNs) is developed to predict the early winter NAO using observed SST fields one-, two-, and three-month before. A linear model serves as a benchmark, and both models are trained on ERA5 reanalysis data from 1940 to 2023. A sensitivity analysis is used to interpret the CNN's decision-making process, revealing that it focuses on regions such as the tropical Pacific and North Atlantic, confirming results from previous works. The CNN outperforms the linear model, highlighting the value of capturing nonlinear SST-NAO relationships. Prediction skill appears to be linked to ENSO, with strong ENSO events associated with greater skill in forecasting the NAO than neutral events. These findings underscore the potential of deep learning to build medium-range NAO prediction.</span> <span class="abstract-toggle" data-id="2603.16312">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2603.16312v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2603.16312v1) · [:material-content-copy: BibTeX](../../bibtex/2603.16312.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
-    { .paper-tags }
 
 </div>
 
