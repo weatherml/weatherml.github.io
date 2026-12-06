@@ -8,11 +8,21 @@ hide:
 
 # Ocean & Sea Ice
 
-<p class="page-meta" markdown="span">96 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">97 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI { #2612.04572 }
+
+    *Are Frode Kvanum, Malte Müller, Cyril Palerme, Matteo Crespin Jouan, Thomas Lavergne* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.04572">Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations....</span><span class="abstract-full" id="full-2612.04572" hidden>Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching support for Arctic science, including sea-ice decline, ecosystem vulnerability, climate response and human activities. Despite the length of current records, they are limited to coarse spatial resolutions, and our ability to investigate fine-scale variability from passive-microwave observations has only been possible since 2002.   Here we use conditional generative machine learning to overcome the resolution limitations of historical satellite observations by reconstructing high-resolution, AMSR-like multi-frequency brightness temperatures from historical SSM/I observations. Our model skillfully reproduces fine-scale spatial structure from modern satellite observations, and represents uncertainty through an ensemble of plausible high-resolution realizations. Our high-resolution reconstruction exhibits smaller sea-ice extent than existing records, which has implications for climate data records.   Our new satellite downscaling framework extends modern passive-microwave capabilities back to 1987, establishing a consistent high-resolution satellite record that spans more than three decades and provides spatial scales that were previously inaccessible in historical observations. Through this work, we provide a prospective path to recover previously inaccessible spatial scales from historical satellite records using modern satellite improvements with generative machine learning.</span> <span class="abstract-toggle" data-id="2612.04572">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.04572v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.04572v1) · [:material-content-copy: BibTeX](../../bibtex/2612.04572.bib){ .bibtex-link }
+    { .paper-links }
 
 -   #### ENSO Simulation in a Coupled AI Climate Emulator { #2612.02784 }
 
@@ -378,16 +388,6 @@ hide:
 
     <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
     { .paper-tags }
-
--   #### Impact of geophysical fields on Deep Learning-based Lagrangian drift simulations { #2604.03292 }
-
-    *Daria Botvynko, Carlos Granero-Belinchon, Simon Van Gennip, Abdesslam Benzinou, Ronan Fablet* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.03292">We assess the influence of different Eulerian geophysical input fields on Lagrangian drift simulations using DriftNet, a learning-based method designed to simulate Lagrangian drift on the sea...</span><span class="abstract-full" id="full-2604.03292" hidden>We assess the influence of different Eulerian geophysical input fields on Lagrangian drift simulations using DriftNet, a learning-based method designed to simulate Lagrangian drift on the sea surface. Two experiments are conducted: a fully numerical experiment (Benchmark B1) and a real-world drifters-based experiment (Benchmark B2). Both experiments are performed in two regions with different ocean dynamics: North East Pacific and Gulf Stream regions. The performance of DrifNet is evaluated with three different metrics: separation distance between simulated and ground-truth trajectories, the normalized cumulative Lagrangian separation and the autocorrelation of Lagrangian velocities. In both regions, results from B1 show that combining assimilated sea surface currents (SSC) with fully observed sea surface height (SSH) leads to greatest improvement in trajectory simulation. This configuration reduces separation distance by over 50% and significantly decreases normalized cumulative Lagrangian separation and metrics related to velocities autocorrelation functions compared to the baseline using SSC alone. On the other hand, the inclusion of sea surface temperature (SST) either alone or in combination with SSC generally degrades performance. In B2, using satellite-derived SSH, Ekman and winds velocities improves surface drifters trajectories simulation, particularly in the North East Pacific. While the satellite-derived SST in combination with reanalysis-based SSC configuration leads to better trajectories simulation in the Gulf Stream. Overall, we highlight the added value of combining multiple geophysical fields to improve Lagrangian drift simulation on both numerical and real-world experiments.</span> <span class="abstract-toggle" data-id="2604.03292">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.03292v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.03292v1) · [:material-content-copy: BibTeX](../../bibtex/2604.03292.bib){ .bibtex-link }
-    { .paper-links }
 
 </div>
 

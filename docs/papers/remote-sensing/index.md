@@ -8,11 +8,24 @@ hide:
 
 # Remote Sensing
 
-<p class="page-meta" markdown="span">114 papers · page 1 of 4 · <a href="../../bib/remote-sensing.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">115 papers · page 1 of 4 · <a href="../../bib/remote-sensing.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors { #2612.05495 }
+
+    *Simone Raciti, Michele Martinazzo, Giovanni De Cillis, Alberto Ortolani, Cristina Sgattoni et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.05495">Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a...</span><span class="abstract-full" id="full-2612.05495" hidden>Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a deep-learning emulator of Radiative Transfer Model (RTM) that encodes the atmospheric state into a physically consistent latent representation, built by combining an MLP and an LSTM, from which the radiance spectrum is generated. The MLP encodes the surface variables and initialises an LSTM, which then processes the vertical profiles. A cross-attention mechanism finally links this latent representation with the spectral channels. The loss function is augmented with a Spectral Angle Mapper (SAM) term that constrains spectral shape, which we show to be instrumental in high-dimensional spectral spaces. We test IRRADIA on all-sky top-of-atmosphere radiances over 100--1\,600~$\mathrm{cm^{-1}}$ (4\,167 channels) simulated by RTM $σ$-FORUM, in the context of ESA's FORUM mission. The SAM term roughly halves the error spread in every band; 90% of test errors fall within instrument noise, and a full spectrum takes $\approx 0.3$~ms. Attention proves essential for reproducing the reference Jacobians, which emerge without explicit supervision. The design transfers directly to other hyperspectral infrared sounders. fammi testo da copiare ed incollare, non codice.</span> <span class="abstract-toggle" data-id="2612.05495">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.05495v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.05495v1) · [:material-content-copy: BibTeX](../../bibtex/2612.05495.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=recurrent-networks" data-tag="recurrent-networks">Recurrent networks</a>
+    { .paper-tags }
 
 -   #### Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery { #2611.38037 }
 
@@ -380,19 +393,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a>
-    { .paper-tags }
-
--   #### OCELOT: Direct Atmospheric Forecasting from Heterogeneous Earth Observations Using a Graph-Transformer Hybrid Model { #2607.14196 }
-
-    *Azadeh Gholoubi, Ronald McLaren, Mu-Chieh Ko, Xin Jin, Nicholas Esposito, Andrew Collard et al.* · Jul 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2607.14196">This study presents OCELOT (Observation-Centric Estimation and Learning for Outlook Trajectories), a global machine-learning forecasting system that predicts future Earth observations directly from...</span><span class="abstract-full" id="full-2607.14196" hidden>This study presents OCELOT (Observation-Centric Estimation and Learning for Outlook Trajectories), a global machine-learning forecasting system that predicts future Earth observations directly from heterogeneous satellite and in-situ measurements. Unlike data-driven weather models trained on gridded reanalysis states, OCELOT operates natively in observation space, preserving instrument-specific sampling, viewing geometry, and measurement characteristics. The system combines per-instrument graph-attention encoders, a shared spherical icosahedral latent mesh, a hybrid sliding-window Transformer/spatial graph neural network processor, and metadata-conditioned decoders to produce forecasts up to 12 h ahead. OCELOT is trained on observations for the years 2015 through 2023, validated on the year 2024, and evaluated out of sample on 2025 observations across satellite radiances, radiosondes, aircraft, and surface networks. In the 2025 evaluation, OCELOT produces spatially coherent +12 h forecasts across independent observing systems: microwave temperature-sounding channels show RMSE values of 1.24-1.87 K, while the more surface- and cloud-sensitive AVHRR infrared window channel shows a higher RMSE of 3.95 K. Vertical profile diagnostics show physically consistent radiosonde and aircraft temperature structure. Surface forecasts remain stable through 12 h, with 2-m air-temperature RMSE increasing from about 3.2 K at +3 h to about 3.6 K at +12 h. In paired observation-space comparisons, OCELOT remains less accurate than operational GFS but substantially outperforms persistence at longer lead times for 2-m temperature and 10-m wind components. These results demonstrate that observation-space forecasting can recover large-scale atmospheric structure and provide meaningful short-range skill without reanalysis supervision.</span> <span class="abstract-toggle" data-id="2607.14196">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2607.14196v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2607.14196v1) · [:material-content-copy: BibTeX](../../bibtex/2607.14196.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=graph-neural-networks" data-tag="graph-neural-networks">Graph neural networks</a> <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a>
     { .paper-tags }
 
 </div>

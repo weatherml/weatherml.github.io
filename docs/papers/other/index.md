@@ -8,11 +8,37 @@ hide:
 
 # Other
 
-<p class="page-meta" markdown="span">231 papers · page 1 of 8 · <a href="../../bib/other.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">233 papers · page 1 of 8 · <a href="../../bib/other.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage { #2612.06178 }
+
+    *Bo Li, Junwei Ma, Samuel Brody, Xiangpeng Li, Ali Mostafavi* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06178">Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information...</span><span class="abstract-full" id="full-2612.06178" hidden>Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unavailable at regional scale, while data-driven models may learn event-specific patterns from limited, heterogeneous observations. Moreover, spatial priorities are typically derived from absolute damage estimates without optimizing severity ranking. We develop Wind2Damage, a lightweight physics informed dual task framework for pre landfall damage prediction. It integrates a shared wind-damage physics backbone with two task specific heads: absolute damage estimation head through residual learning and relative severity ranking head through pairwise optimization. Developed using three historical hurricanes and evaluated on Hurricane Ida, the absolute head reduced deviance by 14.1 to 27.7% relative to baseline models. The ranking head improved performance by 33.1 to 79.4% over four baseline models and identified the highest-priority 10% of cells, covering 42.7% of the severely damaged buildings. These complementary outputs can inform early damage assessment planning and targeted spatial deployment.</span> <span class="abstract-toggle" data-id="2612.06178">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06178v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06178v1) · [:material-content-copy: BibTeX](../../bibtex/2612.06178.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a> <a class="md-tag" href="/explore/?t=tropical-cyclones" data-tag="tropical-cyclones">Tropical cyclones</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
+    { .paper-tags }
+
+-   #### ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset { #2612.04939 }
+
+    *Joseph Ko, Hariprasath Govindarajan, Fredrik Lindsten, Vanessa Przybylo, Kara Sulia et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.04939">Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measurements have been collected...</span><span class="abstract-full" id="full-2612.04939" hidden>Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measurements have been collected during numerous airborne field campaigns, datasets from different instruments and campaigns often remain fragmented, limiting systematic multi-campaign analyses. We present a harmonized, multi-campaign dataset that integrates ice crystal imagery from Cloud Particle Imagers (CPI) with co-located thermodynamic measurements. The dataset covers 15 airborne campaigns with thermodynamics measurements, 12 of which include Cloud Particle Imager (CPI) imagery (approximately 3.2 million images). Each image is joined with available co-located environmental and auxiliary measurements. In addition, we provide 384-dimensional and 64-dimensional embeddings of each CPI image learned using self-supervised learning. The final curated dataset contains approximately 1.8 million complete records from 11 CPI campaigns, each paired with five core thermodynamic variables: air temperature, static pressure, water vapor mixing ratio, supersaturation with respect to ice, and supersaturation with respect to liquid water. This synchronized dataset supports holistic investigations of ice microphysical processes across diverse atmospheric conditions and the development of data-driven, microphysical models.</span> <span class="abstract-toggle" data-id="2612.04939">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.04939v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.04939v1) · [:material-content-copy: BibTeX](../../bibtex/2612.04939.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=benchmarks-datasets" data-tag="benchmarks-datasets">Benchmarks & datasets</a>
+    { .paper-tags }
 
 -   #### Investigating the efficacy of vortex beam speckle patterns for the recognition of atmospheric turbulence and fractional topological charge with a deep learning model { #2611.34573 }
 
@@ -361,32 +387,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a>
-    { .paper-tags }
-
--   #### Beyond the Doppler Dilemma: Improved Fast Weather Radar Unambiguous Doppler Velocity Spectrum Reconstruction from Sparse Aperiodic Sweeps { #2610.09172 }
-
-    *Tworit Dash, S. A. K. Syed Mohamed, Oleg Krasnov, Alexander Yarovoy* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.09172">The problem of fast Doppler counter-aliasing for short-dwell weather-radar measurements is addressed. The proposed approach realizes a log-periodic slow-time design by changing only the waiting time...</span><span class="abstract-full" id="full-2610.09172" hidden>The problem of fast Doppler counter-aliasing for short-dwell weather-radar measurements is addressed. The proposed approach realizes a log-periodic slow-time design by changing only the waiting time between otherwise unchanged frequency-modulated continuous-wave (FMCW) chirps. The fast-time waveform, bandwidth, and range-processing chain are preserved while the acquisition changes the Doppler ambiguity structure. We formulate a novel moment-space ambiguity function for distributed weather spectra. It measures statistical ambiguity jointly in mean Doppler velocity and spectral width and expresses the competing sidelobes through their expected relative likelihood. A complex Gaussian process (CGP) maximum-likelihood estimator reconstructs the spectrum from the measured aperiodic samples. A deterministic basin-selection and optimization strategy accelerates the same CGP likelihood without defining a different statistical estimator. Real precipitation measurements establish central-branch stability over an extended search domain. Using 64 slow-time sweeps, we compare three acquisitions and their associated estimators. Periodic data are processed by the discrete Fourier transform (DFT) and parametric spectral estimation (PSE), log-periodic data by the nonuniform discrete Fourier transform (NUDFT) and CGP, and staggered data by velocity-difference and CGP estimators. The differences become more pronounced when the dwell is reduced to 32 sweeps. The results show that aperiodic time sampling enables extended-domain branch identification without degrading spectral-width estimation.</span> <span class="abstract-toggle" data-id="2610.09172">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.09172v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.09172v1) · [:material-content-copy: BibTeX](../../bibtex/2610.09172.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=classical-ml" data-tag="classical-ml">Classical ML</a>
-    { .paper-tags }
-
--   #### AI Emulation of Stochastic Sudden Stratospheric Warming with Interpretable Latent Structure { #2610.02069 }
-
-    *C. Daniel Boscu, Daniel Hernandez, Fabio Alvarez Ventura, Justin Finkel, Ashesh Chattopadhyay et al.* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.02069">Rare weather regime transitions pose a challenge for data-driven modeling due to class imbalance. In this study, we develop a probabilistic deep learning emulator for a prototypical system with...</span><span class="abstract-full" id="full-2610.02069" hidden>Rare weather regime transitions pose a challenge for data-driven modeling due to class imbalance. In this study, we develop a probabilistic deep learning emulator for a prototypical system with regime transitions, the stochastic Holton--Mass model of stratospheric variability, and analyze the structure of its learned latent space. The Holton--Mass model exhibits two metastable regimes, a strong and a weak polar vortex, maintained by nonlinear wave--mean flow interactions, with weak stochastic forcing intermittently triggering rare transitions between these regimes that qualitatively represent SSW events. We employ a ResNet-inspired Conditional Variational Autoencoder with six-layer encoder and decoder layers and explicit current-state conditioning to model the distribution of the system's state at the next time step (one day). The emulator accurately reproduces short-term dynamics, steady-state probability distributions, regime persistence statistics, rare transition rates, the transition committor function, and the transition expected lead time of the physical model. Beyond emulation fidelity, we interrogate the learned latent representation to understand how the model internalizes the underlying metastable structure of the dynamics. Principal Component Analysis of the 32-dimensional latent space reveals a clear and unsupervised separation into four physically interpretable clusters corresponding to strong versus weak vortex regimes and stable versus transition-prone configurations. Such emergent regime separation in latent space is hard to identify for deep generative models applied to high-dimensional stochastic systems. Our results show that carefully designed probabilistic emulators can uncover physically meaningful manifolds governing extreme-event dynamics, potentially aiding the development of improved operational advanced warning systems.</span> <span class="abstract-toggle" data-id="2610.02069">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.02069v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.02069v1) · [:material-content-copy: BibTeX](../../bibtex/2610.02069.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=interpretability" data-tag="interpretability">Interpretability</a>
     { .paper-tags }
 
 </div>

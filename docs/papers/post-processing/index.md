@@ -8,11 +8,24 @@ hide:
 
 # Post-processing
 
-<p class="page-meta" markdown="span">27 papers · <a href="../../bib/post-processing.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">28 papers · <a href="../../bib/post-processing.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset { #2612.04729 }
+
+    *Valentine G. Anantharaj, Isabella Maria Dulá Razzolini* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.04729">The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmospheric winds on 137 model...</span><span class="abstract-full" id="full-2612.04729" hidden>The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmospheric winds on 137 model levels at 1.4 km grid spacing. We found that the archived model-level winds are corrupted, most likely during post-processing, with the values multiplied by the cosine of latitude. Checks of fixity (that the stored bits are unchanged) and of metadata would have passed. A team of two scientists and an AI agent diagnosed the error from the data alone, without the source code of the model or of the post-processing software, and recovered the winds of one output time, on all 137 levels, from the archived fields of vorticity and divergence, which appear unaffected. The scientists noticed the problem and hypothesized its cause. The agent proposed the specific diagnosis and its tests, wrote all of the recovery code and interpreted the results against criteria fixed in advance; the lead author approved every criterion and ran every job at scale. Tested on ERA5, the method reproduces ECMWF's model-level winds from the ERA5 spectral fields to 16-bit rounding on all 137 levels; a pre-registered test from gridded ERA5 fields failed at one level, which we attribute to the reference data. On XNR1K, the recovered winds agree with the archived winds divided by the cosine factor to within the 16-bit rounding of the archive plus a residual of a few $10^{-5}$ of the wind. For now, the science team has decided not to regenerate the whole archive: users divide the archived winds by the cosine of latitude, which restores them except near the poles, where it amplifies the 16-bit rounding error. We report the failures as well as the successes, propose a ladder of curation autonomy, and distil nine patterns from this one case; most are common practice in agent harnesses, applied here to data curation.</span> <span class="abstract-toggle" data-id="2612.04729">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.04729v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.04729v1) · [:fontawesome-brands-github: Code](https://github.com/anantharajvg/xnr1k-vod2uv-recovery) · [:material-content-copy: BibTeX](../../bibtex/2612.04729.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
+    { .paper-tags }
 
 -   #### Patch-Based Deep Kernel Learning for Data Assimilation and Bias Correction with Extremely Sparse Observations { #2610.41596 }
 

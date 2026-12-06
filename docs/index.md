@@ -7,30 +7,131 @@ title: weatherml
 
 A collection of papers on AI for weather forecasting, climate modelling and atmospheric science.
 
-<p class="page-meta" markdown="span">1704 papers · updated 2026-12-03 · <a href="feed.xml">:material-rss: RSS</a> · <a href="all_papers.bib" download>:material-download: BibTeX</a> · <a href="https://github.com/weatherml/weatherml.github.io/issues/new?template=suggest-paper.yml">:material-plus: Suggest a paper</a></p>
+<p class="page-meta" markdown="span">1712 papers · updated 2026-12-06 · <a href="feed.xml">:material-rss: RSS</a> · <a href="all_papers.bib" download>:material-download: BibTeX</a> · <a href="https://github.com/weatherml/weatherml.github.io/issues/new?template=suggest-paper.yml">:material-plus: Suggest a paper</a></p>
 
 ## Browse by Topic
 
 <div class="grid cards topics" markdown>
 
--   [Global Models](papers/global-models/index.md) <span class="topic-count">411</span>
+-   [Global Models](papers/global-models/index.md) <span class="topic-count">412</span>
 -   [Regional Models](papers/regional-models/index.md) <span class="topic-count">70</span>
--   [Nowcasting](papers/nowcasting/index.md) <span class="topic-count">113</span>
+-   [Nowcasting](papers/nowcasting/index.md) <span class="topic-count">114</span>
 -   [Downscaling](papers/downscaling/index.md) <span class="topic-count">113</span>
--   [Post-processing](papers/post-processing/index.md) <span class="topic-count">27</span>
+-   [Post-processing](papers/post-processing/index.md) <span class="topic-count">28</span>
 -   [Data Assimilation](papers/data-assimilation/index.md) <span class="topic-count">84</span>
--   [Climate Modeling](papers/climate-modeling/index.md) <span class="topic-count">325</span>
+-   [Climate Modeling](papers/climate-modeling/index.md) <span class="topic-count">326</span>
 -   [Hydrology](papers/hydrology/index.md) <span class="topic-count">41</span>
--   [Ocean & Sea Ice](papers/ocean-sea-ice/index.md) <span class="topic-count">96</span>
+-   [Ocean & Sea Ice](papers/ocean-sea-ice/index.md) <span class="topic-count">97</span>
 -   [Air Quality & Composition](papers/air-quality-composition/index.md) <span class="topic-count">79</span>
--   [Remote Sensing](papers/remote-sensing/index.md) <span class="topic-count">114</span>
--   [Other](papers/other/index.md) <span class="topic-count">231</span>
+-   [Remote Sensing](papers/remote-sensing/index.md) <span class="topic-count">115</span>
+-   [Other](papers/other/index.md) <span class="topic-count">233</span>
 
 </div>
 
 ## Recent Additions
 
 <div class="grid cards" markdown data-search-exclude>
+
+-   #### Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage { #2612.06178 }
+
+    *Bo Li, Junwei Ma, Samuel Brody, Xiangpeng Li, Ali Mostafavi* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06178">Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information...</span><span class="abstract-full" id="full-2612.06178" hidden>Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unavailable at regional scale, while data-driven models may learn event-specific patterns from limited, heterogeneous observations. Moreover, spatial priorities are typically derived from absolute damage estimates without optimizing severity ranking. We develop Wind2Damage, a lightweight physics informed dual task framework for pre landfall damage prediction. It integrates a shared wind-damage physics backbone with two task specific heads: absolute damage estimation head through residual learning and relative severity ranking head through pairwise optimization. Developed using three historical hurricanes and evaluated on Hurricane Ida, the absolute head reduced deviance by 14.1 to 27.7% relative to baseline models. The ranking head improved performance by 33.1 to 79.4% over four baseline models and identified the highest-priority 10% of cells, covering 42.7% of the severely damaged buildings. These complementary outputs can inform early damage assessment planning and targeted spatial deployment.</span> <span class="abstract-toggle" data-id="2612.06178">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06178v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06178v1) · [:material-content-copy: BibTeX](bibtex/2612.06178.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a> <a class="md-tag" href="/explore/?t=tropical-cyclones" data-tag="tropical-cyclones">Tropical cyclones</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
+    { .paper-tags }
+
+-   #### Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction { #2612.06156 }
+
+    *Yanbo Nie, Agniv Sengupta, Duncan Watson-Parris, Michael J. DeFlorio, Luca Delle Monache* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06156">Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI)...</span><span class="abstract-full" id="full-2612.06156" hidden>Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precipitation skill relative to persistence. Although performing broadly comparably in accuracy and better in uncertainty calibration, comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation skill than SEAS5 over the western United States in winter and the Tibetan Plateau region in summer. Exploratory diagnostics associate these gains with jet-related variability, background-flow biases, and barotropic energy conversion. These findings highlight forecast-evolving boundaries and realistic atmospheric circulation responses as complementary key factors for hybrid seasonal prediction.</span> <span class="abstract-toggle" data-id="2612.06156">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06156v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06156v1) · [:material-content-copy: BibTeX](bibtex/2612.06156.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
+    { .paper-tags }
+
+-   #### Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S { #2612.05767 }
+
+    *Minjong Cheon* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.05767">Subseasonal-to-seasonal (S2S) forecasts two to six weeks ahead support agriculture, energy and disaster management; however, both operational dynamical ensembles and compact data-driven models have...</span><span class="abstract-full" id="full-2612.05767" hidden>Subseasonal-to-seasonal (S2S) forecasts two to six weeks ahead support agriculture, energy and disaster management; however, both operational dynamical ensembles and compact data-driven models have struggled to provide skillful forecasts at week 3 and beyond. Here we develop Rescene-S2S, a multi-clock generative model that combines a slow clock, which generates week means in the latent space of a geophysical autoencoder, with two fast clocks that step the full 1.5 deg atmospheric state on the grid, to predict the week-3 to week-6 mean anomalies of the global atmosphere. Rescene-S2S is significantly better than the ensemble mean of the 50-member extended-range ensemble of the European Centre for Medium-Range Weather Forecasts (ECMWF) in all 48 global comparisons of root-mean-square error and anomaly correlation for six variables on the 91 issue dates of 2022, and it raises the week-3 anomaly correlation of 2-m temperature from 0.548 to 0.687. It also has a lower root-mean-square error than the machine-learning model FuXi-S2S for every variable and lead, and its 64-member ensemble has higher decile-event Brier skill than both ensembles for every variable verified at every lead. We further perform oracle, ablation and initial-information denial experiments, which show that week-3 skill is inherited from the synoptic evolution of week 2 and that the spatial pattern of weeks 5-6 comes from the tropical atmosphere and sea surface temperature. This study highlights Rescene-S2S as an accurate and efficient tool for subseasonal prediction, trained on 40 years of reanalysis with two to three graphics processing units.</span> <span class="abstract-toggle" data-id="2612.05767">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.05767v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.05767v1) · [:material-content-copy: BibTeX](bibtex/2612.05767.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=coarse" data-tag="coarse">Coarse (≥1°)</a>
+    { .paper-tags }
+
+-   #### IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors { #2612.05495 }
+
+    *Simone Raciti, Michele Martinazzo, Giovanni De Cillis, Alberto Ortolani, Cristina Sgattoni et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.05495">Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a...</span><span class="abstract-full" id="full-2612.05495" hidden>Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We propose IRRADIA, a deep-learning emulator of Radiative Transfer Model (RTM) that encodes the atmospheric state into a physically consistent latent representation, built by combining an MLP and an LSTM, from which the radiance spectrum is generated. The MLP encodes the surface variables and initialises an LSTM, which then processes the vertical profiles. A cross-attention mechanism finally links this latent representation with the spectral channels. The loss function is augmented with a Spectral Angle Mapper (SAM) term that constrains spectral shape, which we show to be instrumental in high-dimensional spectral spaces. We test IRRADIA on all-sky top-of-atmosphere radiances over 100--1\,600~$\mathrm{cm^{-1}}$ (4\,167 channels) simulated by RTM $σ$-FORUM, in the context of ESA's FORUM mission. The SAM term roughly halves the error spread in every band; 90% of test errors fall within instrument noise, and a full spectrum takes $\approx 0.3$~ms. Attention proves essential for reproducing the reference Jacobians, which emerge without explicit supervision. The design transfers directly to other hyperspectral infrared sounders. fammi testo da copiare ed incollare, non codice.</span> <span class="abstract-toggle" data-id="2612.05495">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.05495v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.05495v1) · [:material-content-copy: BibTeX](bibtex/2612.05495.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=recurrent-networks" data-tag="recurrent-networks">Recurrent networks</a>
+    { .paper-tags }
+
+-   #### DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting { #2612.05292 }
+
+    *Kaiyi Xu, Junchao Gong, Wenxiao Zhao, Haobo Li, Fenghua Ling, Ben Fei* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.05292">Probabilistic precipitation nowcasting mitigates over-smoothing by modeling rainfall distributions, but still struggles to accurately predict the location and intensity of extreme precipitation,...</span><span class="abstract-full" id="full-2612.05292" hidden>Probabilistic precipitation nowcasting mitigates over-smoothing by modeling rainfall distributions, but still struggles to accurately predict the location and intensity of extreme precipitation, which motivates preference optimization to explicitly align forecasts with skill-based objectives. However, existing methods remain closed and off-policy: they cannot move beyond behaviors already present in the pretrained model, and their fixed preference data also become increasingly misaligned as the policy evolves. To overcome these limitations, we propose DistillCast, the first framework to introduce self-distillation into preference optimization for precipitation nowcasting. By deriving teacher feedback jointly from privileged future radar observations and predictions from the evolving student, DistillCast naturally constructs on-policy corrected candidates beyond the student's native candidate space. Considering the multiscale nature of precipitation, we further introduce a progressive variance adaptive diagnostic reward to evaluate these candidates. It progressively shifts the diagnostic focus from global precipitation organization to local rainfall cores throughout denoising and adaptively weights the two diagnostics based on candidate discriminability. Preference optimization then distills the best corrections validated by the diagnostic reward into the student, preserving the learned corrective capabilities at inference without privileged future observations. Experiments on three radar precipitation datasets show that DistillCast consistently improves four probabilistic models and outperforms the corresponding baselines by up to 183% in regional extreme precipitation nowcasting.</span> <span class="abstract-toggle" data-id="2612.05292">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.05292v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.05292v1) · [:material-content-copy: BibTeX](bibtex/2612.05292.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a>
+    { .paper-tags }
+
+-   #### ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset { #2612.04939 }
+
+    *Joseph Ko, Hariprasath Govindarajan, Fredrik Lindsten, Vanessa Przybylo, Kara Sulia et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.04939">Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measurements have been collected...</span><span class="abstract-full" id="full-2612.04939" hidden>Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measurements have been collected during numerous airborne field campaigns, datasets from different instruments and campaigns often remain fragmented, limiting systematic multi-campaign analyses. We present a harmonized, multi-campaign dataset that integrates ice crystal imagery from Cloud Particle Imagers (CPI) with co-located thermodynamic measurements. The dataset covers 15 airborne campaigns with thermodynamics measurements, 12 of which include Cloud Particle Imager (CPI) imagery (approximately 3.2 million images). Each image is joined with available co-located environmental and auxiliary measurements. In addition, we provide 384-dimensional and 64-dimensional embeddings of each CPI image learned using self-supervised learning. The final curated dataset contains approximately 1.8 million complete records from 11 CPI campaigns, each paired with five core thermodynamic variables: air temperature, static pressure, water vapor mixing ratio, supersaturation with respect to ice, and supersaturation with respect to liquid water. This synchronized dataset supports holistic investigations of ice microphysical processes across diverse atmospheric conditions and the development of data-driven, microphysical models.</span> <span class="abstract-toggle" data-id="2612.04939">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.04939v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.04939v1) · [:material-content-copy: BibTeX](bibtex/2612.04939.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=benchmarks-datasets" data-tag="benchmarks-datasets">Benchmarks & datasets</a>
+    { .paper-tags }
+
+-   #### Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset { #2612.04729 }
+
+    *Valentine G. Anantharaj, Isabella Maria Dulá Razzolini* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.04729">The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmospheric winds on 137 model...</span><span class="abstract-full" id="full-2612.04729" hidden>The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmospheric winds on 137 model levels at 1.4 km grid spacing. We found that the archived model-level winds are corrupted, most likely during post-processing, with the values multiplied by the cosine of latitude. Checks of fixity (that the stored bits are unchanged) and of metadata would have passed. A team of two scientists and an AI agent diagnosed the error from the data alone, without the source code of the model or of the post-processing software, and recovered the winds of one output time, on all 137 levels, from the archived fields of vorticity and divergence, which appear unaffected. The scientists noticed the problem and hypothesized its cause. The agent proposed the specific diagnosis and its tests, wrote all of the recovery code and interpreted the results against criteria fixed in advance; the lead author approved every criterion and ran every job at scale. Tested on ERA5, the method reproduces ECMWF's model-level winds from the ERA5 spectral fields to 16-bit rounding on all 137 levels; a pre-registered test from gridded ERA5 fields failed at one level, which we attribute to the reference data. On XNR1K, the recovered winds agree with the archived winds divided by the cosine factor to within the 16-bit rounding of the archive plus a residual of a few $10^{-5}$ of the wind. For now, the science team has decided not to regenerate the whole archive: users divide the archived winds by the cosine of latitude, which restores them except near the poles, where it amplifies the 16-bit rounding error. We report the failures as well as the successes, propose a ladder of curation autonomy, and distil nine patterns from this one case; most are common practice in agent harnesses, applied here to data curation.</span> <span class="abstract-toggle" data-id="2612.04729">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.04729v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.04729v1) · [:fontawesome-brands-github: Code](https://github.com/anantharajvg/xnr1k-vod2uv-recovery) · [:material-content-copy: BibTeX](bibtex/2612.04729.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
+    { .paper-tags }
+
+-   #### A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI { #2612.04572 }
+
+    *Are Frode Kvanum, Malte Müller, Cyril Palerme, Matteo Crespin Jouan, Thomas Lavergne* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.04572">Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations....</span><span class="abstract-full" id="full-2612.04572" hidden>Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching support for Arctic science, including sea-ice decline, ecosystem vulnerability, climate response and human activities. Despite the length of current records, they are limited to coarse spatial resolutions, and our ability to investigate fine-scale variability from passive-microwave observations has only been possible since 2002.   Here we use conditional generative machine learning to overcome the resolution limitations of historical satellite observations by reconstructing high-resolution, AMSR-like multi-frequency brightness temperatures from historical SSM/I observations. Our model skillfully reproduces fine-scale spatial structure from modern satellite observations, and represents uncertainty through an ensemble of plausible high-resolution realizations. Our high-resolution reconstruction exhibits smaller sea-ice extent than existing records, which has implications for climate data records.   Our new satellite downscaling framework extends modern passive-microwave capabilities back to 1987, establishing a consistent high-resolution satellite record that spans more than three decades and provides spatial scales that were previously inaccessible in historical observations. Through this work, we provide a prospective path to recover previously inaccessible spatial scales from historical satellite records using modern satellite improvements with generative machine learning.</span> <span class="abstract-toggle" data-id="2612.04572">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.04572v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.04572v1) · [:material-content-copy: BibTeX](bibtex/2612.04572.bib){ .bibtex-link }
+    { .paper-links }
 
 -   #### Causal collapse in autoregressive AI emulators of the coupled Earth system { #2612.03601 }
 
@@ -232,107 +333,6 @@ A collection of papers on AI for weather forecasting, climate modelling and atmo
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
-    { .paper-tags }
-
--   #### Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models { #2611.38793 }
-
-    *Xin Wang, Zinuo Zhang, Juntao Yang, Zhuoyuan Li, Yuxuan Yang, Chenyu Dong, Jeff Adie, Simon See et al.* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.38793">Artificial intelligence (AI) weather models now match or exceed state-of-the-art numerical weather prediction at medium range. Rolling these models out over months or years would extend their use to...</span><span class="abstract-full" id="full-2611.38793" hidden>Artificial intelligence (AI) weather models now match or exceed state-of-the-art numerical weather prediction at medium range. Rolling these models out over months or years would extend their use to subseasonal-to-seasonal and climate prediction, but several become unstable during long rollouts. Here we show that in FourCastNet 3 (FCN3) hydrostatic imbalance among the model's own predicted variables, largest in the tropical lower stratosphere, precedes rollout failure. We use this information to activate HADRIAN, a training-free physical corrector that leaves the model weights and its medium-range forecasts unchanged. HADRIAN passes predictions through untouched until the hydrostatic residual exceeds a fixed threshold, then restores hydrostatic balance and applies targeted corrections to the tropical stratospheric wind and near-surface temperature before each state is fed back. All 40 corrected FCN3 members initialized in 2021 and 2023 remain stable for two years, whereas all 40 of their uncorrected controls fail before the end of the second year. Over the two years, the corrected rollouts are on average 0.14K (2021 initializations) and 0.44K (2023 initializations) colder than ERA5 in global-mean 2-m temperature and retain 93--97% of its storm-track variance. In preliminary adaptations to five other models, each tested in a single rollout with targeted corrections matched to it, HADRIAN restores polar temperature cycles in GraphCast and, for about 20 months, in GenCast, reduces the cold biases of Aurora and suppresses the late Antarctic warming of AIFS, but does not stabilize FuXi. In released AI weather models, long-rollout failures that originate in hydrostatic imbalance can thus be anticipated from the models' own predictions and contained at inference time.</span> <span class="abstract-toggle" data-id="2611.38793">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.38793v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.38793v1) · [:material-content-copy: BibTeX](bibtex/2611.38793.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
-    { .paper-tags }
-
--   #### Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency { #2611.38495 }
-
-    *Ian Baxter, Katharine Rucker, Bingrui Wu, Pedram Hassanzadeh, Tiffany Shaw* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.38495">AI-based weather and climate models (AIWCMs) from the AI Model Intercomparison Project (AIMIP), capable of stable decadal emulation, are evaluated against 1981-2014 temperature and circulation trends...</span><span class="abstract-full" id="full-2611.38495" hidden>AI-based weather and climate models (AIWCMs) from the AI Model Intercomparison Project (AIMIP), capable of stable decadal emulation, are evaluated against 1981-2014 temperature and circulation trends in ERA5 and physics-based simulations, and over their 2015-2024 testing period. The best AIWCMs capture land warming and the vertical structure of tropical warming comparably to physics-based models, while others produce little warming. This results in an AIWCM intermodel spread in thermodynamic trends 2-6 times that of physics-based models. AIWCMs reproduce the patterns of observed circulation trends, including the poleward shift of the austral summer jet, a European summer wave train trend, and the Matsuno-Gill response to tropical Pacific sea surface temperatures (SSTs), with comparable spread to physics-based models. Most AIWCMs shift the jet poleward consistently with their upper-level subtropical warming, as in reanalysis, though some do so without the accompanying temperature-gradient trend. However, they systematically underestimate the magnitudes of regional circulation trends, even with these trends present in their training data. Because ERA5 contains the full forced response, agreement with observed trends does not by itself imply physical consistency. Most AIWCMs cool the lower stratosphere despite lacking the forcing inputs that cause it. Only cBottle-1-3 reproduces the quasi-biennial oscillation, and only during its training period. A CO2-ablation test shows that ACE2-ERA5 reproduces the thermodynamic and jet trends shown here through CO2, whereas physics-based models primarily attribute them to SSTs. Reproducing the training record is therefore necessary but not sufficient for trusting AIWCMs outside it.</span> <span class="abstract-toggle" data-id="2611.38495">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.38495v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.38495v1) · [:material-content-copy: BibTeX](bibtex/2611.38495.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery { #2611.38037 }
-
-    *Ipshita Ahmed Moon, Jack Barbieri, Alfred Kalyanapu, Susmit Shannigrahi* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.38037">Flood detection systems typically treat hydrometers, rainfall sensors, cameras, and satellite imagery as separate streams, which delays alerts and destabilizes stage transitions whenever a single...</span><span class="abstract-full" id="full-2611.38037" hidden>Flood detection systems typically treat hydrometers, rainfall sensors, cameras, and satellite imagery as separate streams, which delays alerts and destabilizes stage transitions whenever a single sensor is noisy or unavailable. This work presents a multimodal forecasting framework fusing all four modalities into one temporal model, converting camera and satellite imagery into continuous depth signals learned alongside physical sensor readings. Unlike formulations that classify the current flood stage from concurrent readings, the system forecasts the stage several steps ahead from only past observations, removing the circularity between what the model observes and what it predicts. Six architectures (LSTM, GRU, TCN, Transformer, Random Forest, XGBoost) are compared under identical conditions across three forecast horizons, with early- and late-fusion variants and five-seed statistical testing throughout. Multimodal fusion significantly outperforms the best single-sensor baseline at short and medium horizons, though this advantage does not hold at every horizon, a finding reported directly rather than hidden behind a best-case result. A lightweight, rule-based reasoning layer requiring no training data reduces stage oscillations by 25% while improving macro F1, evaluated directly against real field data from a flood-prone site, not simulation alone. That evaluation surfaces a specific limitation: tree-based architectures, despite strong aggregate accuracy, fail to detect severe flood events at longer horizons, a blind spot invisible in the aggregate score but confirmed on genuine field measurements. A robustness evaluation shows the system tolerates missing readings far better than corrupted ones. These results demonstrate a forecasting system tested under realistic, imperfect conditions, not idealized simulation alone.</span> <span class="abstract-toggle" data-id="2611.38037">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.38037v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.38037v1) · [:material-content-copy: BibTeX](bibtex/2611.38037.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=recurrent-networks" data-tag="recurrent-networks">Recurrent networks</a> <a class="md-tag" href="/explore/?t=classical-ml" data-tag="classical-ml">Classical ML</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a>
-    { .paper-tags }
-
--   #### Spatial Transferability of Machine Learning Downscaling Under Varying Surface and Orographic Conditions { #2611.37369 }
-
-    *Lewis Blunn, Alfie Bull Green, Tomas Wetherell, Ben Booth* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.37369">High-resolution weather information is needed to understand local variations in hazards and impacts, but producing it with conventional numerical models is computationally expensive. Machine-learning...</span><span class="abstract-full" id="full-2611.37369" hidden>High-resolution weather information is needed to understand local variations in hazards and impacts, but producing it with conventional numerical models is computationally expensive. Machine-learning downscaling offers a faster alternative by learning to reconstruct fine-scale weather patterns from coarser model output. However, potential training datasets are available for only limited spatial domains, especially as we move to higher-resolution, urban-scale predictions, and it remains unclear whether the relationships they learn can be transferred reliably to locations with different land-surface and topographic characteristics. Here we show that a deep-learning model trained on only a few small areas can downscale near-surface air temperature from 2.2 km to 300 m resolution across previously unseen locations within the Paris region. Fine-scale temperature patterns associated with urban surfaces, water and terrain generalise rapidly, while overall performance stabilises after training on approximately five spatial patches and improves on the 2.2 km model by 5.6%. Successful transfer requires explicit high-resolution information about the land surface and the differences between coarse- and fine-resolution topography. The model generalises well to slopes outside its training range, but training solely on low-lying areas produces a warm bias over higher terrain, showing that representative elevation regimes remain necessary. These results identify the physical information and modest spatial diversity needed for transferable machine-learning downscaling, supporting its use to extend high-resolution weather information across regions where local training simulations are limited.</span> <span class="abstract-toggle" data-id="2611.37369">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.37369v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.37369v1) · [:material-content-copy: BibTeX](bibtex/2611.37369.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
-    { .paper-tags }
-
--   #### Fine-tuning Earth System Emulators for Accurate Extreme Precipitation Projections { #2611.35198 }
-
-    *Shahine Bouabid, Pedram Hassanzadeh, Raffaele Ferrari* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.35198">Earth System Model (ESM) simulations underpin future climate risk assessment, but available projections are limited to a few scenarios due to their computational cost, and they display known biases,...</span><span class="abstract-full" id="full-2611.35198" hidden>Earth System Model (ESM) simulations underpin future climate risk assessment, but available projections are limited to a few scenarios due to their computational cost, and they display known biases, particularly for precipitation extremes. ESM emulators offer inexpensive surrogates for rapidly exploring extremes in future climate scenarios, but they inherit biases from their parent ESM. Here, we show that fine-tuning an ESM emulator, trained on simulations of current and future climates, using historical data, not only corrects the biases for the current climate, but also for a much warmer climate. Because no observations of a warmer climate exist, the approach is first validated in a controlled experiment using high-resolution simulations as a proxy. Results show that fine-tuning corrects extreme precipitation biases over land, and this correction extrapolates successfully to out-of-distribution future warming scenarios. This encouraging result indicates that historical fine-tuning preserves the response of extreme precipitation to warming learned from the ESM. The tropical sensitivity of extreme precipitation is corrected, but its spatial pattern remains largely inherited from the ESM, highlighting the importance of selecting a credible ESM to train the emulator. The same recipe is then applied using observation-based historical data to project changes in extreme precipitation under future warming. With this approach, projected increases in the frequency of rare extreme precipitation events lie at the upper end of, or above, current projections. These results demonstrate that combining ESM simulations and observations within an emulator offers a new pathway to fast, observation-constrained projections of impact-relevant phenomena, with the potential to narrow projection uncertainties.</span> <span class="abstract-toggle" data-id="2611.35198">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.35198v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.35198v1) · [:material-content-copy: BibTeX](bibtex/2611.35198.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a>
-    { .paper-tags }
-
--   #### Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations { #2611.35016 }
-
-    *Mingqiang Wang, Xiubao Yi, Yanhai Gan, Feng Gao, Junyu Dong* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.35016">Accurate short-term forecasts of Arctic sea ice and upper-ocean conditions are essential for polar navigation and offshore operations. Most data-driven forecasting models are initialized from gridded...</span><span class="abstract-full" id="full-2611.35016" hidden>Accurate short-term forecasts of Arctic sea ice and upper-ocean conditions are essential for polar navigation and offshore operations. Most data-driven forecasting models are initialized from gridded reanalysis or retrieval products, which constrains initialization timeliness and decouples observation processing from forecast objectives. We propose Arctic E2E, an end-to-end framework that forecasts Arctic sea-ice and upper-ocean states directly from heterogeneous observations. From seven days of gridded AMSR and SSMIS brightness temperatures and sparse in situ temperature-salinity profiles, a density-aware observation encoder reconstructs historical physical states, a Swin Transformer-based processor predicts the following seven days in a single pass, and two parallel decoders perform multiscale grid refinement and coordinate-conditioned point prediction. The model jointly forecasts sea-ice concentration (SIC), sea-ice thickness (SIT), and potential temperature and salinity at ten levels in the upper 0-40m on a 12km grid, and supports coordinate-conditioned temperature and salinity queries within the modeled upper ocean. Staged pretraining followed by joint optimization allows forecast errors to update the observation encoder. Training uses GLORYS12 reanalysis for processor pretraining, gridded supervision, and profile augmentation, whereas inference initializes forecasts solely from historical satellite brightness temperatures and available in situ profiles without a gridded reanalysis initial state. Across 961 validation initializations from 2023 to 2025, Arctic E2E achieves the lowest errors in six of eight metrics against six observation-to-forecast baselines, reducing seven-day window-pooled SIC and SIT root-mean-square error (RMSE) by 32.0% and 22.3%, respectively, relative to the best baseline for each metric.</span> <span class="abstract-toggle" data-id="2611.35016">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.35016v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.35016v1) · [:material-content-copy: BibTeX](bibtex/2611.35016.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=station-point" data-tag="station-point">Station / point</a>
-    { .paper-tags }
-
--   #### Investigating the efficacy of vortex beam speckle patterns for the recognition of atmospheric turbulence and fractional topological charge with a deep learning model { #2611.34573 }
-
-    *Ratikanta Swain, Allarakha Shikder, Naseem Babu, Niladri Sarkar, Aryan Raj, Raghavan K. Easwaran* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.34573">Fractional topological charge (TC) enlarges the usable mode set of orbital angular momentum (OAM) links, but reading it reliably after atmospheric turbulence remains difficult. Interferometric and...</span><span class="abstract-full" id="full-2611.34573" hidden>Fractional topological charge (TC) enlarges the usable mode set of orbital angular momentum (OAM) links, but reading it reliably after atmospheric turbulence remains difficult. Interferometric and diffractive methods need an undistorted beam and a careful alignment, while most learned approaches treat integer or coarsely spaced charges and do not include turbulence. Here we ask whether the charge of a scalar vortex beam can be regressed directly from a single speckle image, and at which turbulence strength this stops working. We propagate vortex beams over 1500~m through 150 von Kármán phase screens, scatter them with a fixed random diffuser, and record $256\times256$, 16-bit speckle images for TC from 0 to 10 in steps of 0.01 and turbulence strengths $D/r_0$ from 0 to 50; the results reported here use a subset of 20\,000 images, and a data set of $10^{6}$ images is in preparation. A convolutional neural network estimates the TC and, through an auxiliary head, the turbulence category. On charges withheld from training, the mean absolute error is 0.031 without turbulence (with a common intensity scale) and rises to 0.78 at $D/r_0=10$ and 1.85 at $D/r_0=50$, against 2.5 for a constant prediction, and the turbulence category is identified correctly in 78% of the images. The results show that, at the present training size, the charge is read accurately only without turbulence, and that the charge and the turbulence oth act on the speckle grain size, which may limit the readout. Experimental validation and the extension to vector vortex beams are left for future work.</span> <span class="abstract-toggle" data-id="2611.34573">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.34573v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.34573v1) · [:material-content-copy: BibTeX](bibtex/2611.34573.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a>
-    { .paper-tags }
-
--   #### LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal ENSO operators and forecasting { #2611.34296 }
-
-    *Milad Panahi, Annalisa Bracco* · Nov 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2611.34296">Here we present LatENSO v1.0, a machine-learning forecast system for the El Niño-Southern Oscillation (ENSO) built around a learned, 32-dimensional state of the tropical Pacific. A Swin-transformer...</span><span class="abstract-full" id="full-2611.34296" hidden>Here we present LatENSO v1.0, a machine-learning forecast system for the El Niño-Southern Oscillation (ENSO) built around a learned, 32-dimensional state of the tropical Pacific. A Swin-transformer autoencoder compresses thirteen monthly-averaged ocean and atmosphere fields into 32 numbers, trained to reconstruct the fields, with no forecast target. The 32 numbers rebuild the fields as well as O(100) empirical orthogonal functions. Two seasonal operators use this state. The first is the extended nonlinear recharge oscillator (XRO) with two directions of the learned state among its variables; we call it XRO-lat. The second is a Floquet modal operator (FMO) of three damped oscillators, which forecasts a correction added to a least-squares base forecast made from four observed predictors. We evaluate both against the recharge oscillator, XRO and a deep echo-state network (DESN), all refitted on identical data, cross-validation folds and verification windows (1981-2024). Over lead times of 1-18 months, XRO-lat reaches an anomaly correlation coefficient (ACC) of 0.673, the highest of all tropical-Pacific-only (in-domain) systems and statistically indistinguishable from XRO and DESN with their eight remote-basin indices (0.685 and 0.667). From lead 15 to lead 24 it is the most skillful of all systems. Over leads 1-18, the FMO forecast (0.619) is statistically indistinguishable from every in-domain reference model (0.631-0.654). What the FMO adds to its base forecast, 0.054 in ACC, is carried by its Floquet propagation, whose generator consistently holds a prominent quasi-biennial oscillator. At leads 3-9 the FMO trails XRO, DESN and the in-domain XRO, a deficit partly attributable to its base. LatENSO combines competitive skill with trustworthiness: a compact state whose physical content can be inspected, and fully open access to code, weights and data.</span> <span class="abstract-toggle" data-id="2611.34296">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2611.34296v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2611.34296v1) · [:material-content-copy: BibTeX](bibtex/2611.34296.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=monthly" data-tag="monthly">Monthly</a>
     { .paper-tags }
 
 </div>

@@ -46145,3 +46145,222 @@
   - cs.CV
   - cs.AI
   - cs.LG
+- category: Global Models
+  title: Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction
+  authors: Yanbo Nie, Agniv Sengupta, Duncan Watson-Parris, Michael J. DeFlorio, Luca
+    Delle Monache
+  year: 2026
+  arxiv: 2612.06156v1
+  abstract: Seasonal precipitation prediction is essential for climate-risk preparedness
+    but remains challenging, motivating the exploration of the potential of hybrid
+    dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving
+    boundary conditions. We drive NeuralGCM with forecasted sea surface temperature
+    and sea ice anomalies superimposed on climatology from reanalysis, and evaluate
+    its hindcasts against a simplified forcing configuration with persistence and
+    a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving
+    forcing improves circulation and precipitation skill relative to persistence.
+    Although performing broadly comparably in accuracy and better in uncertainty calibration,
+    comparisons with SEAS5 vary across regions. NeuralGCM shows locally higher precipitation
+    skill than SEAS5 over the western United States in winter and the Tibetan Plateau
+    region in summer. Exploratory diagnostics associate these gains with jet-related
+    variability, background-flow biases, and barotropic energy conversion. These findings
+    highlight forecast-evolving boundaries and realistic atmospheric circulation responses
+    as complementary key factors for hybrid seasonal prediction.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Climate Modeling
+  title: Enhancing global subseasonal forecasts with the multi-clock generative model
+    Rescene-S2S
+  authors: Minjong Cheon
+  year: 2026
+  arxiv: 2612.05767v1
+  abstract: Subseasonal-to-seasonal (S2S) forecasts two to six weeks ahead support
+    agriculture, energy and disaster management; however, both operational dynamical
+    ensembles and compact data-driven models have struggled to provide skillful forecasts
+    at week 3 and beyond. Here we develop Rescene-S2S, a multi-clock generative model
+    that combines a slow clock, which generates week means in the latent space of
+    a geophysical autoencoder, with two fast clocks that step the full 1.5 deg atmospheric
+    state on the grid, to predict the week-3 to week-6 mean anomalies of the global
+    atmosphere. Rescene-S2S is significantly better than the ensemble mean of the
+    50-member extended-range ensemble of the European Centre for Medium-Range Weather
+    Forecasts (ECMWF) in all 48 global comparisons of root-mean-square error and anomaly
+    correlation for six variables on the 91 issue dates of 2022, and it raises the
+    week-3 anomaly correlation of 2-m temperature from 0.548 to 0.687. It also has
+    a lower root-mean-square error than the machine-learning model FuXi-S2S for every
+    variable and lead, and its 64-member ensemble has higher decile-event Brier skill
+    than both ensembles for every variable verified at every lead. We further perform
+    oracle, ablation and initial-information denial experiments, which show that week-3
+    skill is inherited from the synoptic evolution of week 2 and that the spatial
+    pattern of weeks 5-6 comes from the tropical atmosphere and sea surface temperature.
+    This study highlights Rescene-S2S as an accurate and efficient tool for subseasonal
+    prediction, trained on 40 years of reanalysis with two to three graphics processing
+    units.
+  arxiv_categories:
+  - cs.LG
+  - physics.ao-ph
+- category: Remote Sensing
+  title: 'IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer
+    Model for hyperspectral sensors'
+  authors: Simone Raciti, Michele Martinazzo, Giovanni De Cillis, Alberto Ortolani,
+    Cristina Sgattoni, Stefano Della Fera, Tiziano Maestri, Guido Masiello, Alberto
+    Carrassi
+  year: 2026
+  arxiv: 2612.05495v1
+  abstract: Neural emulators of radiative transfer are attractive observation operators
+    for data assimilation because they are non-linear, fast and automatically differentiable.
+    We propose IRRADIA, a deep-learning emulator of Radiative Transfer Model (RTM)
+    that encodes the atmospheric state into a physically consistent latent representation,
+    built by combining an MLP and an LSTM, from which the radiance spectrum is generated.
+    The MLP encodes the surface variables and initialises an LSTM, which then processes
+    the vertical profiles. A cross-attention mechanism finally links this latent representation
+    with the spectral channels. The loss function is augmented with a Spectral Angle
+    Mapper (SAM) term that constrains spectral shape, which we show to be instrumental
+    in high-dimensional spectral spaces. We test IRRADIA on all-sky top-of-atmosphere
+    radiances over 100--1\,600~$\mathrm{cm^{-1}}$ (4\,167 channels) simulated by RTM
+    $σ$-FORUM, in the context of ESA's FORUM mission. The SAM term roughly halves
+    the error spread in every band; 90\% of test errors fall within instrument noise,
+    and a full spectrum takes $\approx 0.3$~ms. Attention proves essential for reproducing
+    the reference Jacobians, which emerge without explicit supervision. The design
+    transfers directly to other hyperspectral infrared sounders. fammi testo da copiare
+    ed incollare, non codice.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Other
+  title: 'ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset'
+  authors: Joseph Ko, Hariprasath Govindarajan, Fredrik Lindsten, Vanessa Przybylo,
+    Kara Sulia, Marcus van Lier-Walqui, Kara Lamb
+  year: 2026
+  arxiv: 2612.04939v1
+  abstract: 'Cloud microphysical processes remain a major source of uncertainty within
+    atmospheric models, particularly for ice-containing clouds. Although in situ microphysical
+    measurements have been collected during numerous airborne field campaigns, datasets
+    from different instruments and campaigns often remain fragmented, limiting systematic
+    multi-campaign analyses. We present a harmonized, multi-campaign dataset that
+    integrates ice crystal imagery from Cloud Particle Imagers (CPI) with co-located
+    thermodynamic measurements. The dataset covers 15 airborne campaigns with thermodynamics
+    measurements, 12 of which include Cloud Particle Imager (CPI) imagery (approximately
+    3.2 million images). Each image is joined with available co-located environmental
+    and auxiliary measurements. In addition, we provide 384-dimensional and 64-dimensional
+    embeddings of each CPI image learned using self-supervised learning. The final
+    curated dataset contains approximately 1.8 million complete records from 11 CPI
+    campaigns, each paired with five core thermodynamic variables: air temperature,
+    static pressure, water vapor mixing ratio, supersaturation with respect to ice,
+    and supersaturation with respect to liquid water. This synchronized dataset supports
+    holistic investigations of ice microphysical processes across diverse atmospheric
+    conditions and the development of data-driven, microphysical models.'
+  arxiv_categories:
+  - physics.ao-ph
+- category: Post-processing
+  title: Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset
+  authors: Valentine G. Anantharaj, Isabella Maria Dulá Razzolini
+  year: 2026
+  arxiv: 2612.04729v1
+  abstract: 'The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive
+    of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB
+    are the atmospheric winds on 137 model levels at 1.4 km grid spacing. We found
+    that the archived model-level winds are corrupted, most likely during post-processing,
+    with the values multiplied by the cosine of latitude. Checks of fixity (that the
+    stored bits are unchanged) and of metadata would have passed. A team of two scientists
+    and an AI agent diagnosed the error from the data alone, without the source code
+    of the model or of the post-processing software, and recovered the winds of one
+    output time, on all 137 levels, from the archived fields of vorticity and divergence,
+    which appear unaffected. The scientists noticed the problem and hypothesized its
+    cause. The agent proposed the specific diagnosis and its tests, wrote all of the
+    recovery code and interpreted the results against criteria fixed in advance; the
+    lead author approved every criterion and ran every job at scale. Tested on ERA5,
+    the method reproduces ECMWF''s model-level winds from the ERA5 spectral fields
+    to 16-bit rounding on all 137 levels; a pre-registered test from gridded ERA5
+    fields failed at one level, which we attribute to the reference data. On XNR1K,
+    the recovered winds agree with the archived winds divided by the cosine factor
+    to within the 16-bit rounding of the archive plus a residual of a few $10^{-5}$
+    of the wind. For now, the science team has decided not to regenerate the whole
+    archive: users divide the archived winds by the cosine of latitude, which restores
+    them except near the poles, where it amplifies the 16-bit rounding error. We report
+    the failures as well as the successes, propose a ladder of curation autonomy,
+    and distil nine patterns from this one case; most are common practice in agent
+    harnesses, applied here to data curation.'
+  arxiv_categories:
+  - physics.ao-ph
+  - cs.AI
+  github: https://github.com/anantharajvg/xnr1k-vod2uv-recovery
+- category: Ocean & Sea Ice
+  title: A multidecadal resolution-enhanced Arctic Sea Ice record from Generative
+    AI
+  authors: Are Frode Kvanum, Malte Müller, Cyril Palerme, Matteo Crespin Jouan, Thomas
+    Lavergne
+  year: 2026
+  arxiv: 2612.04572v1
+  abstract: Passive-microwave satellite observations in the Arctic are the most important
+    data sources for long, continuous sea-ice records, providing more than four decades
+    of uninterrupted Arctic observations. These records provide far-reaching support
+    for Arctic science, including sea-ice decline, ecosystem vulnerability, climate
+    response and human activities. Despite the length of current records, they are
+    limited to coarse spatial resolutions, and our ability to investigate fine-scale
+    variability from passive-microwave observations has only been possible since 2002.   Here
+    we use conditional generative machine learning to overcome the resolution limitations
+    of historical satellite observations by reconstructing high-resolution, AMSR-like
+    multi-frequency brightness temperatures from historical SSM/I observations. Our
+    model skillfully reproduces fine-scale spatial structure from modern satellite
+    observations, and represents uncertainty through an ensemble of plausible high-resolution
+    realizations. Our high-resolution reconstruction exhibits smaller sea-ice extent
+    than existing records, which has implications for climate data records.   Our
+    new satellite downscaling framework extends modern passive-microwave capabilities
+    back to 1987, establishing a consistent high-resolution satellite record that
+    spans more than three decades and provides spatial scales that were previously
+    inaccessible in historical observations. Through this work, we provide a prospective
+    path to recover previously inaccessible spatial scales from historical satellite
+    records using modern satellite improvements with generative machine learning.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Other
+  title: 'Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction
+    of Hurricane Wind-Induced Building Damage'
+  authors: Bo Li, Junwei Ma, Samuel Brody, Xiangpeng Li, Ali Mostafavi
+  year: 2026
+  arxiv: 2612.06178v1
+  abstract: 'Hurricane wind damage can affect large areas rapidly, requiring pre-landfall
+    estimates of damage magnitude and spatial priorities. Physics-based models often
+    require detailed building information unavailable at regional scale, while data-driven
+    models may learn event-specific patterns from limited, heterogeneous observations.
+    Moreover, spatial priorities are typically derived from absolute damage estimates
+    without optimizing severity ranking. We develop Wind2Damage, a lightweight physics
+    informed dual task framework for pre landfall damage prediction. It integrates
+    a shared wind-damage physics backbone with two task specific heads: absolute damage
+    estimation head through residual learning and relative severity ranking head through
+    pairwise optimization. Developed using three historical hurricanes and evaluated
+    on Hurricane Ida, the absolute head reduced deviance by 14.1 to 27.7% relative
+    to baseline models. The ranking head improved performance by 33.1 to 79.4% over
+    four baseline models and identified the highest-priority 10% of cells, covering
+    42.7% of the severely damaged buildings. These complementary outputs can inform
+    early damage assessment planning and targeted spatial deployment.'
+  arxiv_categories:
+  - cs.LG
+- category: Nowcasting
+  title: 'DistillCast: On-Policy Preference Optimization via Self-Distillation for
+    Precipitation Nowcasting'
+  authors: Kaiyi Xu, Junchao Gong, Wenxiao Zhao, Haobo Li, Fenghua Ling, Ben Fei
+  year: 2026
+  arxiv: 2612.05292v1
+  abstract: 'Probabilistic precipitation nowcasting mitigates over-smoothing by modeling
+    rainfall distributions, but still struggles to accurately predict the location
+    and intensity of extreme precipitation, which motivates preference optimization
+    to explicitly align forecasts with skill-based objectives. However, existing methods
+    remain closed and off-policy: they cannot move beyond behaviors already present
+    in the pretrained model, and their fixed preference data also become increasingly
+    misaligned as the policy evolves. To overcome these limitations, we propose DistillCast,
+    the first framework to introduce self-distillation into preference optimization
+    for precipitation nowcasting. By deriving teacher feedback jointly from privileged
+    future radar observations and predictions from the evolving student, DistillCast
+    naturally constructs on-policy corrected candidates beyond the student''s native
+    candidate space. Considering the multiscale nature of precipitation, we further
+    introduce a progressive variance adaptive diagnostic reward to evaluate these
+    candidates. It progressively shifts the diagnostic focus from global precipitation
+    organization to local rainfall cores throughout denoising and adaptively weights
+    the two diagnostics based on candidate discriminability. Preference optimization
+    then distills the best corrections validated by the diagnostic reward into the
+    student, preserving the learned corrective capabilities at inference without privileged
+    future observations. Experiments on three radar precipitation datasets show that
+    DistillCast consistently improves four probabilistic models and outperforms the
+    corresponding baselines by up to 183% in regional extreme precipitation nowcasting.'
+  arxiv_categories:
+  - cs.AI
