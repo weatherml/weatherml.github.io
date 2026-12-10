@@ -11,64 +11,64 @@ search:
 <div class="tag-group">
 <span class="tag-group-name">Topic</span>
 <div class="tag-chips">
-<button class="md-tag tag-chip" type="button" data-tag="global-models">Global Models <span class="tag-chip-count">412</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="regional-models">Regional Models <span class="tag-chip-count">70</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="nowcasting">Nowcasting <span class="tag-chip-count">114</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="global-models">Global Models <span class="tag-chip-count">418</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="regional-models">Regional Models <span class="tag-chip-count">72</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="nowcasting">Nowcasting <span class="tag-chip-count">116</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="downscaling">Downscaling <span class="tag-chip-count">113</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="post-processing">Post-processing <span class="tag-chip-count">28</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="data-assimilation">Data Assimilation <span class="tag-chip-count">84</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="climate-modeling">Climate Modeling <span class="tag-chip-count">326</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="post-processing">Post-processing <span class="tag-chip-count">29</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="data-assimilation">Data Assimilation <span class="tag-chip-count">87</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="climate-modeling">Climate Modeling <span class="tag-chip-count">328</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="hydrology">Hydrology <span class="tag-chip-count">41</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="ocean-sea-ice">Ocean & Sea Ice <span class="tag-chip-count">97</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="ocean-sea-ice">Ocean & Sea Ice <span class="tag-chip-count">98</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="air-quality-composition">Air Quality & Composition <span class="tag-chip-count">79</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="remote-sensing">Remote Sensing <span class="tag-chip-count">115</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="other">Other <span class="tag-chip-count">233</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="remote-sensing">Remote Sensing <span class="tag-chip-count">117</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="other">Other <span class="tag-chip-count">237</span></button>
 </div>
 </div>
 <div class="tag-group">
 <span class="tag-group-name">Method</span>
 <div class="tag-chips">
-<button class="md-tag tag-chip" type="button" data-tag="diffusion-flow-matching">Diffusion & flow matching <span class="tag-chip-count">180</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="diffusion-flow-matching">Diffusion & flow matching <span class="tag-chip-count">185</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="gans">GANs <span class="tag-chip-count">27</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="transformers">Transformers <span class="tag-chip-count">160</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="transformers">Transformers <span class="tag-chip-count">161</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="graph-neural-networks">Graph neural networks <span class="tag-chip-count">54</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="neural-operators">Neural operators <span class="tag-chip-count">44</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="cnn-u-net">CNN / U-Net <span class="tag-chip-count">164</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="neural-operators">Neural operators <span class="tag-chip-count">46</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="cnn-u-net">CNN / U-Net <span class="tag-chip-count">165</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="recurrent-networks">Recurrent networks <span class="tag-chip-count">80</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="foundation-models">Foundation models <span class="tag-chip-count">78</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="physics-ml-hybrid">Physics–ML hybrid <span class="tag-chip-count">133</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="llms-agents">LLMs & agents <span class="tag-chip-count">61</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="classical-ml">Classical ML <span class="tag-chip-count">79</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="reinforcement-learning">Reinforcement learning <span class="tag-chip-count">35</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="physics-ml-hybrid">Physics–ML hybrid <span class="tag-chip-count">135</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="llms-agents">LLMs & agents <span class="tag-chip-count">65</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="classical-ml">Classical ML <span class="tag-chip-count">80</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="reinforcement-learning">Reinforcement learning <span class="tag-chip-count">36</span></button>
 </div>
 </div>
 <div class="tag-group">
 <span class="tag-group-name">Theme</span>
 <div class="tag-chips">
-<button class="md-tag tag-chip" type="button" data-tag="precipitation">Precipitation <span class="tag-chip-count">283</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="tropical-cyclones">Tropical cyclones <span class="tag-chip-count">143</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="extremes">Extremes <span class="tag-chip-count">158</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal <span class="tag-chip-count">107</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="uncertainty-ensembles">Uncertainty & ensembles <span class="tag-chip-count">310</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="precipitation">Precipitation <span class="tag-chip-count">288</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="tropical-cyclones">Tropical cyclones <span class="tag-chip-count">144</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="extremes">Extremes <span class="tag-chip-count">159</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal <span class="tag-chip-count">110</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="uncertainty-ensembles">Uncertainty & ensembles <span class="tag-chip-count">316</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="benchmarks-datasets">Benchmarks & datasets <span class="tag-chip-count">61</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="evaluation">Evaluation <span class="tag-chip-count">47</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="interpretability">Interpretability <span class="tag-chip-count">66</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="evaluation">Evaluation <span class="tag-chip-count">49</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="interpretability">Interpretability <span class="tag-chip-count">68</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="efficiency">Efficiency <span class="tag-chip-count">51</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="energy">Energy <span class="tag-chip-count">74</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="energy">Energy <span class="tag-chip-count">76</span></button>
 </div>
 </div>
 <div class="tag-group">
 <span class="tag-group-name">Domain</span>
 <div class="tag-chips">
 <button class="md-tag tag-chip" type="button" data-tag="global">Global <span class="tag-chip-count">259</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="regional">Regional <span class="tag-chip-count">147</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="station-point">Station / point <span class="tag-chip-count">50</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="regional">Regional <span class="tag-chip-count">150</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="station-point">Station / point <span class="tag-chip-count">51</span></button>
 </div>
 </div>
 <div class="tag-group">
 <span class="tag-group-name">Resolution</span>
 <div class="tag-chips">
-<button class="md-tag tag-chip" type="button" data-tag="km-scale">Km-scale <span class="tag-chip-count">95</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="km-scale">Km-scale <span class="tag-chip-count">98</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="quarter-degree">0.25° <span class="tag-chip-count">48</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="coarse">Coarse (≥1°) <span class="tag-chip-count">30</span></button>
 </div>
@@ -77,9 +77,9 @@ search:
 <span class="tag-group-name">Time step</span>
 <div class="tag-chips">
 <button class="md-tag tag-chip" type="button" data-tag="sub-hourly">Sub-hourly <span class="tag-chip-count">54</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="hourly">Hourly <span class="tag-chip-count">61</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="hourly">Hourly <span class="tag-chip-count">63</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="6-hourly">6-hourly <span class="tag-chip-count">24</span></button>
-<button class="md-tag tag-chip" type="button" data-tag="daily">Daily <span class="tag-chip-count">104</span></button>
+<button class="md-tag tag-chip" type="button" data-tag="daily">Daily <span class="tag-chip-count">105</span></button>
 <button class="md-tag tag-chip" type="button" data-tag="monthly">Monthly <span class="tag-chip-count">58</span></button>
 </div>
 </div>

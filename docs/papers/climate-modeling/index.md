@@ -8,11 +8,37 @@ hide:
 
 # Climate Modeling
 
-<p class="page-meta" markdown="span">326 papers · page 1 of 11 · <a href="../../bib/climate-modeling.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">328 papers · page 1 of 11 · <a href="../../bib/climate-modeling.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year { #2612.11637 }
+
+    *Travis A. O'Brien, Ben Kravitz, Paul W. Staten, David A. Lilien, Chanh Kieu* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.11637">Comprehensive Earth System Models (ESMs) take person-millennia to develop and validate, limiting the variety of models available, incorporation of new science, and adaptation to advances in...</span><span class="abstract-full" id="full-2612.11637" hidden>Comprehensive Earth System Models (ESMs) take person-millennia to develop and validate, limiting the variety of models available, incorporation of new science, and adaptation to advances in computing. Deep learning neural network models for weather and climate are being developed to speed up these processes, but they have a long way to go before they are trustworthy. Here we demonstrate the creation of a full-fledged physics-based ESM in less than a year by a small team via targeted, systematic use of agentic AI. We demonstrate that this model can produce seasonal forecasts with skill and run times comparable to existing physics-based models. Agentic ESM development cannot replace large modeling teams, but rather relies on and complements their work, greatly expanding the research and education missions that Earth System Modeling can accomplish.</span> <span class="abstract-toggle" data-id="2612.11637">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.11637v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.11637v1) · [:material-content-copy: BibTeX](../../bibtex/2612.11637.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a> <a class="md-tag" href="/explore/?t=llms-agents" data-tag="llms-agents">LLMs & agents</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
+    { .paper-tags }
+
+-   #### Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States { #2612.06736 }
+
+    *Mohammad G. Torghabeh, Mohammad Khanjani* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06736">Subseasonal precipitation forecasts guide reservoir, drought and water allocation decisions. AI weather models produce large ensembles cheaply, but at weeks 3 to 6 their raw precipitation is biased...</span><span class="abstract-full" id="full-2612.06736" hidden>Subseasonal precipitation forecasts guide reservoir, drought and water allocation decisions. AI weather models produce large ensembles cheaply, but at weeks 3 to 6 their raw precipitation is biased and has too little spread. We compare eight statistical, neural and generative calibration methods, from quantile mapping and ensemble model output statistics (EMOS) to flow matching, for a 64 member HENS-SFNO ensemble over the contiguous United States. Methods are judged against a calibrated climatology and checked on a second truth product and four held out seasons. In summer, calibration removes the 12 % CRPS loss of raw forecasts and raises the spread ratio from 0.58 to 0.94. For basin totals, EMOS has significant skill over climatology in the held out winters. Flow matching predicts heavy weeks better than quantile mapping and produces more realistic summer fields. The framework, with a seam test for tiled generative models, applies to any AI ensemble.</span> <span class="abstract-toggle" data-id="2612.06736">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06736v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06736v1) · [:material-content-copy: BibTeX](../../bibtex/2612.06736.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=neural-operators" data-tag="neural-operators">Neural operators</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
+    { .paper-tags }
 
 -   #### Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S { #2612.05767 }
 
@@ -349,32 +375,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
-    { .paper-tags }
-
--   #### Artificial intelligence pathways from weather to climate { #2610.09770 }
-
-    *Tom Beucler, J. David Neelin, Hui Su, Shivanshi Asthana, Chris Bretherton, Will Chapman et al.* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.09770">Deep learning has made rapid advances in weather forecasting: autoregressive models trained on atmospheric reanalyses now rival dynamical models across nowcasting, medium-range, and...</span><span class="abstract-full" id="full-2610.09770" hidden>Deep learning has made rapid advances in weather forecasting: autoregressive models trained on atmospheric reanalyses now rival dynamical models across nowcasting, medium-range, and subseasonal-to-seasonal lead times, producing well-calibrated ensemble forecasts at reduced cost. We review these advances and consider their extension to climate horizons, where the challenge shifts from initial-condition skill to producing reliable statistical responses under altered forcings. AI-powered climate prediction systems must produce credible forced responses to drivers (e.g., greenhouse gases, land-use change) typically outside the observed record. We propose two minimum requirements for AI in climate modeling: (i) external forcing agents must enter explicitly enough to support interventions in which they vary independently; and (ii) robustness must be stress-tested in out-of-distribution regimes, including extremes and counterfactual trajectories. Using leading AI autoregressive emulators and hybrid physics-AI models, we identify development and coupling challenges. Comparing the reported throughput of these models with that of GPU-ported dynamical models highlights how AI can reduce time-to-solution by advancing only the target variables at the required resolution and using longer time steps, rather than integrating a full high-frequency, multivariate state. Diverse AI downscaling strategies can partially substitute for explicit fine-scale resolution, paving the way toward inexpensive local hazard assessment across prediction horizons.</span> <span class="abstract-toggle" data-id="2610.09770">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.09770v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.09770v1) · [:material-content-copy: BibTeX](../../bibtex/2610.09770.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a>
-    { .paper-tags }
-
--   #### EC-EarthFlow: Probabilistic emulation of daily transient global climate model simulations with flow matching { #2610.09715 }
-
-    *Kirien Whan, Nikolaj T. Mücke, Karin van der Wiel* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.09715">We introduce EC-EarthFlow, a generative flow matching model that emulates simulations from the physical climate model EC-Earth3. The model is trained on transient simulations from EC-Earth3...</span><span class="abstract-full" id="full-2610.09715" hidden>We introduce EC-EarthFlow, a generative flow matching model that emulates simulations from the physical climate model EC-Earth3. The model is trained on transient simulations from EC-Earth3 (1950-2166, SSP2-4.5) to predict the day ahead temperature field from the previous days temperature as well as annual mean temperature. Predictions are made auto-regressively with rollout periods of between a month and an extended season. Using only this variable of interest, we are able to reproduce the daily variability, spatial patterns, annual cycle and long-term trend from EC-Earth3 at a substantially lower computational cost than the physical model. We demonstrate that EC-EarthFlow is stable for long inference periods, and that it can learn the physical relationships as simulated in EC-Earth3.</span> <span class="abstract-toggle" data-id="2610.09715">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.09715v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.09715v1) · [:material-content-copy: BibTeX](../../bibtex/2610.09715.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=daily" data-tag="daily">Daily</a>
     { .paper-tags }
 
 </div>

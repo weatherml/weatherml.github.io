@@ -8,11 +8,37 @@ hide:
 
 # Regional Models
 
-<p class="page-meta" markdown="span">70 papers · page 1 of 3 · <a href="../../bib/regional-models.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">72 papers · page 1 of 3 · <a href="../../bib/regional-models.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data { #2612.14729 }
+
+    *Shivanshi Singh, Anirudh Avireddy, Manmeet Singh, Ayush Raj, Saptarishi Dhanuka et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.14729">Spatially complete, kilometer-scale hourly precipitation fields are critical for flood risk assessment, yet dense gridded analyses cover only a fraction of the globe. We present a framework that (i)...</span><span class="abstract-full" id="full-2612.14729" hidden>Spatially complete, kilometer-scale hourly precipitation fields are critical for flood risk assessment, yet dense gridded analyses cover only a fraction of the globe. We present a framework that (i) learns a conditional diffusion prior for ~800-m hourly precipitation from coarse MSWEP fields and spatiotemporal covariates over CONUS, and (ii) steers this prior at inference time with sparse observations via score-based data assimilation (SDA). On 512 held-out cases, SDA reduces RMSE relative to both the learned prior and Shepard interpolation across 16-512 observations per patch. SDA's improvement over the prior grows with observation density, while its advantage over Shepard is largest under sparse coverage. Because the observation operator is applied only at inference, station configurations can change without retraining, supporting future transfer to data-sparse regions.</span> <span class="abstract-toggle" data-id="2612.14729">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.14729v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.14729v1) · [:material-content-copy: BibTeX](../../bibtex/2612.14729.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a> <a class="md-tag" href="/explore/?t=hourly" data-tag="hourly">Hourly</a>
+    { .paper-tags }
+
+-   #### Km-scale weather forecasts in regions with little to no data { #2612.06594 }
+
+    *Björn Lütjens, Paolo Giani, Campbell D Watson, Sujit Roy, Johannes Jakubik, Ildar Khabibrakhamanov et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06594">Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill...</span><span class="abstract-full" id="full-2612.06594" hidden>Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill and computational cost of regional weather forecasts, but ML training requires km-scale (re-)analysis datasets that are unavailable across much of the world. So, km-scale emulators only exist in a few regions. We propose a km-scale emulator that can generalize outside of its training region. In a "zero-shot" setting the emulator has never seen the test regions during training and can simulate mesoscale atmospheric phenomena, match a weather model's (HRRRv1) mean surface forecasting skill, and resolve mountain winds better than most global ML weather emulators (represented by ERA5). In a "few-shot" setting in which limited km-scale reanalysis data over the test regions is available, we show that pretraining on other regions can reduce data requirements by up to 97% in comparison to training a region-specific emulator from scratch. We achieved these results by pretraining our emulator, Prithvi-WxCv2, on randomly sampled tiles from km-scale WRF data in North and South America, replacing lat-lon encodings with boundary forcings, and introducing a hemisphere flip augmentation. Our results demonstrate that emulators can learn internal representations of atmospheric dynamics that generalize to a new region -- even across hemispheres -- taking a step towards km-scale forecasts anywhere in the world.</span> <span class="abstract-toggle" data-id="2612.06594">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06594v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06594v1) · [:material-content-copy: BibTeX](../../bibtex/2612.06594.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
+    { .paper-tags }
 
 -   #### Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model { #2611.07969 }
 
@@ -370,29 +396,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=station-point" data-tag="station-point">Station / point</a>
-    { .paper-tags }
-
--   #### Explanation of Dynamic Physical Field Predictions using WassersteinGrad: Application to Autoregressive Weather Forecasting { #2604.22580 }
-
-    *Younes Essafouri, Laure Raynaud, Luciano Drozda, Laurent Risser* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.22580">As the demand to integrate Artificial Intelligence into high-stakes environments continues to grow, explaining the reasoning behind neural-network predictions has shifted from a theoretical curiosity...</span><span class="abstract-full" id="full-2604.22580" hidden>As the demand to integrate Artificial Intelligence into high-stakes environments continues to grow, explaining the reasoning behind neural-network predictions has shifted from a theoretical curiosity to a strict operational requirement. Our work is motivated by the explanations of autoregressive neural predictions on dynamic physical fields, as in weather forecasting. Gradient-based feature attribution methods are widely used to explain the predictions on such data, in particular due to their scalability to high-dimensional inputs. It is also interesting to remark that gradient-based techniques such as SmoothGrad are now standard on images to robustify the explanations using pointwise averages of the attribution maps obtained from several noised inputs. Our goal is to efficiently adapt this aggregation strategy to dynamic physical fields. To do so, our first contribution is to identify a fundamental failure mode when averaging perturbed attribution maps on dynamic physical fields: stochastic input perturbations do not induce stationary amplitude noise in attribution maps, but instead cause a geometric displacement of the attributions. Consequently, pointwise averaging blurs these spatially misaligned features. To tackle this issue, we introduce WassersteinGrad, which extracts a geometric consensus of perturbed attribution maps by computing their entropic Wasserstein barycenter. The results, obtained on regional weather data and a meteorologist-validated neural model, demonstrate promising explainability properties of WassersteinGrad over gradient-based baselines across both single-step and autoregressive forecasting settings.</span> <span class="abstract-toggle" data-id="2604.22580">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.22580v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.22580v1) · [:material-content-copy: BibTeX](../../bibtex/2604.22580.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### Global Attention with Linear Complexity for Exascale Generative Data Assimilation in Earth System Prediction { #2604.16590 }
-
-    *Xiao Wang, Zezhong Zhang, Isaac Lyngaas, Hong-Jun Yoon, Jong-Youl Choi, Siming Liang, Janet Wang et al.* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.16590">Accurate weather and climate prediction relies on data assimilation (DA), which estimates the Earth system state by integrating observations with models. While exascale computing has significantly...</span><span class="abstract-full" id="full-2604.16590" hidden>Accurate weather and climate prediction relies on data assimilation (DA), which estimates the Earth system state by integrating observations with models. While exascale computing has significantly advanced earth simulation, scalable and accurate inference of the Earth system state remains a fundamental bottleneck, limiting uncertainty quantification and prediction of extreme events. We introduce a unified one-stage generative DA framework that reformulates assimilation as Bayesian posterior sampling, replacing the conventional forecast-update cycle with compute-dense, GPU-efficient inference. At the core is STORM, a novel spatiotemporal transformer with a global attention linear-complexity scaling algorithm that breaks the quadratic attention barrier. On 32,768 GPUs of the Frontier supercomputer, our method achieves 63% strong scaling efficiency and 1.6 ExaFLOP sustained performance. We further scale to 20 billion spatiotemporal tokens, enabling km-scale global modeling over 177k temporal frames, regimes previously unreachable, establishing a new paradigm for Earth system prediction.</span> <span class="abstract-toggle" data-id="2604.16590">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.16590v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.16590v1) · [:material-content-copy: BibTeX](../../bibtex/2604.16590.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
     { .paper-tags }
 
 </div>

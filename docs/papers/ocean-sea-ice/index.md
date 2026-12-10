@@ -8,11 +8,24 @@ hide:
 
 # Ocean & Sea Ice
 
-<p class="page-meta" markdown="span">97 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">98 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill { #2612.09865 }
+
+    *Jia-Rui Shi, Laure Zanna, Alistair Adcroft* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.09865">Coupled climate emulators permit long integrations and large ensembles at low computational cost, but their apparent predictability depends on the variability they reproduce. We assess El...</span><span class="abstract-full" id="full-2612.09865" hidden>Coupled climate emulators permit long integrations and large ensembles at low computational cost, but their apparent predictability depends on the variability they reproduce. We assess El Niño-Southern Oscillation (ENSO) predictability in the CM4-trained SamudrACE, an atmosphere-ocean emulator trained on preindustrial GFDL CM4 output. Model-analog forecasts are evaluated against CERA-20C, across models, and within each model's dynamics. Against CERA-20C, SamudrACE- and CM4-based forecasts have similar anomaly correlations through about seven months, lower for SamudrACE at 8-12 months and beyond about 28 months. With CM4 as the target, SamudrACE analog forecasts fall below climatology beyond about nine months. Perfect-model SamudrACE forecasts have higher skill and a weaker spring predictability barrier than perfect-model CM4. This contrast is associated with weaker high-frequency Niño-3.4 variability, a narrower ENSO spectral peak, and more regular ENSO evolution. High perfect-model skill in a coupled emulator can thus accompany altered variability without improving forecasts of a shared target.</span> <span class="abstract-toggle" data-id="2612.09865">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.09865v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.09865v1) · [:material-content-copy: BibTeX](../../bibtex/2612.09865.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=evaluation" data-tag="evaluation">Evaluation</a>
+    { .paper-tags }
 
 -   #### A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI { #2612.04572 }
 
@@ -375,19 +388,6 @@ hide:
 
     [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.07137v2) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.07137v2) · [:material-content-copy: BibTeX](../../bibtex/2604.07137.bib){ .bibtex-link }
     { .paper-links }
-
--   #### Calibration of a neural network ocean closure for improved mean state and variability { #2604.06398 }
-
-    *Pavel Perezhogin, Alistair Adcroft, Laure Zanna* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.06398">Global ocean models exhibit biases in the mean state and variability, particularly at coarse resolution, where mesoscale eddies are unresolved. To address these biases, parameterization coefficients...</span><span class="abstract-full" id="full-2604.06398" hidden>Global ocean models exhibit biases in the mean state and variability, particularly at coarse resolution, where mesoscale eddies are unresolved. To address these biases, parameterization coefficients are typically tuned ad hoc. Here, we formulate parameter tuning as a calibration problem using Ensemble Kalman Inversion (EKI). We optimize parameters of a neural network parameterization of mesoscale eddies in two idealized ocean models at coarse resolution. The calibrated parameterization reduces errors by factors of 1.7-3.3 in the time-averaged fluid interfaces and their variability compared to the unparameterized model, depending on the metric and configuration. The EKI method is robust to noise in time-averaged statistics arising from chaotic ocean dynamics. Furthermore, we propose an efficient calibration protocol that bypasses integration to statistical equilibrium by carefully choosing an initial condition. These results demonstrate that systematic calibration can substantially improve coarse-resolution ocean simulations and provide a practical pathway for reducing biases in global ocean models.</span> <span class="abstract-toggle" data-id="2604.06398">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.06398v2) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.06398v2) · [:material-content-copy: BibTeX](../../bibtex/2604.06398.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
-    { .paper-tags }
 
 </div>
 

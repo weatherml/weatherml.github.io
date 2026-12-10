@@ -8,11 +8,47 @@ hide:
 
 # Data Assimilation
 
-<p class="page-meta" markdown="span">84 papers · page 1 of 3 · <a href="../../bib/data-assimilation.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">87 papers · page 1 of 3 · <a href="../../bib/data-assimilation.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Chromatic Gibbs Sampling for Long-Range Data Assimilation { #2612.07667 }
+
+    *Fanny Bodart, Gérôme Andry, François Rozet, Gilles Louppe* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.07667">Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state...</span><span class="abstract-full" id="full-2612.07667" hidden>Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state estimation, training generative models directly can be prohibitively expensive. The standard alternative is to compose models with short time horizons at inference. Existing composition methods, however, fail to sample from the target assimilation distribution, either due to approximations or intrinsic flaws. Drawing from the Gibbs sampling and graphical model literature, we introduce GiBBS, an iterative method for composing Markov-local generative models that provably converges to the target distribution under reasonable assumptions. We validate and ablate our method on the classical Ornstein-Uhlenbeck system, before scaling it to high-dimensional Kuramoto-Sivashinsky and turbulent Navier-Stokes systems. Across these experiments, GiBBS consistently and substantially improves upon its initial guess in few (1-16) cycles, highlighting its potential for operational assimilation.</span> <span class="abstract-toggle" data-id="2612.07667">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.07667v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.07667v1) · [:material-content-copy: BibTeX](../../bibtex/2612.07667.bib){ .bibtex-link }
+    { .paper-links }
+
+-   #### CRPS-Var: Variational data assimilation of noisy and extremely sparse observations { #2612.06593 }
+
+    *Anastasia Georgiou, Levente Klein, Juan Nathaniel, Gabby Nyirjesy, Viatcheslav Gurev et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06593">Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model...</span><span class="abstract-full" id="full-2612.06593" hidden>Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-dependent analyses without requiring difficult, explicit background-error covariance estimation. We evaluate CRPS-Var on several nonlinear dynamical systems, including Euler, shear flow, and shallow-water equations, and compare against variational baselines and architecture-matched diffusion- and flow-based baselines. In sparse and noisy regimes, CRPS-Var achieves the lowest analysis RMSE in 10 of 15 settings, surpassed only by FlowDAS on PlanetSWE, where FlowDAS has a substantially stronger forecast prior. CRPS-Var remains competitive at higher observation densities, with stable analyses over long autoregressive rollouts.</span> <span class="abstract-toggle" data-id="2612.06593">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06593v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06593v1) · [:material-content-copy: BibTeX](../../bibtex/2612.06593.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
+    { .paper-tags }
+
+-   #### Autoencoder-based Background Error Covariance Model { #2612.06548 }
+
+    *Liam Adams, Yannick Trémolet, François Hébert, Clémentine Hardy Gas, Thomas Auligné, Dale M. Barker* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.06548">The background error covariance matrix, $\mathbf{B}$, is central to variational data assimilation, as it determines how information from observations is spread in space and between variables, and so...</span><span class="abstract-full" id="full-2612.06548" hidden>The background error covariance matrix, $\mathbf{B}$, is central to variational data assimilation, as it determines how information from observations is spread in space and between variables, and so ensures that the analysis is physically consistent. However, $\mathbf{B}$ cannot be estimated directly, since the true state can never be observed, and even if it could, the matrix would be far too large to store or apply explicitly. Instead, $\mathbf{B}$ is often modelled using the control variable transform method through hand-crafted operators, which are calibrated on surrogate data such as forecast differences or ensembles of background forecasts. Here, we investigate a machine learning approach in which an autoencoder is used to learn a flow dependent control variable transform in 2 parts. First, the covariance of ensembles of background forecasts is estimated in the autoencoder's latent space. And then, this latent space covariance is mapped to model space using the Jacobian of the decoder. Through single observation experiments we show that the resulting $\mathbf{B}$ captures physically plausible background error structures, such as approximate geostrophic balance, and that these structures depend on the background state. However, we also show that the autoencoder has a limited ability to represent the differences between ensemble members, which is likely to restrict how accurately background error structures can be learned from ensemble data. These results show that the approach has promise, but that learning a representation suited to background error perturbations, rather than only to atmospheric states, remains a key challenge.</span> <span class="abstract-toggle" data-id="2612.06548">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.06548v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.06548v1) · [:material-content-copy: BibTeX](../../bibtex/2612.06548.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
+    { .paper-tags }
 
 -   #### Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model { #2611.24020 }
 
@@ -346,45 +382,6 @@ hide:
 
     [:material-file-document-outline: arXiv](https://arxiv.org/abs/2603.10962v2) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2603.10962v2) · [:material-content-copy: BibTeX](../../bibtex/2603.10962.bib){ .bibtex-link }
     { .paper-links }
-
--   #### Accurate and Efficient Hybrid-Ensemble Atmospheric Data Assimilation in Latent Space with Uncertainty Quantification { #2603.04395 }
-
-    *Hang Fan, Juan Nathaniel, Yi Xiao, Ce Bian, Fenghua Ling, Ben Fei, Lei Bai, Pierre Gentine* · Mar 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2603.04395">Data assimilation (DA) combines model forecasts and observations to estimate the optimal state of the atmosphere with its uncertainty, providing initial conditions for weather prediction and...</span><span class="abstract-full" id="full-2603.04395" hidden>Data assimilation (DA) combines model forecasts and observations to estimate the optimal state of the atmosphere with its uncertainty, providing initial conditions for weather prediction and reanalyses for climate research. Yet, existing traditional and machine-learning DA methods struggle to achieve accuracy, efficiency and uncertainty quantification simultaneously. Here, we propose HLOBA (Hybrid-Ensemble Latent Observation-Background Assimilation), a three-dimensional hybrid-ensemble DA method that operates in an atmospheric latent space learned via an autoencoder (AE). HLOBA maps both model forecasts and observations into a shared latent space via the AE encoder and an end-to-end Observation-to-Latent-space mapping network (O2Lnet), respectively, and fuses them through a Bayesian update with weights inferred from time-lagged ensemble forecasts. Both idealized and real-observation experiments demonstrate that HLOBA matches dynamically constrained four-dimensional DA methods in both analysis and forecast skill, while achieving end-to-end inference-level efficiency and theoretical flexibility applies to any forecasting model. Moreover, by exploiting the error decorrelation property of latent variables, HLOBA enables element-wise uncertainty estimates for its latent analysis and propagates them to model space via the decoder. Idealized experiments show that this uncertainty highlights large-error regions and captures their seasonal variability.</span> <span class="abstract-toggle" data-id="2603.04395">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2603.04395v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2603.04395v1) · [:material-content-copy: BibTeX](../../bibtex/2603.04395.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
-    { .paper-tags }
-
--   #### Efficient Real-Time Adaptation of ROMs for Unsteady Flows Using Data Assimilation { #2602.23188 }
-
-    *Ismaël Zighed, Andrea Nóvoa, Luca Magri, Taraneh Sayadi* · Feb 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2602.23188">We propose an efficient retraining strategy for a parameterized Reduced Order Model (ROM) that attains accuracy comparable to full retraining while requiring only a fraction of the computational time...</span><span class="abstract-full" id="full-2602.23188" hidden>We propose an efficient retraining strategy for a parameterized Reduced Order Model (ROM) that attains accuracy comparable to full retraining while requiring only a fraction of the computational time and relying solely on sparse observations of the full system. The architecture employs an encode-process-decode structure: a Variational Autoencoder (VAE) to perform dimensionality reduction, and a transformer network to evolve the latent states and model the dynamics. The ROM is parameterized by an external control variable, the Reynolds number in the Navier-Stokes setting, with the transformer exploiting attention mechanisms to capture both temporal dependencies and parameter effects. The probabilistic VAE enables stochastic sampling of trajectory ensembles, providing predictive means and uncertainty quantification through the first two moments. After initial training on a limited set of dynamical regimes, the model is adapted to out-of-sample parameter regions using only sparse data. Its probabilistic formulation naturally supports ensemble generation, which we employ within an ensemble Kalman filtering framework to assimilate data and reconstruct full-state trajectories from minimal observations. We further show that, for the dynamical system considered, the dominant source of error in out-of-sample forecasts stems from distortions of the latent manifold rather than changes in the latent dynamics. Consequently, retraining can be limited to the autoencoder, allowing for a lightweight, computationally efficient, real-time adaptation procedure with very sparse fine-tuning data.</span> <span class="abstract-toggle" data-id="2602.23188">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2602.23188v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2602.23188v1) · [:material-content-copy: BibTeX](../../bibtex/2602.23188.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=efficiency" data-tag="efficiency">Efficiency</a>
-    { .paper-tags }
-
--   #### LEVDA: Latent Ensemble Variational Data Assimilation via Differentiable Dynamics { #2602.19406 }
-
-    *Phillip Si, Peng Chen* · Feb 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2602.19406">Long-range geophysical forecasts are fundamentally limited by chaotic dynamics and numerical errors. While data assimilation can mitigate these issues, classical variational smoothers require...</span><span class="abstract-full" id="full-2602.19406" hidden>Long-range geophysical forecasts are fundamentally limited by chaotic dynamics and numerical errors. While data assimilation can mitigate these issues, classical variational smoothers require computationally expensive tangent-linear and adjoint models. Conversely, recent efficient latent filtering methods often enforce weak trajectory-level constraints and assume fixed observation grids. To bridge this gap, we propose Latent Ensemble Variational Data Assimilation (LEVDA), an ensemble-space variational smoother that operates in the low-dimensional latent space of a pretrained differentiable neural dynamics surrogate. By performing four-dimensional ensemble-variational (4DEnVar) optimization within an ensemble subspace, LEVDA jointly assimilates states and unknown parameters without the need for adjoint code or auxiliary observation-to-latent encoders. Leveraging the fully differentiable, continuous-in-time-and-space nature of the surrogate, LEVDA naturally accommodates highly irregular sampling at arbitrary spatiotemporal locations. Across three challenging geophysical benchmarks, LEVDA matches or outperforms state-of-the-art latent filtering baselines under severe observational sparsity while providing more reliable uncertainty quantification. Simultaneously, it achieves substantially improved assimilation accuracy and computational efficiency compared to full-state 4DEnVar.</span> <span class="abstract-toggle" data-id="2602.19406">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2602.19406v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2602.19406v1) · [:material-content-copy: BibTeX](../../bibtex/2602.19406.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
-    { .paper-tags }
 
 </div>
 

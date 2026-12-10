@@ -60,13 +60,19 @@ uv run python src/build_pages.py
 
 <!-- PAPERS_START -->
 
-## Papers (1712)
+## Papers (1735)
 
 Newest first.
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (412)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (418)</summary>
 
+- **Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling** (Dec 2026) - [arXiv:2612.14689](https://arxiv.org/abs/2612.14689v1)
+- **Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs** (Dec 2026) - [arXiv:2612.11187](https://arxiv.org/abs/2612.11187v1)
+- **A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test** (Dec 2026) - [arXiv:2612.08463](https://arxiv.org/abs/2612.08463v1)
+- **How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones** (Dec 2026) - [arXiv:2612.07644](https://arxiv.org/abs/2612.07644v1)
+- **Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies** (Dec 2026) - [arXiv:2612.07289](https://arxiv.org/abs/2612.07289v1)
+- **The verifying reference decides which weather ensemble looks calibrated for warm extremes** (Dec 2026) - [arXiv:2612.07002](https://arxiv.org/abs/2612.07002v1)
 - **Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction** (Dec 2026) - [arXiv:2612.06156](https://arxiv.org/abs/2612.06156v1)
 - **Performance Evaluation of Machine Learning Methods for Forecasting the Daily Energy Yield of a Solar Power Plant Based on Meteorological Parameters** (Dec 2026) - [arXiv:2612.03398](https://arxiv.org/abs/2612.03398v1)
 - **Axolotl: Generation of Area Forecast Discussions From AI Weather Models** (Dec 2026) - [arXiv:2612.03043](https://arxiv.org/abs/2612.03043v1)
@@ -483,8 +489,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/regional-models/">Regional Models</a></b> (70)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/regional-models/">Regional Models</a></b> (72)</summary>
 
+- **Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data** (Dec 2026) - [arXiv:2612.14729](https://arxiv.org/abs/2612.14729v1)
+- **Km-scale weather forecasts in regions with little to no data** (Dec 2026) - [arXiv:2612.06594](https://arxiv.org/abs/2612.06594v1)
 - **Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model** (Nov 2026) - [arXiv:2611.07969](https://arxiv.org/abs/2611.07969v1)
 - **From Sea Surface Height to Velocity - A Machine Learning Approach** (Nov 2026) - [arXiv:2611.04270](https://arxiv.org/abs/2611.04270v1)
 - **Tropical Cyclone-Following Dataset for Limited-Area Machine Learning Applications** (Nov 2026) - [arXiv:2611.03925](https://arxiv.org/abs/2611.03925v1)
@@ -559,8 +567,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/nowcasting/">Nowcasting</a></b> (114)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/nowcasting/">Nowcasting</a></b> (116)</summary>
 
+- **IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting** (Dec 2026) - [arXiv:2612.10714](https://arxiv.org/abs/2612.10714v1)
+- **NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting** (Dec 2026) - [arXiv:2612.10303](https://arxiv.org/abs/2612.10303v1)
 - **DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting** (Dec 2026) - [arXiv:2612.05292](https://arxiv.org/abs/2612.05292v1)
 - **Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model** (Dec 2026) - [arXiv:2612.02711](https://arxiv.org/abs/2612.02711v1)
 - **Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events** (Dec 2026) - [arXiv:2612.00839](https://arxiv.org/abs/2612.00839v1)
@@ -798,8 +808,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/post-processing/">Post-processing</a></b> (28)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/post-processing/">Post-processing</a></b> (29)</summary>
 
+- **A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa** (Dec 2026) - [arXiv:2612.08729](https://arxiv.org/abs/2612.08729v1)
 - **Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset** (Dec 2026) - [arXiv:2612.04729](https://arxiv.org/abs/2612.04729v1)
 - **Patch-Based Deep Kernel Learning for Data Assimilation and Bias Correction with Extremely Sparse Observations** (Oct 2026) - [arXiv:2610.41596](https://arxiv.org/abs/2610.41596v1)
 - **Low-rank tensor structure of precipitation and its application to satellite-reference merging** (Oct 2026) - [arXiv:2610.11000](https://arxiv.org/abs/2610.11000v1)
@@ -832,8 +843,11 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/data-assimilation/">Data Assimilation</a></b> (84)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/data-assimilation/">Data Assimilation</a></b> (87)</summary>
 
+- **Chromatic Gibbs Sampling for Long-Range Data Assimilation** (Dec 2026) - [arXiv:2612.07667](https://arxiv.org/abs/2612.07667v1)
+- **CRPS-Var: Variational data assimilation of noisy and extremely sparse observations** (Dec 2026) - [arXiv:2612.06593](https://arxiv.org/abs/2612.06593v1)
+- **Autoencoder-based Background Error Covariance Model** (Dec 2026) - [arXiv:2612.06548](https://arxiv.org/abs/2612.06548v1)
 - **Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model** (Nov 2026) - [arXiv:2611.24020](https://arxiv.org/abs/2611.24020v1)
 - **Tracing Uncertainties of Extreme El Niño Prediction to Mesoscale Ocean Currents** (Nov 2026) - [arXiv:2611.17854](https://arxiv.org/abs/2611.17854v1)
 - **Analysis increments for model bias diagnosis and correction: Theoretical foundations** (Nov 2026) - [arXiv:2611.11162](https://arxiv.org/abs/2611.11162v1)
@@ -922,8 +936,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/climate-modeling/">Climate Modeling</a></b> (326)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/climate-modeling/">Climate Modeling</a></b> (328)</summary>
 
+- **A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year** (Dec 2026) - [arXiv:2612.11637](https://arxiv.org/abs/2612.11637v1)
+- **Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States** (Dec 2026) - [arXiv:2612.06736](https://arxiv.org/abs/2612.06736v1)
 - **Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S** (Dec 2026) - [arXiv:2612.05767](https://arxiv.org/abs/2612.05767v1)
 - **Causal collapse in autoregressive AI emulators of the coupled Earth system** (Dec 2026) - [arXiv:2612.03601](https://arxiv.org/abs/2612.03601v1)
 - **Generative emulation of past and near-future climate variability** (Dec 2026) - [arXiv:2612.02227](https://arxiv.org/abs/2612.02227v1)
@@ -1301,8 +1317,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/ocean-sea-ice/">Ocean & Sea Ice</a></b> (97)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/ocean-sea-ice/">Ocean & Sea Ice</a></b> (98)</summary>
 
+- **High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill** (Dec 2026) - [arXiv:2612.09865](https://arxiv.org/abs/2612.09865v1)
 - **A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI** (Dec 2026) - [arXiv:2612.04572](https://arxiv.org/abs/2612.04572v1)
 - **ENSO Simulation in a Coupled AI Climate Emulator** (Dec 2026) - [arXiv:2612.02784](https://arxiv.org/abs/2612.02784v1)
 - **Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations** (Nov 2026) - [arXiv:2611.35016](https://arxiv.org/abs/2611.35016v1)
@@ -1489,8 +1506,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/remote-sensing/">Remote Sensing</a></b> (115)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/remote-sensing/">Remote Sensing</a></b> (117)</summary>
 
+- **DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model** (Dec 2026) - [arXiv:2612.11057](https://arxiv.org/abs/2612.11057v1)
+- **ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse** (Dec 2026) - [arXiv:2612.09233](https://arxiv.org/abs/2612.09233v1)
 - **IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors** (Dec 2026) - [arXiv:2612.05495](https://arxiv.org/abs/2612.05495v1)
 - **Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery** (Nov 2026) - [arXiv:2611.38037](https://arxiv.org/abs/2611.38037v1)
 - **Democratizing Cross-Project Knowledge for Transforming Water Governance and Climate Resilience: an Agentic AI Ecosystem** (Nov 2026) - [arXiv:2611.26398](https://arxiv.org/abs/2611.26398v1)
@@ -1610,8 +1629,12 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/other/">Other</a></b> (233)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/other/">Other</a></b> (237)</summary>
 
+- **Atmospheric graph for wind power forecasting** (Dec 2026) - [arXiv:2612.13395](https://arxiv.org/abs/2612.13395v1)
+- **Test-time steering of AI models to out-of-distribution gray-swan extremes** (Dec 2026) - [arXiv:2612.09432](https://arxiv.org/abs/2612.09432v1)
+- **Explainable Image and Weather Fusion with a Calibrated Agentic Verifier for Field Plant Disease Diagnosis** (Dec 2026) - [arXiv:2612.08154](https://arxiv.org/abs/2612.08154v1)
+- **Reinforcement Learning Can Prevent Regime Transitions in Idealized Atmospheric Models Without Forecasts During Control** (Dec 2026) - [arXiv:2612.06740](https://arxiv.org/abs/2612.06740v1)
 - **Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage** (Dec 2026) - [arXiv:2612.06178](https://arxiv.org/abs/2612.06178v1)
 - **ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset** (Dec 2026) - [arXiv:2612.04939](https://arxiv.org/abs/2612.04939v1)
 - **Investigating the efficacy of vortex beam speckle patterns for the recognition of atmospheric turbulence and fractional topological charge with a deep learning model** (Nov 2026) - [arXiv:2611.34573](https://arxiv.org/abs/2611.34573v1)
