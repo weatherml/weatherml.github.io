@@ -46946,3 +46946,202 @@
   arxiv_categories:
   - cs.CV
   - cs.LG
+- category: Air Quality & Composition
+  title: Observation-driven joint forecasts of urban weather and air pollution across
+    China
+  authors: Zhou Yang, Ke Gui, Xutao Zhang, Hengheng Zhao, Zhaoliang Zeng, Nanxuan
+    Shang, Weijie Li, Yu Zheng, Lei Li, Linchang An, Hailin Gui, Cong Hua, Hong Wang,
+    Zhili Wang, Yaqiang Wang, Xiaoye Zhang, Huizheng Che
+  year: 2026
+  arxiv: 2612.16758v1
+  abstract: Timely urban warnings require weather and air-quality forecasts on a common
+    timeline, but operational guidance often comes from separate numerical systems
+    with fixed update cycles. Here we develop an observation-driven residual decomposition
+    graph neural network (RD-GNN) coupling China's meteorological and air-quality
+    station networks to forecast 14 variables at 2,092 locations for the next 24 h.
+    Evaluation against independent observations showed lower aggregate root-mean-square
+    error than the best available numerical forecast for all 12 comparable variables
+    at every lead time, with mean reductions of 24.4-53.2%. Gains persisted across
+    most stations under extreme heat, high relative humidity, elevated ozone and fine
+    particulate matter concentrations, and low visibility. Removing air-quality inputs
+    and prediction targets degraded all seven shared meteorological targets, supporting
+    joint modelling. The framework enables observation-responsive, station-resolved
+    forecasts that complement physics-based models for coordinated urban environmental
+    warnings.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Climate Modeling
+  title: Identifying Sources of Predictability for Coastal Sea Surface Height using
+    a High-Resolution Climate Model and Probabilistic Machine Learning
+  authors: Laura Thapa, Marybeth Arcodia, Mu-Ting Chien, Dillon Amaya, Elizabeth A.
+    Barnes
+  year: 2026
+  arxiv: 2612.15754v1
+  abstract: Subseasonal-to-seasonal variability of coastal sea level is forced by
+    internal climate variability and sets the stage for extreme sea level events.
+    We use convolutional neural networks and high resolution climate simulations to
+    predict probability distributions and forecasts of opportunity (FOO) for sea level
+    across the California Current System (CCS) at Week 3. In the north, CCS FOO are
+    concentrated in the summer months and are up to 50% more skillful than all predictions;
+    in the south CCS, FOO occur throughout the calendar year and are marginally more
+    skillful. Predictability in the north is enhanced under negative PDO and El Niño
+    respectively, which set background conditions for Week 3 predictions. Phases 8/1
+    and 4/5 of the Boreal Summer Intraseasonal Oscillation are identified as FOO for
+    the north CCS. Proposed mechanisms for enhanced predictability include thermodynamic
+    expansion of seawater, vertical gradients in ocean buoyancy, and tropical deep
+    convection.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Global Models
+  title: 'HealDA v2: Scaling AI data assimilation until it outperforms its own training
+    target'
+  authors: Aayush Gupta, Alberto Carpentieri, Nicholas Geneva, Negin Sobhani, Mark
+    Veillette, Karthik Kashinath, Michael S. Pritchard, Noah D. Brenowitz
+  year: 2026
+  arxiv: 2612.15734v1
+  abstract: 'AI weather forecast models now rival leading numerical weather prediction
+    (NWP) systems in medium-range skill, yet most still depend on computationally
+    expensive NWP data assimilation for their initial conditions, limiting how quickly
+    new observations can inform their forecasts. HealDA v1 showed that analyses learned
+    from observations alone could initialize independently trained AI forecast models,
+    but its forecasts lost about 12--24 hours of effective lead time relative to ERA5
+    initialization. HealDA v2 scales this approach toward operationally useful initial
+    conditions in three ways: (1) improving analysis and forecast skill through an
+    expanded observation suite and a redesigned video data-assimilation architecture
+    using $\approx$200 million observations over 48 hours; (2) broadening forecast-model
+    compatibility by predicting 104 fields natively on a regular $0.25^\circ$ grid;
+    and (3) training directly on NNJA BUFR archives of operationally available observations.
+    At 06/18 UTC in 2025--2026, when HealDA v2 and ERA5 have the same observation
+    lookahead, HealDA-initialized forecasts gain over 3 hours of lead time relative
+    to ERA5-initialized forecasts across leading AI forecast models (FourCastNet3,
+    Aurora 1.5, and WeatherNext 2) when verified against ERA5. Verification against
+    in situ observations with Aurora 1.5 supports the same conclusion. To our knowledge,
+    this represents the first time a modular AI observation-to-state method has yielded
+    end-to-end medium-range forecast skill exceeding that of ERA5-initialization across
+    multiple independently trained AI forecast models---a milestone toward fully AI-driven
+    weather prediction.'
+  arxiv_categories:
+  - physics.ao-ph
+  - cs.LG
+- category: Regional Models
+  title: 'HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather
+    Forecasting'
+  authors: Wuyang Zhang, Jiahui Hang, Shuaiqi Niu, Tengyuan Liu, XiaoNing Yu, Hongwei
+    Zhao, Lei Liu, Bin Li
+  year: 2026
+  arxiv: 2612.16952v1
+  abstract: 'Accurate station-level weather forecasting supports renewable energy
+    power forecasting and weather-related disaster warnings. Weather foundation models
+    provide regional gridded forecasts, but station adaptation faces two mismatches:
+    fixed station neighborhoods inadequately capture weather-dependent nonlocal relationships,
+    creating dynamic spatial-relation mismatch, while finite grid resolution limits
+    local detail, creating station-grid scale mismatch. We propose HIAC, an explicit
+    background-correction framework integrating regional encoding with historical
+    innovation-driven residual correction. A low-rank Fourier neural operator captures
+    nonlocal relationships, while directional neighborhood differencing and unconstrained
+    convolutions encode local variations. Weather context and the relative strengths
+    and differences of these features guide their adaptive fusion into station background
+    estimates. Historical observations reveal local variations that regional forecasts
+    may miss; observation-estimate differences define innovations. Future background
+    states guide their selective retrieval and aggregation into lead-time-dependent
+    residual corrections. Across four regions, HIAC reduces wind-component MAE and
+    RMSE by averages of 8.14% and 8.64% relative to a state-of-the-art station forecasting
+    model. Against the same reference, three-region mean wind-speed MAE decreases
+    by over 20% at both extreme-wind thresholds. In Jiangxi, China, HIAC meteorological
+    inputs improve wind and solar power forecasting $R^2$ by up to 15.13% and 2.66%,
+    respectively, compared with Pangu forecasts.'
+  arxiv_categories:
+  - cs.LG
+- category: Global Models
+  title: 'DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum
+    Field Learning'
+  authors: Xiaoning Yu, Lei Liu, Jiahui Huang, Wuyang Zhang, Tengyuan Liu, Bin Li
+  year: 2026
+  arxiv: 2612.16346v1
+  abstract: Data-driven weather models typically predict atmospheric variables on
+    fixed grids, and data-driven tropical cyclone (TC) models regress storm attributes
+    directly. Each formulation carries a representation limitation. The fixed grid
+    discards the cylindrical geometry that organizes a translating vortex, so the
+    storm's structural inductive bias cannot be exploited, and the directly regressed
+    targets share no common physical state, so their forecasts can be mutually inconsistent.
+    We introduce DeepAM, a physics-structured learning framework that, to our knowledge,
+    is the first to reformulate 6-24 h TC prediction as the evolution of a storm-centered
+    angular-momentum field. DeepAM couples structured transport with learned residual
+    dynamics to update this field and derives all intensity and structure targets
+    from the same evolving state, which incorporates storm asymmetry directly and
+    guarantees consistency across the predicted targets. At the 12 h lead, DeepAM
+    reduces the intensity MAE by 15.1% relative to the strongest competing learning
+    method, while its four-lead mean RMW MAE and mean $R_{34}$ MAE decrease by 44.3%
+    and 16.6%. These results show that learning in a physics-grounded state space
+    is an effective route to mutually consistent TC intensity and structure prediction.
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+  github: https://github.com/USTC-AI4EEE/DeepAM
+- category: Post-processing
+  title: Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities
+    and Perspectives
+  authors: Philine L. Bommer, Marlene Kretschmer, Anna Hedström, Emma Kasteleyn, Ana
+    Lucic, Fiona R. Spuler, Fanny Lehmann, Marina Marie-Claire Höhne
+  year: 2026
+  arxiv: 2612.16160v1
+  abstract: 'Deep learning weather prediction (DLWP) models achieve competitive global
+    skill compared to numerical weather prediction, yet their opacity limits verification
+    of underlying physical dynamics. Explainable AI techniques, such as Integrated
+    Gradients, approximate input-output sensitivities or partial gradients without
+    revealing internal concepts or enabling internal model adaptation. In contrast,
+    mechanistic interpretability research on large language models uses linear probes
+    to read out internal concepts and mechanistic interventions to steer predictions
+    directly. In DLWP, such methods could validate whether the model learned physical
+    dynamics and enable targeted forecast corrections without retraining or post-processing,
+    but their application remains largely unexplored. Here, we apply linear probing
+    to the DLWP model Aurora, followed by four mechanistic interventions: vanilla
+    steering, multi-layer steering, and MERA steering, alongside probe-initialized
+    low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical
+    response to interventions in the El~Niño-Southern Oscillation (ENSO) activations,
+    and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained
+    winds. For ENSO, vanilla additive steering both intensifies and reverses predicted
+    El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection
+    patterns that validate Aurora''s learned dynamics. For TC maximum sustained winds,
+    Probe-LoRA reduces mean wind speed error by $24\%$ pooled and up to $35\%$ in
+    individual basins. Statistical post-processing yields lower scalar wind errors,
+    but unlike mechanistic interventions, it does not maintain physical consistency
+    across forecast variables. To support broader use and further research, we release
+    all methods in the open-source Mechanistic Interpretability and Steering Toolkit
+    for Intelligent Climate (MISTIC).'
+  arxiv_categories:
+  - cs.LG
+- category: Climate Modeling
+  title: Spatial Transport Error Models for Addressing Structural Biases in Aerosol
+    Climate Simulations
+  authors: Erik A. Bensen, Victor Alejandro Sanchez, Hamish Gordon, Mikael Kuusela
+  year: 2026
+  arxiv: 2612.15752v1
+  abstract: Atmospheric aerosols are an important driver of global climate through
+    their effects on radiation transfer and cloud formation. One measure of their
+    contribution is Effective Radiative Forcing, a highly uncertain quantity central
+    to climate projections. One approach to reducing this uncertainty is to constrain
+    the physical parameters governing the radiative effect of aerosols by comparing
+    climate simulator outputs to satellite aerosol observations. However, these simulators
+    are systematically misspecified, which must be accounted for when inferring model
+    parameters. Existing approaches use an additive model discrepancy term, but this
+    does not necessarily capture how we expect many simulators to be misspecified.
+    Misspecification in atmospheric dynamics or meteorology could lead to spatial
+    transport errors, where the simulated structure of a feature is correct overall
+    but displaced in space or distorted in shape. We propose a spatiotemporal framework
+    that models these spatial transport errors as random transport maps defined as
+    the gradient of convex Gaussian processes that preserve the total simulated aerosol
+    content. This results in a challenging inference problem with an intractable likelihood.
+    Nevertheless, we can fit the model by sampling transport maps using Exact Hamiltonian
+    Monte Carlo and using Neural Simulation-based Inference with Telescoping Ratio
+    Estimators. We apply our methodology to the atmosphere-only configuration of the
+    UKESM1 climate model and satellite aerosol observations over Central Africa. Our
+    results show the spatial transport error model (STEM) to be a much better fit
+    than additive-only approaches, and we find that the aerosol parameter constraint
+    regions change significantly depending on the model used. This highlights the
+    importance of more principled approaches for modeling systematic misspecifications
+    for reliable parameter inference in climate models.
+  arxiv_categories:
+  - stat.AP
+  - stat.ME
+  - stat.ML

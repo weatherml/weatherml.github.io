@@ -60,13 +60,15 @@ uv run python src/build_pages.py
 
 <!-- PAPERS_START -->
 
-## Papers (1735)
+## Papers (1742)
 
 Newest first.
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (418)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (420)</summary>
 
+- **DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning** (Dec 2026) - [arXiv:2612.16346](https://arxiv.org/abs/2612.16346v1)
+- **HealDA v2: Scaling AI data assimilation until it outperforms its own training target** (Dec 2026) - [arXiv:2612.15734](https://arxiv.org/abs/2612.15734v1)
 - **Attention and Saliency in AI Weather Forecasts for Multi-Regional Energy System Modeling** (Dec 2026) - [arXiv:2612.14689](https://arxiv.org/abs/2612.14689v1)
 - **Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs** (Dec 2026) - [arXiv:2612.11187](https://arxiv.org/abs/2612.11187v1)
 - **A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test** (Dec 2026) - [arXiv:2612.08463](https://arxiv.org/abs/2612.08463v1)
@@ -489,8 +491,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/regional-models/">Regional Models</a></b> (72)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/regional-models/">Regional Models</a></b> (73)</summary>
 
+- **HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting** (Dec 2026) - [arXiv:2612.16952](https://arxiv.org/abs/2612.16952v1)
 - **Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data** (Dec 2026) - [arXiv:2612.14729](https://arxiv.org/abs/2612.14729v1)
 - **Km-scale weather forecasts in regions with little to no data** (Dec 2026) - [arXiv:2612.06594](https://arxiv.org/abs/2612.06594v1)
 - **Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model** (Nov 2026) - [arXiv:2611.07969](https://arxiv.org/abs/2611.07969v1)
@@ -808,8 +811,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/post-processing/">Post-processing</a></b> (29)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/post-processing/">Post-processing</a></b> (30)</summary>
 
+- **Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives** (Dec 2026) - [arXiv:2612.16160](https://arxiv.org/abs/2612.16160v1)
 - **A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa** (Dec 2026) - [arXiv:2612.08729](https://arxiv.org/abs/2612.08729v1)
 - **Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset** (Dec 2026) - [arXiv:2612.04729](https://arxiv.org/abs/2612.04729v1)
 - **Patch-Based Deep Kernel Learning for Data Assimilation and Bias Correction with Extremely Sparse Observations** (Oct 2026) - [arXiv:2610.41596](https://arxiv.org/abs/2610.41596v1)
@@ -936,8 +940,10 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/climate-modeling/">Climate Modeling</a></b> (328)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/climate-modeling/">Climate Modeling</a></b> (330)</summary>
 
+- **Identifying Sources of Predictability for Coastal Sea Surface Height using a High-Resolution Climate Model and Probabilistic Machine Learning** (Dec 2026) - [arXiv:2612.15754](https://arxiv.org/abs/2612.15754v1)
+- **Spatial Transport Error Models for Addressing Structural Biases in Aerosol Climate Simulations** (Dec 2026) - [arXiv:2612.15752](https://arxiv.org/abs/2612.15752v1)
 - **A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year** (Dec 2026) - [arXiv:2612.11637](https://arxiv.org/abs/2612.11637v1)
 - **Statistical and generative calibration of AI ensemble precipitation forecasts at subseasonal leads over the United States** (Dec 2026) - [arXiv:2612.06736](https://arxiv.org/abs/2612.06736v1)
 - **Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S** (Dec 2026) - [arXiv:2612.05767](https://arxiv.org/abs/2612.05767v1)
@@ -1421,8 +1427,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/air-quality-composition/">Air Quality & Composition</a></b> (79)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/air-quality-composition/">Air Quality & Composition</a></b> (80)</summary>
 
+- **Observation-driven joint forecasts of urban weather and air pollution across China** (Dec 2026) - [arXiv:2612.16758](https://arxiv.org/abs/2612.16758v1)
 - **Machine learning emulators of dynamic global vegetation models for fast gridded carbon budget predictions** (Nov 2026) - [arXiv:2611.04536](https://arxiv.org/abs/2611.04536v1)
 - **KPPax: preprocess differentiable kinetic ODE for machine learning in atmospheric chemistry** (Oct 2026) - [arXiv:2610.37655](https://arxiv.org/abs/2610.37655v1)
 - **Noise Steering: Exploiting Wake Steering and Acoustic Directivity for Noise-Constrained Wind Farm Control via Reinforcement Learning** (Oct 2026) - [arXiv:2610.36888](https://arxiv.org/abs/2610.36888v1)

@@ -8,11 +8,24 @@ hide:
 
 # Air Quality & Composition
 
-<p class="page-meta" markdown="span">79 papers · page 1 of 3 · <a href="../../bib/air-quality-composition.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">80 papers · page 1 of 3 · <a href="../../bib/air-quality-composition.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Observation-driven joint forecasts of urban weather and air pollution across China { #2612.16758 }
+
+    *Zhou Yang, Ke Gui, Xutao Zhang, Hengheng Zhao, Zhaoliang Zeng, Nanxuan Shang, Weijie Li, Yu Zheng et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.16758">Timely urban warnings require weather and air-quality forecasts on a common timeline, but operational guidance often comes from separate numerical systems with fixed update cycles. Here we develop an...</span><span class="abstract-full" id="full-2612.16758" hidden>Timely urban warnings require weather and air-quality forecasts on a common timeline, but operational guidance often comes from separate numerical systems with fixed update cycles. Here we develop an observation-driven residual decomposition graph neural network (RD-GNN) coupling China's meteorological and air-quality station networks to forecast 14 variables at 2,092 locations for the next 24 h. Evaluation against independent observations showed lower aggregate root-mean-square error than the best available numerical forecast for all 12 comparable variables at every lead time, with mean reductions of 24.4-53.2%. Gains persisted across most stations under extreme heat, high relative humidity, elevated ozone and fine particulate matter concentrations, and low visibility. Removing air-quality inputs and prediction targets degraded all seven shared meteorological targets, supporting joint modelling. The framework enables observation-responsive, station-resolved forecasts that complement physics-based models for coordinated urban environmental warnings.</span> <span class="abstract-toggle" data-id="2612.16758">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.16758v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.16758v1) · [:material-content-copy: BibTeX](../../bibtex/2612.16758.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=graph-neural-networks" data-tag="graph-neural-networks">Graph neural networks</a>
+    { .paper-tags }
 
 -   #### Machine learning emulators of dynamic global vegetation models for fast gridded carbon budget predictions { #2611.04536 }
 
@@ -365,19 +378,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=llms-agents" data-tag="llms-agents">LLMs & agents</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a> <a class="md-tag" href="/explore/?t=benchmarks-datasets" data-tag="benchmarks-datasets">Benchmarks & datasets</a>
-    { .paper-tags }
-
--   #### Global monitoring of methane point sources using deep learning on hyperspectral radiance measurements from EMIT { #2604.10094 }
-
-    *Vishal V. Batchu, Michelangelo Conserva, Alex Wilson, Anna M. Michalak, Varun Gulshan et al.* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.10094">Anthropogenic methane (CH4) point sources drive near-term climate forcing, safety hazards, and system inefficiencies. Space-based imaging spectroscopy is emerging as a tool for identifying emissions...</span><span class="abstract-full" id="full-2604.10094" hidden>Anthropogenic methane (CH4) point sources drive near-term climate forcing, safety hazards, and system inefficiencies. Space-based imaging spectroscopy is emerging as a tool for identifying emissions globally, but existing approaches largely rely on manual plume identification. Here we present the Methane Analysis and Plume Localization with EMIT (MAPL-EMIT) model, an end-to-end vision transformer framework that leverages the complete radiance spectrum from the Earth Surface Mineral Dust Source Investigation (EMIT) instrument to jointly retrieve methane enhancements across all pixels within a scene. This approach brings together spectral and spatial context to significantly lower detection limits. MAPL-EMIT simultaneously supports enhancement quantification, plume delineation, and source localization, even for multiple overlapping plumes. The model was trained on 3.6 million physics-based synthetic plumes injected into global EMIT radiance data. Synthetic evaluation confirms the model's ability to identify plumes with high recall and precision and to capture weaker plumes relative to existing matched-filter approaches. On real-world benchmarks, MAPL-EMIT captures 79% of known hand-annotated NASA L2B plume complexes across a test set of 1084 EMIT granules, while capturing twice as many plausible plumes than identified by human analysts. Further validation against coincident airborne data, top-emitting landfills, and controlled release experiments confirms the model's ability to identify previously uncaptured sources. By incorporating model-generated metrics such as spectral fit scores and estimated noise levels, the framework can further limit false-positive rates. Overall, MAPL-EMIT enables high-throughput implementation on the full EMIT catalog, shifting methane monitoring from labor-intensive workflows to a rapid, scalable paradigm for global plume mapping at the facility scale.</span> <span class="abstract-toggle" data-id="2604.10094">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.10094v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.10094v1) · [:material-content-copy: BibTeX](../../bibtex/2604.10094.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a>
     { .paper-tags }
 
 </div>
