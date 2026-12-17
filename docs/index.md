@@ -7,30 +7,173 @@ title: weatherml
 
 A collection of papers on AI for weather forecasting, climate modelling and atmospheric science.
 
-<p class="page-meta" markdown="span">1742 papers · updated 2026-12-13 · <a href="feed.xml">:material-rss: RSS</a> · <a href="all_papers.bib" download>:material-download: BibTeX</a> · <a href="https://github.com/weatherml/weatherml.github.io/issues/new?template=suggest-paper.yml">:material-plus: Suggest a paper</a></p>
+<p class="page-meta" markdown="span">1753 papers · updated 2026-12-17 · <a href="feed.xml">:material-rss: RSS</a> · <a href="all_papers.bib" download>:material-download: BibTeX</a> · <a href="https://github.com/weatherml/weatherml.github.io/issues/new?template=suggest-paper.yml">:material-plus: Suggest a paper</a></p>
 
 ## Browse by Topic
 
 <div class="grid cards topics" markdown>
 
--   [Global Models](papers/global-models/index.md) <span class="topic-count">420</span>
--   [Regional Models](papers/regional-models/index.md) <span class="topic-count">73</span>
--   [Nowcasting](papers/nowcasting/index.md) <span class="topic-count">116</span>
+-   [Global Models](papers/global-models/index.md) <span class="topic-count">424</span>
+-   [Regional Models](papers/regional-models/index.md) <span class="topic-count">75</span>
+-   [Nowcasting](papers/nowcasting/index.md) <span class="topic-count">117</span>
 -   [Downscaling](papers/downscaling/index.md) <span class="topic-count">113</span>
 -   [Post-processing](papers/post-processing/index.md) <span class="topic-count">30</span>
 -   [Data Assimilation](papers/data-assimilation/index.md) <span class="topic-count">87</span>
--   [Climate Modeling](papers/climate-modeling/index.md) <span class="topic-count">330</span>
+-   [Climate Modeling](papers/climate-modeling/index.md) <span class="topic-count">332</span>
 -   [Hydrology](papers/hydrology/index.md) <span class="topic-count">41</span>
 -   [Ocean & Sea Ice](papers/ocean-sea-ice/index.md) <span class="topic-count">98</span>
--   [Air Quality & Composition](papers/air-quality-composition/index.md) <span class="topic-count">80</span>
+-   [Air Quality & Composition](papers/air-quality-composition/index.md) <span class="topic-count">81</span>
 -   [Remote Sensing](papers/remote-sensing/index.md) <span class="topic-count">117</span>
--   [Other](papers/other/index.md) <span class="topic-count">237</span>
+-   [Other](papers/other/index.md) <span class="topic-count">238</span>
 
 </div>
 
 ## Recent Additions
 
 <div class="grid cards" markdown data-search-exclude>
+
+-   #### Context-conditioned reinforcement learning for greenhouse climate control: When does conditioning on physical coefficients help? { #2612.26788 }
+
+    *Gürkan Soykan, Önder Babur, Qingzhi Liu, Bedir Tekinerdogan* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.26788">Greenhouses differ in physical coefficients that are largely constant within a season, so a controller trained for one greenhouse faces different dynamics in another. Single-glass covers, for...</span><span class="abstract-full" id="full-2612.26788" hidden>Greenhouses differ in physical coefficients that are largely constant within a season, so a controller trained for one greenhouse faces different dynamics in another. Single-glass covers, for instance, can have two to three times the heat-transfer coefficient of double-glass covers. Reinforcement learning studies that vary these coefficients treat them as parametric uncertainty and mostly resample them at every step without supplying their values to the policy. It remains unclear for which coefficients a policy gains from receiving the value as context, and whether the gain depends on how the coefficient varies. In a simulated lettuce greenhouse, we ranked its seven greenhouse coefficients with a model-based screen before training soft actor-critic policies with or without each coefficient in their observation. Conditioning gave a detectable return gain only for the two coefficients ranked highest, the cover heat-transfer coefficient and the radiative heat load. The cover coefficient was fixed within a season or resampled at every step, and evaluation used held-out weather years. With the coefficient fixed within a season, conditioning raised profit by 0.47 EUR m$^{-2}$ per season, mainly through 8% lower heating cost. With per-step resampling, conditioning made no statistically significant difference to profit. An online estimate from routine measurements kept profit statistically equivalent to that with the true value, whereas a policy receiving six hours of observations did not. For a policy that transfers between greenhouses without retraining, these simulation results suggest selecting the coefficient before training from the greenhouse model and holding it fixed within each training season.</span> <span class="abstract-toggle" data-id="2612.26788">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.26788v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.26788v1) · [:fontawesome-brands-github: Code](https://github.com/gsoykan/context-conditioned-greenhouse-rl) · [:material-content-copy: BibTeX](bibtex/2612.26788.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=reinforcement-learning" data-tag="reinforcement-learning">Reinforcement learning</a>
+    { .paper-tags }
+
+-   #### Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic) { #2612.26768 }
+
+    *Evangeline Corcoran, Simon Boardman, Matthew Burnand, Carlo Cafaro, James Chappell, Eric G. Daub et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.26768">Machine learning weather prediction (MLWP) models can rival physics-based forecasts at a fraction of the computational cost, but they tend to smooth out small-scale structure and damp extremes, and...</span><span class="abstract-full" id="full-2612.26768" hidden>Machine learning weather prediction (MLWP) models can rival physics-based forecasts at a fraction of the computational cost, but they tend to smooth out small-scale structure and damp extremes, and efforts to address this, including in our own FastNet v1.1, have typically combined several specialised loss terms, each of which adds tuning effort and training cost. Here we present FastNet version 2.0, a global medium-range MLWP model developed jointly by the Alan Turing Institute and the Met Office. FastNet v2.0 uses a graph-transformer encode-process-decode architecture to produce deterministic 10-day forecasts at N320 ($\approx$31\,km) resolution, and now also predicts total precipitation, convective precipitation and vertical velocity. Its central change is a single scale-aware training loss based on the dual-tree complex wavelet transform. This one objective does the work of the specialised loss terms that FastNet v1.1 used to reduce high-wind-speed errors and mesh-scale artefacts: adding those terms back gives little or no improvement in headline metrics, while increasing training cost by about 45%. On 2023 forecasts not seen in training, regridded to 1.5°, FastNet v2.0 substantially outperforms v1.1, with the largest gains for geopotential height and upper-level fields, although 2-metre temperature skill is reduced. Relative to the operational Met Office Unified Model (UM) Global Model forecast, it achieves approximately 13% lower root mean square error (RMSE) on average when FastNet v2.0 is verified against ERA5 and UM Global forecast is verified against its own analyses. FastNet v2.0 is simpler, cheaper to train and more skilful than its predecessor, and is the foundation for the FastNet ensemble and regional forecasting models now in development</span> <span class="abstract-toggle" data-id="2612.26768">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.26768v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.26768v1) · [:material-content-copy: BibTeX](bibtex/2612.26768.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
+    { .paper-tags }
+
+-   #### Forecasting rapid intensity changes and inner-core evolution in tropical cyclones { #2612.26315 }
+
+    *Xinhai Han, Zeyi Niu, Wei Huang, Sirong Huang, Haofei Sun, Zhaoyang Huo, Jiuke Wang, Guoqi Han et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.26315">How well can forecasts capture rapid changes in tropical cyclone intensity and the accompanying evolution of the inner core? HITStorm, a data-driven nested model, advances wind and thermodynamic...</span><span class="abstract-full" id="full-2612.26315" hidden>How well can forecasts capture rapid changes in tropical cyclone intensity and the accompanying evolution of the inner core? HITStorm, a data-driven nested model, advances wind and thermodynamic fields on a 2-km storm-following grid for up to 72 h, using Hurricane Analysis and Forecast System (HAFS) analyses and guidance from a single Global Forecast System (GFS) forecast cycle. Across seven basins, verification against agency records in the International Best Track Archive for Climate Stewardship (IBTrACS) shows that HITStorm reduces mean absolute errors in maximum wind speed and radius of maximum wind by 15.5% and 20.8%, respectively, relative to same-initialisation HAFS forecasts over 6-72 h. For 44 tropical cyclone lifecycles, its critical success indices for rapid intensification and rapid weakening are 2.8 and 1.9 times those of GFS, respectively. Against HAFS analyses at the forecast valid times, mean field errors over 6-72 h are lower than those of both forecast systems for all 24 output channels. Independent satellite and airborne radar observations show reductions relative to GFS in radial wind-profile error of 45% near the surface and 47-50% at three levels between 850 and 500 hPa. These results show that a globally guided regional forecast can capture rapid intensity changes while resolving how wind speed varies with distance from the eye at multiple levels.</span> <span class="abstract-toggle" data-id="2612.26315">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.26315v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.26315v1) · [:material-content-copy: BibTeX](bibtex/2612.26315.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=tropical-cyclones" data-tag="tropical-cyclones">Tropical cyclones</a> <a class="md-tag" href="/explore/?t=evaluation" data-tag="evaluation">Evaluation</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
+    { .paper-tags }
+
+-   #### DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk { #2612.26174 }
+
+    *Moein Darman, Sena Mursel, Rohit Vuppala, Subhashis Hazarika, Hon Yung Wong, Sushreyo Misra et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.26174">Climate risk assessments for infrastructure chain a climate model, a downscaling method, and a damage model, where each component is validated on its own. Whether this guarantees a reliable risk...</span><span class="abstract-full" id="full-2612.26174" hidden>Climate risk assessments for infrastructure chain a climate model, a downscaling method, and a damage model, where each component is validated on its own. Whether this guarantees a reliable risk estimate remains untested. Here, we introduce DeepRisk, an end-to-end framework that projects climate model outputs to about 25~km with a diffusion model and to about 3~km over the contiguous United States with a Transformer-based regression model, and to heat and pluvial-flood risk for the roads, bridges, and railways of Galveston County, Texas, where precipitation is converted to inundation depth by a physics-based hydrodynamic flood model. We apply it to the physics-based Community Earth System Model and to two artificial intelligence climate emulators, LUCIE-3D and ACE2, under control forcing and a uniform 4~K increase in sea surface temperature. Under control forcing, the downscaled temperature fields of all models agree with reanalysis and the heat-risk estimates agree with each other. Yet under ocean warming, with identical downscaling and risk models, the physics-based model warms the region, one emulator barely responds, and the other cools. The change in expected downtime differs in sign across models for both hazards, while a regional precipitation bias in one emulator grows into a sixfold difference in baseline flood risk. Differences that are small or invisible in each component are amplified along the chain. Component-level accuracy therefore does not determine the accuracy of a risk estimate, and climate risk pipelines must be evaluated end to end, on the asset-level quantity that informs the decision.</span> <span class="abstract-toggle" data-id="2612.26174">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.26174v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.26174v1) · [:material-content-copy: BibTeX](bibtex/2612.26174.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a>
+    { .paper-tags }
+
+-   #### From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models { #2612.24319 }
+
+    *Kexuan Zhang, Feini Huang, Paolo Frazzetto, Gustau Camps-Valls, Yang Tang, Juergen Kurths* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.24319">Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a...</span><span class="abstract-full" id="full-2612.24319" hidden>Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a longstanding challenge. Conventional correlation-based approaches often overlook nonlinear and directional climate dependencies, whereas deep learning models provide a powerful alternative for learning complex spatiotemporal interactions from data. We propose ClimFlow, a graph-guided state-space framework that reformulates complementary physical graphs of geographic proximity and atmospheric moisture transport as topology-aware ordering policies for selective state-space models. Building upon a trained forecasting model, we further develop a directional counterfactual intervention framework to quantify directed regional influences and identify model-implied directional teleconnections. Experiments on 46 IPCC AR6 land regions demonstrate that ClimFlow consistently outperforms representative GNN- and Transformer-based forecasting baselines. Beyond forecasting, the proposed model-based counterfactual analysis recovers established teleconnection pathways linking the Amazon, Southern Africa, the Middle East, and the South Asia-Tibetan Plateau region, while revealing shared patterns of remote land-atmosphere feedback and potential cascading climate interactions. These findings highlight the potential of ClimFlow as a physically informed hypothesis-generation framework for exploring global climate interactions, bridging predictive modeling and scientific discovery.</span> <span class="abstract-toggle" data-id="2612.24319">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.24319v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.24319v1) · [:material-content-copy: BibTeX](bibtex/2612.24319.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
+    { .paper-tags }
+
+-   #### AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System { #2612.23267 }
+
+    *Gyeonghoon Ko, Yegon Kim, Jeongjun Lee, Giung Nam, Sunyoung Kim, Jeong Hoon Cho, Hyesook Lee et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.23267">We present AlphaCast, a diffusion-based probabilistic weather forecasting system developed from GenCast. AlphaCast-v0 implements the reference forecasting task in PyTorch with block-wise sparse...</span><span class="abstract-full" id="full-2612.23267" hidden>We present AlphaCast, a diffusion-based probabilistic weather forecasting system developed from GenCast. AlphaCast-v0 implements the reference forecasting task in PyTorch with block-wise sparse attention, while AlphaCast-v1 increases processor capacity, expands the variable set, jointly predicts 6- and 12-h states, and changes fine-tuning loss weights. We pool complete forecast trajectories from separately trained models, combining stochastic variability within models with differences between their predictive distributions. We also adapt AlphaCast-v1 to operational GDAPS-KIM analyses and introduce a joint global--regional architecture that couples separate grid--mesh transfers through a shared processor, forecasting globally at \(0.25^\circ\) and over East Asia at \(0.125^\circ\). On 24 ERA5 initialization dates from the 2019 validation year, v1 achieves mean relative reductions of 3.0% in ensemble-mean root-mean-square error and 3.7% in continuous ranked probability score against v0, averaged over 83 shared non-precipitation channels and 30 common 12-h lead times. These gains accompany greater underdispersion at short lead times. Three-model v1 pools reduce underdispersion and improve day-5 scores for four representative variables in both 2019 and 2023 with 50 members in total. KIM adaptation reduces errors associated with dataset mismatch; day-5 scores remain higher than with ERA5 training and evaluation, possibly reflecting the shorter KIM fine-tuning record. The regional branch reduces wind and temperature errors in the tested fine-scale band relative to the same forecasts reconstructed from a \(0.25^\circ\) grid.</span> <span class="abstract-toggle" data-id="2612.23267">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.23267v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.23267v1) · [:material-content-copy: BibTeX](bibtex/2612.23267.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=quarter-degree" data-tag="quarter-degree">0.25°</a>
+    { .paper-tags }
+
+-   #### AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains { #2612.23252 }
+
+    *Ophélia Miralles, John Bjørnar Bremnes, Aram Farhad Shafiq Salihi* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.23252">Operational global forecasts preserve synoptic evolution but do not resolve kilometer- scale regional structure. We introduce AnaMorph, an analog-initialized transport model that retrieves complete...</span><span class="abstract-full" id="full-2612.23252" hidden>Operational global forecasts preserve synoptic evolution but do not resolve kilometer- scale regional structure. We introduce AnaMorph, an analog-initialized transport model that retrieves complete historical regional residuals from similar global states and adapts them to the current conditions. Atmospheric residuals are represented on a compressed latent space, where the generative model is trained, then a shared decoder reconstructs fields on the native grid using high-resolution terrain and land-cover information, including elevation, roughness, water, vegetation and urban fractions. We train the same model over several regional analysis datasets across Europe with different geometries, resolutions and update frequencies. Individual members sampled from the analog bank recover organized frontal, orographic and convective structures while remaining consistent with the large-scale circulation. The complete training chain uses 3840 GPU-hours over approximately 30 accumulated hours of wall time, and a 20-member regional ensemble takes less than five minutes to generate on one GPU. AnaMorph provides a fast route from operational global forecasts to probabilistic, analysis-like regional fields across heterogeneous European domains.</span> <span class="abstract-toggle" data-id="2612.23252">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.23252v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.23252v1) · [:material-content-copy: BibTeX](bibtex/2612.23252.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
+    { .paper-tags }
+
+-   #### Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise { #2612.22169 }
+
+    *Oph{é}lia Miralles, Håvard Homleid Haugen, M{á}t{é} Mile, Christoffer Artturi Elo, Ivar Seierstad et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.22169">We present Nowsemble, a multimodal graph neural network that generates distinct precipitation scenarios every five minutes for two hours over the Nordic radar domain. The model uses raw radar and...</span><span class="abstract-full" id="full-2612.22169" hidden>We present Nowsemble, a multimodal graph neural network that generates distinct precipitation scenarios every five minutes for two hours over the Nordic radar domain. The model uses raw radar and station observations as separate inputs and a station-adjusted radar archive as its precip- itation target. Nowsemble blends these observations with recent lightning strike counts and the latest analysis from the MetCoOp Ensemble Prediction System (MEPS). This paper extends our earlier multimodal nowcasting study by carrying stochastic state through successive forecast calls. Each member retains a spatially shared processor perturbation, while a correlated decoder state and absolute lead information allow its precipitation field to evolve. A temporal loss matches observed changes across forecast blocks. The resulting members retain organised rain areas while develop- ing different extents and intensities through the two-hour forecast. Local cases show Nowsemble capturing wet and dry areas missed by operational radar advection. Across 91 test initialisations, individual members generally improve the spatial skill of light-to-moderate precipitation relative to advection. Ensemble spread increases with lead time, although the forecasts remain slightly underdispersed.</span> <span class="abstract-toggle" data-id="2612.22169">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.22169v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.22169v1) · [:material-content-copy: BibTeX](bibtex/2612.22169.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=graph-neural-networks" data-tag="graph-neural-networks">Graph neural networks</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
+    { .paper-tags }
+
+-   #### Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars { #2612.20405 }
+
+    *Minjong Cheon* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.20405">Weather forecasts are needed for the entry, descent, landing and surface operations of Mars missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars...</span><span class="abstract-full" id="full-2612.20405" hidden>Weather forecasts are needed for the entry, descent, landing and surface operations of Mars missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars reanalyses have so far been deterministic, and their dust forecasts have not been shown to improve on persistence. Here we develop Mars-ENS, a lightweight ensemble model with 20 million parameters, which is trained on the OpenMARS reanalysis to predict winds and temperature on 35 levels, surface pressure, surface temperature, CO2 ice and the column dust optical depth up to 10 sols ahead. In two Mars years that were not used during development (1,062 forecasts of 50 members), the ensemble mean of Mars-ENS has a lower root-mean-square error than persistence and climatology baselines in 95% of all combinations of variable and lead time; the surface pressure error is 3.1 Pa at 1 sol and 8.5 Pa at 10 sols. Against a spherical Fourier neural operator and a U-Net trained on the same data, the error is lower in 96% and 99.9% of the combinations. Its probabilistic forecasts of dust growth reach areas under the ROC curve of 0.74-0.85. Prescribed-dust and leave-one-storm-out experiments on global dust storms show that Mars-ENS reproduces the atmospheric response to the 2018 storm once the dust is given, with errors 18-33% lower in the free atmosphere, and that the growth of a global storm is forecast only for storms contained in the training years. A sparse autoencoder traces this forecast growth to ten of 2,048 internal features of the network, some of which are active only in the year of a training storm. Mars-ENS thus provides a probabilistic reference for weather prediction on Mars that can be trained in less than eight hours on one graphics processing unit (GPU).</span> <span class="abstract-toggle" data-id="2612.20405">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.20405v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.20405v1) · [:material-content-copy: BibTeX](bibtex/2612.20405.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=neural-operators" data-tag="neural-operators">Neural operators</a> <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=efficiency" data-tag="efficiency">Efficiency</a>
+    { .paper-tags }
+
+-   #### Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model { #2612.19357 }
+
+    *Tianyi Xiong, Haonan Chen, Jingyin Tang, Warwick Norton* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.19357">Sudden stratospheric warmings (SSWs) disrupt the wintertime polar vortex and can affect surface weather for several weeks. Although AI weather models now perform well at medium range, recent...</span><span class="abstract-full" id="full-2612.19357" hidden>Sudden stratospheric warmings (SSWs) disrupt the wintertime polar vortex and can affect surface weather for several weeks. Although AI weather models now perform well at medium range, recent evaluations show that deterministic medium-range models struggle to reproduce the wave-mean-flow interaction and downward coupling of SSWs. We evaluate CSU-StratCast, an 18-level global ensemble AI weather model spanning 1000-1 hPa and trained on 1979-2017 ERA5 reanalysis without an SSW-specific objective, on all eight post-2017 Northern Hemisphere SSWs (2018-2026) as out-of-sample tests alongside eight training-period events (2004-2013) to verify generalization. Across the eight post-2017 events, CSU-StratCast reproduces vortex reversals up to two weeks ahead, with all six non-marginal events reaching 100% reversing members at 4-day lead. Free-running forecasts reproduce synoptic 850 K potential-vorticity evolution during both wave-2 splits and wave-1 displacements, close the transformed Eulerian mean momentum balance across 5-100 hPa while matching ERA5's upper-stratospheric residual at 1-2 hPa, generate realistic spontaneous SSWs with top-down easterly descent from 1 hPa, and carry polar-cap anomalies downward into the observed negative North Atlantic Oscillation surface pattern, with no drop in skill relative to the training period. Supplementary stratospheric nudging experiments provide a causal tropospheric control test and confirm a statistically significant surface response, with a coupling efficiency of $η= 0.39$. In a member-level case study of the February 2023 major SSW initialized two weeks before onset, reversing and non-reversing members develop the same initial wave-1 buildup over the first eight forecast days, then diverge depending on whether a mid-tropospheric wave-1 dipole sustains upward wave-1 heat flux long enough to trigger top-down reversal from 1 hPa to 10 hPa.</span> <span class="abstract-toggle" data-id="2612.19357">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.19357v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.19357v1) · [:material-content-copy: BibTeX](bibtex/2612.19357.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
+    { .paper-tags }
+
+-   #### FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution { #2612.17825 }
+
+    *Liu Zai, Iraklis Klampanos* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.17825">Deep learning weather models are usually trained to forecast at one fixed lead time, while the real atmosphere changes continuously. The learned weather trend also remains in their weights, with no...</span><span class="abstract-full" id="full-2612.17825" hidden>Deep learning weather models are usually trained to forecast at one fixed lead time, while the real atmosphere changes continuously. The learned weather trend also remains in their weights, with no mechanisms to encode it in latent space, making it hard to reuse both at other lead times and for other weather-related tasks. We present FourKoopNet, a model that can forecast any moment within the next $48\,\text{hours}$. We extend an existing model, FourCastNet, with a layer based on Koopman theory, according to which a nonlinear system evolves linearly in a space of suitable features of its state. For each area, the encoder stores the local weather trend in a latent vector, the Koopman evolution layer moves this latent forward in time, and the decoder turns it into forecasts. We train the model on weather data $6\,\text{hours}$ apart, and test it at the hours in between. We then retrain only the decoder to forecast up to $44$ days ahead, and separately add knowledge of climate classes to the latent. At the hours in between, FourKoopNet loses less skill than linear interpolation for quickly changing variables, such as geopotential and wind. For unrolling into subseasonal-to-seasonal leads, it has a small advantage over FourCastNet from day $2$--$5$ to day $15$. For the other task, knowledge of climate classes can be transferred to the latent, with a change in anomaly correlation coefficient (ACC) of at most $0.001$. In exchange, at short leads its ACC is $0.3\%$ to $2.1\%$ lower than that of FourCastNet. These results suggest that a latent that holds the weather trend can be reused both at other lead times and for other tasks.</span> <span class="abstract-toggle" data-id="2612.17825">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.17825v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.17825v1) · [:material-content-copy: BibTeX](bibtex/2612.17825.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a>
+    { .paper-tags }
 
 -   #### HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting { #2612.16952 }
 
@@ -199,146 +342,6 @@ A collection of papers on AI for weather forecasting, climate modelling and atmo
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
-    { .paper-tags }
-
--   #### IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting { #2612.10714 }
-
-    *Xue Jiang, Linxiao Yang, Jin Wang, Qiming Chen, Bingqing Peng, Wenwei Wang, Weiqi Chen et al.* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.10714">Accurate precipitation nowcasting, particularly for extreme rainfall events, plays a vital role in supporting decision-making across multiple sectors of society. However, pointwise regression...</span><span class="abstract-full" id="full-2612.10714" hidden>Accurate precipitation nowcasting, particularly for extreme rainfall events, plays a vital role in supporting decision-making across multiple sectors of society. However, pointwise regression objectives commonly used in deep learning models are not well aligned with threshold-sensitive operational verification, particularly for high-intensity precipitation regions. Geostationary satellite observations offer complementary cloud information for precipitation forecasting, but differences in spatial resolution, temporal sampling, and channel semantics complicate their integration. We propose IMALCast, an intensity-aware multimodal alignment learning framework for deterministic precipitation nowcasting. For objective alignment, IMALCast integrates weighted intensity regression with global and high-intensity structural losses motivated by threshold-based verification. For observation alignment, IMALCast uses dual-tower encoding and cross-modal fusion to preserve and integrate modality-specific radar and satellite information. Experiments on the nationwide China Radar--Satellite Dataset and the public SEVIR benchmark demonstrate strong forecasting performance. In particular, IMALCast achieves up to a 65.7% relative improvement in the regional-scale critical success index for heavy rainfall over the strongest baseline in our comparison.</span> <span class="abstract-toggle" data-id="2612.10714">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.10714v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.10714v1) · [:material-content-copy: BibTeX](bibtex/2612.10714.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=evaluation" data-tag="evaluation">Evaluation</a>
-    { .paper-tags }
-
--   #### NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting { #2612.10303 }
-
-    *Doyi Kim, Yeeun Seong, Minseok Seo, Changick Kim* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.10303">Precipitation nowcasting has made substantial progress with data-driven models, yet extending forecast lead times remains underexplored. Recent studies have incorporated multimodal observations,...</span><span class="abstract-full" id="full-2612.10303" hidden>Precipitation nowcasting has made substantial progress with data-driven models, yet extending forecast lead times remains underexplored. Recent studies have incorporated multimodal observations, numerical weather prediction (NWP) outputs, broader spatial context, and sophisticated refinement techniques. However, because these components are often introduced together with new architectures, it remains unclear whether reported gains arise from architectural advances or from data composition and experimental design. The lack of public multimodal datasets further limits systematic and reproducible evaluation. To address these limitations, we introduce NIMBUS, a public multimodal benchmark supporting precipitation forecasts of up to six hours. Under a unified setting, NIMBUS enables controlled analysis of modality composition, input context, fusion strategies, refinement techniques, and model architectures, allowing their individual contributions to be systematically isolated. In contrast to prior work, our experiments show that adding more input modalities does not yield monotonic improvements. Neither broader spatial context nor diffusion-based refinement consistently improves performance across all settings. By incorporating effective design choices identified through our analysis, a standard 3D U-Net achieves competitive long-horizon forecasting performance, while comparisons with generative models reveal distinct trade-offs between precipitation detection, intensity preservation, and spatial fidelity. These findings highlight the importance of evaluating data and model design choices alongside architectural advances, establishing NIMBUS as a reproducible foundation for extended precipitation nowcasting research.</span> <span class="abstract-toggle" data-id="2612.10303">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.10303v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.10303v1) · [:material-content-copy: BibTeX](bibtex/2612.10303.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a>
-    { .paper-tags }
-
--   #### High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill { #2612.09865 }
-
-    *Jia-Rui Shi, Laure Zanna, Alistair Adcroft* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.09865">Coupled climate emulators permit long integrations and large ensembles at low computational cost, but their apparent predictability depends on the variability they reproduce. We assess El...</span><span class="abstract-full" id="full-2612.09865" hidden>Coupled climate emulators permit long integrations and large ensembles at low computational cost, but their apparent predictability depends on the variability they reproduce. We assess El Niño-Southern Oscillation (ENSO) predictability in the CM4-trained SamudrACE, an atmosphere-ocean emulator trained on preindustrial GFDL CM4 output. Model-analog forecasts are evaluated against CERA-20C, across models, and within each model's dynamics. Against CERA-20C, SamudrACE- and CM4-based forecasts have similar anomaly correlations through about seven months, lower for SamudrACE at 8-12 months and beyond about 28 months. With CM4 as the target, SamudrACE analog forecasts fall below climatology beyond about nine months. Perfect-model SamudrACE forecasts have higher skill and a weaker spring predictability barrier than perfect-model CM4. This contrast is associated with weaker high-frequency Niño-3.4 variability, a narrower ENSO spectral peak, and more regular ENSO evolution. High perfect-model skill in a coupled emulator can thus accompany altered variability without improving forecasts of a shared target.</span> <span class="abstract-toggle" data-id="2612.09865">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.09865v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.09865v1) · [:material-content-copy: BibTeX](bibtex/2612.09865.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=evaluation" data-tag="evaluation">Evaluation</a>
-    { .paper-tags }
-
--   #### Test-time steering of AI models to out-of-distribution gray-swan extremes { #2612.09432 }
-
-    *Moein Darman, Dorian S. Abbot, Ashesh Chattopadhyay* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.09432">We study gray swan regime transitions in a diffusion emulator of the Holton-Mass stratospheric model, a rough proxy for sudden stratospheric warming state transitions. If the emulator is trained...</span><span class="abstract-full" id="full-2612.09432" hidden>We study gray swan regime transitions in a diffusion emulator of the Holton-Mass stratospheric model, a rough proxy for sudden stratospheric warming state transitions. If the emulator is trained without data in the transition region, it cannot produce transitions through direct sampling (rollout) or initial condition optimization. We show that it is possible to force the emulator to produce gray swan transitions by minimizing the Onsager-Machlup action over a trajectory. In the transition region the optimized path resembles true trajectories, with some expected deviation given that it was not trained there. Our results suggest that minimizing the Onsager--Machlup action can be used to generate plausible gray swan events in a diffusion emulator, although their physical fidelity will be somewhat limited in regions with limited training data. This method should be applicable to diffusion-based operational atmospheric emulators.</span> <span class="abstract-toggle" data-id="2612.09432">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.09432v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.09432v1) · [:material-content-copy: BibTeX](bibtex/2612.09432.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a>
-    { .paper-tags }
-
--   #### ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse { #2612.09233 }
-
-    *Pouya Shaeri, Yasaman Mohammadpour, Ariane Middel* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.09233">Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain...</span><span class="abstract-full" id="full-2612.09233" hidden>Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval corpus. After cleaning, deduplication, and temporal alignment, 62,592 contemporary posts are integrated with the static corpus, yielding a 252,413-record extended corpus. The static-only model drops to 0.214 mean macro-F1 on contemporary 2026 data and exhibits majority-class prediction collapse, including negative Cohen's kappa on two tasks. Incorporating the contemporary multi-platform data raises mean macro-F1 on the 2026 evaluation subset to 0.724 while preserving performance on the original static benchmarks (0.779 vs. 0.783). These results show that robust extreme-event discourse analysis is not only a modeling problem but also a data-centric Big Data problem involving multi-source acquisition, heterogeneous schema integration, evolving distributions, and annotation veracity.</span> <span class="abstract-toggle" data-id="2612.09233">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.09233v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.09233v1) · [:material-content-copy: BibTeX](bibtex/2612.09233.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=transformers" data-tag="transformers">Transformers</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a>
-    { .paper-tags }
-
--   #### A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa { #2612.08729 }
-
-    *Rogers Mukiibi, Jan Mikelson* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.08729">Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI...</span><span class="abstract-full" id="full-2612.08729" hidden>Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability. To address this challenge, we introduce a machine learning framework for GHI bias correction. The method uses a Random Forest model trained on ground measurements from 21 African sites. By integrating multi-scale satellite GHI estimates (NASA CERES, CAMS) alongside atmospheric and topographical variables (MERRA-2) as input features, the model directly predicts local GHI, effectively overriding the systematic biases of the raw satellite data. Validated on an independent network of 53 Ugandan stations, the bias-corrected GHI substantially outperforms uncorrected products. The model achieved an RMSE of $0.582\ \mathrm{kWh\,m^{-2}\,d^{-1}}$, compared with $0.713\ \mathrm{kWh\,m^{-2}\,d^{-1}}$ (NASA CERES), representing an 18.4% error reduction. These results confirm that machine learning correction strengthens the reliability of satellite-based solar resource assessments in data-scarce regions.</span> <span class="abstract-toggle" data-id="2612.08729">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.08729v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.08729v1) · [:material-content-copy: BibTeX](bibtex/2612.08729.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=classical-ml" data-tag="classical-ml">Classical ML</a> <a class="md-tag" href="/explore/?t=energy" data-tag="energy">Energy</a>
-    { .paper-tags }
-
--   #### A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test { #2612.08463 }
-
-    *William Yik, Dale Durran, Akshay Subramaniam, Clément Bouvier* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.08463">Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest...</span><span class="abstract-full" id="full-2612.08463" hidden>Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest in using them for climate prediction. Unlike weather prediction, however, climate prediction requires a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal location information, with physical constraints removing a drift in global mass. Adding a positional embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet. Our results highlight the role that idealized tests can play in probing the learned physics of MLWP models alongside real world evaluations.</span> <span class="abstract-toggle" data-id="2612.08463">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.08463v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.08463v1) · [:material-content-copy: BibTeX](bibtex/2612.08463.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a>
-    { .paper-tags }
-
--   #### Explainable Image and Weather Fusion with a Calibrated Agentic Verifier for Field Plant Disease Diagnosis { #2612.08154 }
-
-    *P. W. D. M. K. Thushari, M. A. Fathima Azka, M. S. Suhail Razeeth, Thilini Bhagya et al.* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.08154">Deep learning models identify plant diseases accurately on laboratory images, but their accuracy falls on field photographs and their explanations are rarely tested. This study presents an...</span><span class="abstract-full" id="full-2612.08154" hidden>Deep learning models identify plant diseases accurately on laboratory images, but their accuracy falls on field photographs and their explanations are rarely tested. This study presents an explainable framework that fuses leaf images with weather context and verifies each diagnosis. PlantVillage and PlantDoc images were paired with real NASA POWER weather records under a controlled coupling strength. A sensor-guided gated multimodal fusion network (SG-GMF) was trained, and Grad-CAM, LayerCAM and SHAP explanations were scored with quantitative faithfulness metrics. A LangGraph agent used calibrated confidence and retrieved disease knowledge to accept or abstain. Laboratory accuracy reached 99.0% to 99.5%, but field accuracy after laboratory training was 27.1% to 42.4%. SG-GMF raised ConvNeXt field accuracy from 36.4% to 41.0%. Field calibration reduced calibration error from 0.35 to 0.07. Accepted diagnoses were 93% correct against 60% for abstained cases. Saliency leaf focus did not predict correctness, so reliable field diagnosis depends on calibrated abstention.</span> <span class="abstract-toggle" data-id="2612.08154">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.08154v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.08154v1) · [:material-content-copy: BibTeX](bibtex/2612.08154.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=llms-agents" data-tag="llms-agents">LLMs & agents</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=interpretability" data-tag="interpretability">Interpretability</a>
-    { .paper-tags }
-
--   #### Chromatic Gibbs Sampling for Long-Range Data Assimilation { #2612.07667 }
-
-    *Fanny Bodart, Gérôme Andry, François Rozet, Gilles Louppe* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.07667">Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state...</span><span class="abstract-full" id="full-2612.07667" hidden>Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state estimation, training generative models directly can be prohibitively expensive. The standard alternative is to compose models with short time horizons at inference. Existing composition methods, however, fail to sample from the target assimilation distribution, either due to approximations or intrinsic flaws. Drawing from the Gibbs sampling and graphical model literature, we introduce GiBBS, an iterative method for composing Markov-local generative models that provably converges to the target distribution under reasonable assumptions. We validate and ablate our method on the classical Ornstein-Uhlenbeck system, before scaling it to high-dimensional Kuramoto-Sivashinsky and turbulent Navier-Stokes systems. Across these experiments, GiBBS consistently and substantially improves upon its initial guess in few (1-16) cycles, highlighting its potential for operational assimilation.</span> <span class="abstract-toggle" data-id="2612.07667">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.07667v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.07667v1) · [:material-content-copy: BibTeX](bibtex/2612.07667.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones { #2612.07644 }
-
-    *Xiaoning Yu, Lei Liu, Wuyang Zhang, Jiahui Huang, Bin Li* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.07644">Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the...</span><span class="abstract-full" id="full-2612.07644" hidden>Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract, not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior seasons matches the supervised baseline, so case-specific skill comes from supervision, not from the zero-shot LLM. We release the briefings, reference baselines, test manifest, and code as a tropical cyclone testbed and a reusable protocol for scientific LLM agents.</span> <span class="abstract-toggle" data-id="2612.07644">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.07644v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.07644v1) · [:fontawesome-brands-github: Code](https://github.com/USTC-AI4EEE/StormDesk) · [:material-content-copy: BibTeX](bibtex/2612.07644.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=llms-agents" data-tag="llms-agents">LLMs & agents</a> <a class="md-tag" href="/explore/?t=tropical-cyclones" data-tag="tropical-cyclones">Tropical cyclones</a>
-    { .paper-tags }
-
--   #### Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies { #2612.07289 }
-
-    *Dat Huu Nguyen, Ngoan Thi Dang, Tuan Anh Bui, Phong Binh Nguyen* · Dec 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2612.07289">Data-driven weather models provide no calibrated probability of station heavy rainfall, and a newly adopted model has a short forecast archive for training post-processing. In central Viet Nam...</span><span class="abstract-full" id="full-2612.07289" hidden>Data-driven weather models provide no calibrated probability of station heavy rainfall, and a newly adopted model has a short forecast archive for training post-processing. In central Viet Nam (10.5-20.4 deg N), where September-December rains on the windward side of the Truong Son range generate floods on short, steep rivers, we evaluated probabilistic post-processing across 44 coastal, lowland, mountain, and island synoptic stations. For daily rainfall above the station 95th percentile, we quantified how long perfect-prognosis post-processing (PP) trained on 21 seasons of ERA5 remains competitive with model output statistics (MOS) trained on N seasons of GraphCast_small forecasts, and compared four ways of combining the two on seven held-out seasons and two further forecast systems (Pangu-Weather and IFS HRES). PP matched or outperformed two-season MOS up to a validity horizon of 5.5 days (90% interval: 4.1-7.2 days), and MOS did not significantly outperform PP at leads 1-5 days even with eight training seasons. Spatially, PP was not outperformed within nine days at ten stations, seven of them on the windward slopes or at the foot of the Truong Son range, whereas MOS overtook PP within 1-2.5 days at several coastal and island stations. Among hybrid strategies, lead-dependent blending of PP and MOS was never significantly worse than either component across all three forecast systems. During the severe October-November 2020 floods, both PP and the lead-dependent blend retained greater warning value than two-season MOS at lead times of 8-9 days.</span> <span class="abstract-toggle" data-id="2612.07289">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.07289v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.07289v1) · [:material-content-copy: BibTeX](bibtex/2612.07289.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=daily" data-tag="daily">Daily</a>
     { .paper-tags }
 
 </div>

@@ -8,11 +8,24 @@ hide:
 
 # Air Quality & Composition
 
-<p class="page-meta" markdown="span">80 papers · page 1 of 3 · <a href="../../bib/air-quality-composition.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">81 papers · page 1 of 3 · <a href="../../bib/air-quality-composition.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars { #2612.20405 }
+
+    *Minjong Cheon* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.20405">Weather forecasts are needed for the entry, descent, landing and surface operations of Mars missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars...</span><span class="abstract-full" id="full-2612.20405" hidden>Weather forecasts are needed for the entry, descent, landing and surface operations of Mars missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars reanalyses have so far been deterministic, and their dust forecasts have not been shown to improve on persistence. Here we develop Mars-ENS, a lightweight ensemble model with 20 million parameters, which is trained on the OpenMARS reanalysis to predict winds and temperature on 35 levels, surface pressure, surface temperature, CO2 ice and the column dust optical depth up to 10 sols ahead. In two Mars years that were not used during development (1,062 forecasts of 50 members), the ensemble mean of Mars-ENS has a lower root-mean-square error than persistence and climatology baselines in 95% of all combinations of variable and lead time; the surface pressure error is 3.1 Pa at 1 sol and 8.5 Pa at 10 sols. Against a spherical Fourier neural operator and a U-Net trained on the same data, the error is lower in 96% and 99.9% of the combinations. Its probabilistic forecasts of dust growth reach areas under the ROC curve of 0.74-0.85. Prescribed-dust and leave-one-storm-out experiments on global dust storms show that Mars-ENS reproduces the atmospheric response to the 2018 storm once the dust is given, with errors 18-33% lower in the free atmosphere, and that the growth of a global storm is forecast only for storms contained in the training years. A sparse autoencoder traces this forecast growth to ten of 2,048 internal features of the network, some of which are active only in the year of a training storm. Mars-ENS thus provides a probabilistic reference for weather prediction on Mars that can be trained in less than eight hours on one graphics processing unit (GPU).</span> <span class="abstract-toggle" data-id="2612.20405">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.20405v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.20405v1) · [:material-content-copy: BibTeX](../../bibtex/2612.20405.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=neural-operators" data-tag="neural-operators">Neural operators</a> <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=efficiency" data-tag="efficiency">Efficiency</a>
+    { .paper-tags }
 
 -   #### Observation-driven joint forecasts of urban weather and air pollution across China { #2612.16758 }
 
@@ -366,19 +379,6 @@ hide:
 
     [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.18251v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.18251v1) · [:material-content-copy: BibTeX](../../bibtex/2604.18251.bib){ .bibtex-link }
     { .paper-links }
-
--   #### GCA Framework: A GCC Countries-Grounded Dataset and Agentic Pipeline for Climate Decision Support { #2604.12306 }
-
-    *Muhammad Umer Sheikh, Khawar Shehzad, Salman Khan, Fahad Shahbaz Khan, Muhammad Haris Khan* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.12306">Climate decision-making in the GCC states increasingly demands systems that can translate heterogeneous scientific and policy evidence into actionable guidance, yet general-purpose large language...</span><span class="abstract-full" id="full-2604.12306" hidden>Climate decision-making in the GCC states increasingly demands systems that can translate heterogeneous scientific and policy evidence into actionable guidance, yet general-purpose large language models (LLMs) remain weak both in region-specific climate knowledge and grounded interaction with geospatial and forecasting tools. We present the GCA framework, which unifies (i) GCA-DS, a curated multimodal dataset grounded in the GCC states, and (ii) Gulf Climate Agent (GCA), a tool-augmented agent for climate analysis. GCA-DS comprises 200k question--answer pairs spanning governmental policies and adaptation plans, NGO and international frameworks, academic literature, and event-driven reporting on heatwaves, dust storms, and floods, complemented with remote-sensing inputs that couple imagery with textual evidence. Building on this foundation, the GCA agent orchestrates a modular tool pipeline grounded in real-time and historical signals and geospatial processing that produces derived indices and interpretable visualizations. Finally, we benchmark open and proprietary LLMs on climate tasks in the GCC states and show that domain fine-tuning and tool integration substantially improve reliability over general-purpose baselines.</span> <span class="abstract-toggle" data-id="2604.12306">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.12306v3) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.12306v3) · [:material-content-copy: BibTeX](../../bibtex/2604.12306.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=llms-agents" data-tag="llms-agents">LLMs & agents</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a> <a class="md-tag" href="/explore/?t=benchmarks-datasets" data-tag="benchmarks-datasets">Benchmarks & datasets</a>
-    { .paper-tags }
 
 </div>
 
