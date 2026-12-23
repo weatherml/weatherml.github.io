@@ -47477,3 +47477,471 @@
     grid.
   arxiv_categories:
   - cs.LG
+- category: Climate Modeling
+  title: Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy
+    Imbalance
+  authors: Senne Van Loon, Maria Rugenstein, Norman G. Loeb
+  year: 2026
+  arxiv: 2612.36256v1
+  abstract: During 2001-2025, instantaneous radiative forcing increased mainly in
+    the longwave, yet Earth's energy imbalance grew because the planet absorbed more
+    sunlight. We use a neural network trained on climate model simulations to estimate
+    the radiative response to observed surface temperature patterns. We subtract this
+    response from satellite fluxes to estimate effective radiative forcing, then subtract
+    instantaneous forcing to infer forcing adjustments. Shortwave adjustments account
+    for $0.70\,[0.27,1.12]\,\mathrm{W\,m^{-2}}$ of the observed $0.88\,[0.56,1.19]\,\mathrm{W\,m^{-2}}$
+    per decade increase in absorbed sunlight (90% intervals). In the longwave, our
+    central estimates indicate that adjustments nearly offset the increase in instantaneous
+    forcing. Effective radiative forcing thus increased almost entirely in the shortwave.
+    Over 2001-2019, radiative response trends in coupled and atmosphere-only models
+    span our global estimate, but models generally underestimate the shortwave forcing
+    trend, particularly in the Southern Hemisphere. Understanding what sets the magnitude
+    of forcing adjustments would help assess how long Earth's growing energy imbalance
+    will persist.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Nowcasting
+  title: Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from
+    a Thunderstorm-Nowcasting Experiment
+  authors: Christoph Metzl, Kianusch Vahid Yousefnia, Tobias Bölle
+  year: 2026
+  arxiv: 2612.35333v1
+  abstract: Large language model agents can read and edit the weights of a trained
+    neural network directly, without any training. This concept, called weight-space
+    programming, has drawn rapid attention and broad claims across multiple scientific
+    fields. We therefore propose to investigate whether such edits can improve thunderstorm
+    nowcasting. This study gives agents from three vendors a published convolutional
+    network that nowcasts lightning 3~h ahead, under a protocol fixed in advance that
+    excludes numerical optimization. One edit is selected and evaluated on an independent
+    season. All three agents build their solution on the common practice that lightning
+    events are overrepresented during the training of the nowcasting model. Two of
+    them infer that the network forecasts too much lightning specifically most strongly
+    away from existing storms, and wire a correction into the network. The selected
+    edit clearly improves on the unchanged network. On the independent season, however,
+    it does not perform better than a simple two-parameter recalibration, although
+    it beats that recalibration on held-out days of the development season. We draw
+    three lessons. First, the agents recognize a known bias and combine established
+    corrections against it, which is not a new source of skill but the specific approach
+    is new to nowcasting. Second, gains over an unchanged network can overstate the
+    added value of weight editing, so edits should be compared against routine post-processing.
+    Third, an improvement on held-out days may not persist across seasons, so edits
+    should be evaluated on several independent seasons.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Climate Modeling
+  title: Grey Swan Tropical Cyclone Risk in an AI Climate Emulator
+  authors: Jing-Yi Zhuo, Gabriel A. Vecchi, Wenchang Yang
+  year: 2026
+  arxiv: 2612.31813v1
+  abstract: The risk of catastrophic tropical cyclones (TCs) is difficult to estimate
+    from just a few decades of observations. Here we use an AI climate emulator (ACE2)
+    to generate 300 alternative histories of the past four decades, yielding 12,000
+    simulation years. Although ACE2 was not designed for TCs, it reproduces observed
+    TC activity as well as or better than two widely used TC hazard models, and its
+    estimates of global population exposure and wind loss are close to those derived
+    from observed tracks. We find that storm intensity alone does not reliably identify
+    the most damaging storms, whose impacts depend strongly on where damaging winds
+    encounter people and assets. Small shifts in track, driven by atmospheric variability,
+    can therefore lead to vastly different impacts from storms in nearly identical
+    states. Revisiting historical catastrophes through simulated storm analogs reveals
+    plausible "grey swan" scenarios in which damaging winds reach cities the original
+    storms missed. The Katrina analog can bring hurricane-force winds to Houston and
+    produces 19 times the loss estimated from Katrina's historical track. Large AI
+    ensembles can thus identify disasters that coastal communities have not yet experienced
+    and estimate their likelihood.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Climate Modeling
+  title: 'JCM-NN: Online Training of a Neural Network Convection Emulator Through
+    the Dynamics and Physics of a Differentiable General Circulation Model'
+  authors: Yilun Han, LaKeta Kemp, Guang J. Zhang, Duncan Watson-Parris
+  year: 2026
+  arxiv: 2612.31711v1
+  abstract: Neural network parameterizations of moist physics are usually trained
+    offline, and their errors appear only after coupling. Online training through
+    a differentiable model could reduce such biases, but unstable gradients have hindered
+    it. We couple ResCu, a convection emulator trained on superparameterized simulations,
+    to the differentiable JAX Circulation Model with ECHAM physics and fine-tune it
+    online against ERA5 with the adjoint through its dynamics and physics. To our
+    knowledge, this is the first such fine-tuning of an offline-trained convection
+    emulator. Lengthening the window from 1 to 4 days, clipping gradients and small
+    learning rates mitigated the gradient explosion and made the training work here.
+    With prescribed ERA5 surface fluxes, online training improves precipitation in
+    60-day hindcasts and stable five-year integrations. These fluxes preclude a like-for-like
+    comparison with coupled forecast systems. Temperature and moisture biases remain
+    in the free troposphere, although longer windows reduce them.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Regional Models
+  title: 'ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected
+    climate projections over Switzerland'
+  authors: Shivanshi Asthana, Erwan Koch, Sven Kotlarski, Tom Beucler
+  year: 2026
+  arxiv: 2612.31163v2
+  abstract: 'Regional climate models (RCMs) remain too coarse for local impact assessments,
+    while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning
+    super-resolution (SR) could bridge this gap, but SR is mostly evaluated in idealised
+    ''paired'' settings, with coarse inputs derived from fine-scale observations.
+    However, climate projections often require applying SR to bias-corrected (BC)
+    runs with no daily correspondence to observations (''unpaired'' setup). It is
+    unclear what BC, SR and their interaction each contribute, and how the result
+    compares with gridwise BC methods. Our ALP-FINEv1.0 framework separates the two:
+    BC of RCM projections at their native ~12 km resolution, followed by SR trained
+    on 1 km MeteoSwiss Spatial Analysis. For daily temperature and precipitation over
+    Switzerland, we demonstrate our approach using three BC methods in combination
+    with a deterministic U-Net and two generative SR models (residual diffusion and
+    full-field conditional flow matching). We apply this BC+SR approach to three CMIP6
+    EUROCORDEX RCM simulations (SSP3-7.0), and undertake evaluation in both setups
+    using a nine-year independent test set (2015--2023). While in the ''paired'' setting,
+    SR models outperform interpolation, the relative performance depends on the BC
+    method in the ''unpaired'' setup, with univariate BC providing the most robust
+    inputs to SR models. ''Paired'' benchmarks are thus an incomplete test of SR for
+    climate projections, for which testing robustness to bias-corrected inputs, not
+    only to warming, should become the standard. On trend preservation, all BC-SR
+    chains stay within ~ 0.1 deg. of warming simulated by the RCM, whereas precipitation
+    changes are largely affected by the BC method. Overall, combining univariate BC
+    with SR offers an affordable route to km-scale projections where well-tuned km-scale
+    dynamical ensembles remain unavailable.'
+  arxiv_categories:
+  - physics.ao-ph
+  - cs.LG
+- category: Climate Modeling
+  title: An Evaluation of Hot and Dry Compound Extremes in AI Climate Models
+  authors: Ashley E. Dwyer, Elizabeth A. Barnes
+  year: 2026
+  arxiv: 2612.31133v1
+  abstract: Hot and dry extremes that occur at the same time, in the same place, have
+    long garnered attention due to their potential to significantly impact the environment,
+    agriculture, and human health. Here, we provide a first look at their simulation
+    in five AI climate models, as part of the first AI Model Intercomparison Project
+    (AIMIP). We evaluate the simulated monthly frequencies in their raw form compared
+    to observational products over the last 45 years, as well as after applying a
+    simple bias correction. When analyzing raw frequencies, the AIMIP models better
+    agree with observed frequencies compared to a subset of dynamical models from
+    the Atmospheric Model Intercomparison Project due to reduced mean biases in the
+    AI models. When bias corrected, both sets of models largely agree with observational
+    frequencies. The AI models demonstrate realistic covariances between temperature
+    and precipitation, despite never being directly trained to optimize cross-variable
+    relationships. Overall, these results present a somewhat promising view of current
+    AI climate models' ability to simulate monthly-mean hot and dry compound extremes
+    even though the models struggle with seasonality in some regions. Further improvement
+    of extremes in AI climate models could prove the models' applicability as an alternative
+    or complement to dynamical models to reproduce compound events.
+  arxiv_categories:
+  - physics.ao-ph
+- category: Regional Models
+  title: 'Machine-learning-based thunderstorm guidance from NWP: Quantification of
+    the benefit of convection-permitting simulations'
+  authors: Kianusch Vahid Yousefnia, Guido Schröder, Manuel Baumgartner, Cristina
+    Primo Ramos, Tobias Bölle
+  year: 2026
+  arxiv: 2612.31047v1
+  abstract: Convection-permitting ensembles are expected to provide better thunderstorm
+    guidance than convection-parameterizing ensembles, but their computational cost
+    limits domain and ensemble sizes. We investigate whether machine-learning (ML)
+    postprocessing changes the relative value of the two model types for hourly lightning
+    forecasts up to 48 h. We compare forecasts over Central Europe from the convection-permitting
+    ICON-D2-EPS (2 km, 20 members) and the convection-parameterizing ICON-EU-EPS (13
+    km, 40 members) of the German Meteorological Service, initialized daily in summer
+    2025. Each ensemble is postprocessed with a neural network that infers the probability
+    of lightning from vertical profiles of NWP state variables, and with a neighborhood
+    method based on the Lightning Potential Index (LPI). For ICON-D2-EPS, we use an
+    existing ML model; for ICON-EU-EPS, we train SALAMA-EU on ICON-DREAM reanalysis.
+    All systems predict lightning within 15 km and 1 h observed by the ground-based
+    LINET network. When its member-wise output is averaged over the ensemble, SALAMA-EU
+    retains its reanalysis skill in terms of resolution, and a saliency analysis indicates
+    physically plausible patterns. With LPI-based guidance, the convection-permitting
+    ensemble is more skillful at nearly all forecast hours. With ML-based guidance,
+    its advantage is limited to the first 18 forecast hours, after which both are
+    equally skillful. This shift mainly results from SALAMA-EU clearly outperforming
+    LPI-based ICON-EU-EPS guidance; from forecast hour 3 on, it is competitive with
+    the LPI-based guidance from the convection-permitting ensemble. ML-based postprocessing
+    can thus substantially change the relative value of convection-permitting and
+    convection-parameterizing ensembles for thunderstorm guidance.
+  arxiv_categories:
+  - physics.ao-ph
+  - cs.LG
+- category: Global Models
+  title: Representational Similarity Across AI Weather Models
+  authors: Kirsten I. Tempest, Matthias Beylich, Luis Peralt, George C. Craig
+  year: 2026
+  arxiv: 2612.30599v1
+  abstract: AI weather models produce skilful forecasts competitive with traditional
+    Numerical Weather Prediction, but it remains unclear whether these independently
+    developed models learn similar internal representations. We investigate representational
+    similarity across six AI weather models, which comprise three variants of WeatherNext
+    1 Graph (GraphCast), AIFS-CRPS, Aurora and ArchesWeather, using five similarity
+    metrics which include CKA and orthogonal Procrustes. Spatial and temporal variability
+    in the atmosphere is often dominated by climatological latitude and seasonal variations
+    that obscure the effects of synoptic weather systems. To account for this, we
+    construct a null calibration of the metrics that preserves the large-scale structure,
+    making the metrics more responsive to similarity in the representation of weather
+    systems. We find non-zero calibrated similarity between all model pairs, strongest
+    and most consistent within the GraphCast family, while rankings among the other
+    models depend on the metric and spatial data used. In contrast, calibrated similarity
+    between untrained versions of the models is low for nearly all pairs, indicating
+    that the similarity is predominantly acquired through training. Global CKA relationships
+    remain stable throughout the year, whereas regional comparisons show greater seasonal
+    variability, particularly in the midlatitudes. We also assessed representational
+    similarity across processor depth in individual models. GraphCast and AIFS-CRPS
+    representations evolve relatively smoothly, whereas Aurora and ArchesWeather change
+    more strongly due to processor-layer boundaries. Together, these results suggest
+    partially shared representations of atmospheric states, whose organisation and
+    construction differ across models, and demonstrate the importance of calibrated,
+    multi-metric analysis.
+  arxiv_categories:
+  - physics.ao-ph
+  - cs.LG
+- category: Other
+  title: Improved resilience estimates show diverging trends in tropical forest properties
+  authors: Hoong Chen Teo, Lana L. Blaschke, Zhen Qian, Sebastian Bathiany, Niklas
+    Boers
+  year: 2026
+  arxiv: 2612.28638v1
+  abstract: Tropical forests are major carbon sinks and biodiversity hotspots. Emerging
+    evidence indicates that climate and environmental change reduces their resilience,
+    measured as the post-disturbance recovery rate. Resilience changes are commonly
+    inferred from critical slowing down (CSD) indicators computed from natural vegetation
+    fluctuations, but these indicators correlate only moderately with observed recovery
+    rates and can be biased in multi-instrument satellite products. Here we show that
+    directly predicting resilience from environmental variables with machine learning
+    provides more reliable estimates of tropical forest resilience. Random forest
+    models using climate and environmental variables predict vegetation state (Pearson's
+    r = 0.65-0.87) and empirical recovery rates (r = 0.29-0.61) of three optical and
+    three microwave-derived vegetation products, outperforming the best CSD indicator
+    for every product (r = 0.02-0.33). Over 1989-2023, predicted resilience trends
+    under warming and atmospheric drying diverge between vegetation variables, with
+    increasing resilience across 60-83% of grid cells in canopy greenness and photosynthesis
+    products, but decreasing resilience across 60-85% in vegetation water content
+    and aboveground biomass products. This divergence holds across most Amazon and
+    African forests, with the models linking the decreases more to temperature than
+    precipitation trends. Resilience assessments therefore need to consider different
+    responses of tropical forest properties to environmental change.
+  arxiv_categories:
+  - physics.geo-ph
+  - physics.ao-ph
+- category: Ocean & Sea Ice
+  title: Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2
+  authors: James P. C. Duncan, Troy Arcomano, Spencer K. Clark, Elynn Wu, Brian Henn,
+    Anna Kwa, Jeremy McGibbon, W. Andre Perkins, Adam Subel, Surya Dheeshjith, William
+    J. Hurlin, Mitchell Bushuk, Alistair Adcroft, Christopher Bretherton, Laure Zanna,
+    Oliver Watt-Meyer
+  year: 2026
+  arxiv: 2612.27511v1
+  abstract: 'Autoregressive machine learning global climate model emulators can run
+    large ensemble simulations on consumer grade hardware at a small fraction of the
+    time and energy required by traditional models. We present SamudrACE2, a second
+    generation coupled global climate model emulator trained on simulation outputs
+    from NOAA Geophysical Fluid Dynamics Laboratory''s CM4.0. SamudrACE2 can produce
+    realistic trajectories under both pre-industrial control and 1%-increasing CO2
+    forcing scenarios and generalizes to periods of low and high CO2 concentrations
+    that were held-out from its training set. In fully coupled abrupt 4xCO2 simulations
+    we show that SamudrACE2 approximately matches CM4.0''s atmosphere and ocean response
+    in 90-day rollouts. This is enabled by three key updates in SamudrACE2: 1) Combined
+    training on pre-industrial control and 1%-increasing CO2 simulation outputs as
+    well as training SamudrACE2''s atmosphere component following Clark et al. (2026)
+    to disentangle the effects of sea surface temperature and CO2. 2) Modifying SamudrACE2''s
+    ocean component to use residual prediction of the 3D potential temperature, resulting
+    in a more accurate ocean thermodynamic evolution. 3) Enforcing global energy conservation
+    via temperature corrections in both the atmosphere and the ocean, where the correction
+    balances the energy flux at the ocean surface. Together these developments represent
+    a new milestone in coupled global climate model emulation on the path toward CMIP
+    DECK-readiness. However, deviations emerge in a 150-year abrupt 4xCO2 run, particularly
+    in the vertical distribution of ocean heat uptake. During the first 20 years,
+    SamudrACE2 warms the upper 300 m of the ocean too slowly and places excess heat
+    between 300 m and 2000 m, suggesting that additional innovation may be necessary
+    in training data, model architecture, and/or physical constraints for best generalizability.'
+  arxiv_categories:
+  - physics.ao-ph
+  - cs.LG
+- category: Air Quality & Composition
+  title: A Divergence-Based Gaussian Process Framework For Emission Quantification
+    And Uncertainty Estimation From Synthetic Satellite Observations
+  authors: Anssi Koskinen, Janne Nurmela, Teemu Härkönen, Johanna Tamminen
+  year: 2026
+  arxiv: 2612.37073v1
+  abstract: 'In this work, we present a divergence-based Gaussian process framework
+    for quantifying emissions from point sources using satellite observations of atmospheric
+    carbon dioxide (CO2) column concentrations. The method is based on Gauss''s divergence
+    theorem, which relates total emissions within a region to the spatially integrated
+    divergence of the atmospheric CO2 flux. The wind and concentration fields are
+    modeled using Gaussian processes, enabling estimation of concentration gradients
+    and the resulting CO2 flux divergence through analytical differentiation. The
+    resulting framework provides probabilistic estimates of CO2 emissions from individual
+    satellite overpasses together with principled uncertainty quantification. The
+    method is evaluated using synthetic CO2 observations from the upcoming CO2 Monitoring
+    (CO2M) constellation. The estimated emissions are comparable in accuracy to established
+    methods, with a small negative bias of approximately 1 Mt/yr. The estimated uncertainties
+    yield reliable intervals: around 68 % and 95 % of the true emissions fall within
+    one- and two-standard-deviation intervals, respectively. Natural extensions of
+    the framework include, for example, incorporating observations of co-emitted nitrogen
+    dioxide (NO2) into the model. Furthermore, since our approach yields spatially
+    continuous emission fields, it could be combined with time-domain filtering to
+    estimate emissions continuously over time. An important next step is to apply
+    the method to real satellite observations.'
+  arxiv_categories:
+  - stat.AP
+  - physics.ao-ph
+  - physics.data-an
+- category: Data Assimilation
+  title: Sequential Data Assimilation using Rolling Diffusion Models with Editable
+    History
+  authors: Weibin Chen, Taos Transue, Bohan Chen, Hong Zhang, Bao Wang, So Takao
+  year: 2026
+  arxiv: 2612.37501v1
+  abstract: Data assimilation (DA) combines dynamical models with observations to
+    estimate the hidden states of complex systems. Classical methods such as the ensemble
+    Kalman filter struggle under highly non-Gaussian dynamics, while existing diffusion-based
+    approaches are either fixed-window smoothers or bias-prone online filters. We
+    introduce Rolling Diffusion Data Assimilation (RDA), which uses rolling diffusion
+    models for forecasting, and assimilating data sequentially by guiding the denoising
+    process with observations. Additionally, we propose a new rolling diffusion architecture
+    with editable history blocks that can revise past frames as new observations arrive.
+    For an idealized version with exact conditional denoising, our analysis identifies
+    the limiting window posterior and bounds its discrepancy from the full filtering
+    distribution under strong mixing. Across a range of nonlinear dynamical systems,
+    from low-dimensional chaotic dynamics to high-dimensional geophysical settings,
+    RDA matches or outperforms both classical and ML-based filtering methods, especially
+    under sparse and nonlinear observations. Code is available at https://github.com/totony4real/RDA.
+  arxiv_categories:
+  - cs.LG
+  github: https://github.com/totony4real/RDA
+- category: Other
+  title: 'GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation
+    Models'
+  authors: Qisheng Xu, Liyuan Wang, Kanglei Zhou, Ming Feng, Yutao Dou, Huaimin Wang,
+    Kele Xu
+  year: 2026
+  arxiv: 2612.36999v1
+  abstract: 'Weather and climate foundation models must accommodate evolving prediction
+    needs, yet existing adaptation typically assumes a static lifecycle in which each
+    task is learned independently from the same pretrained checkpoint. We systematically
+    investigate continual learning (CL) under sequential access to task data across
+    three settings: variable CL expands atmospheric targets, regional CL extends geographical
+    coverage, and climate-projection CL introduces new response objectives. We find
+    that forgetting is strongly scenario-dependent. Direct sequential adaptation remains
+    effective under compatible task shifts but severely degrades earlier capabilities
+    when prediction objectives change. Cross-task transfer is also uneven and directional.
+    Motivated by these findings, we propose Graph-guided Update Selection and Transfer
+    (\textbf{GUST}), which stores acquired knowledge in frozen low-rank adapters and
+    selectively composes their updates through a temporally ordered task graph guided
+    by structured relations, learned task geometry, and online transfer feedback.
+    GUST achieves the strongest overall acquisition-retention trade-off among CL methods.
+    In variable CL, it obtains an average relative wRMSE of 1.10 and reduces relative
+    forgetting from 39.55\% to 9.67\%. In regional CL, it achieves a relative wRMSE
+    of 1.04 and a mean 6.03\% relative wRMSE increase across the five previously acquired
+    regions. In climate-projection CL, it achieves the lowest oracle-normalized error
+    among continual-learning methods on all four metrics. These results identify when
+    dedicated CL is necessary and provide an effective avenue for long-term evolution
+    of weather and climate foundation models.'
+  arxiv_categories:
+  - cs.LG
+  - cs.AI
+- category: Other
+  title: Abstention-Aware Veracity Annotation of Multimodal Climate Posts
+  authors: Matteo Pourcine, Hamed Ghodrati, Rana Farah, Nicolas Rutherford
+  year: 2026
+  arxiv: 2612.34175v1
+  abstract: 'LLM-based veracity labelling often assigns a label to every item, whether
+    or not the item can be judged. We annotate CliME, 2 579 multimodal climate-related
+    posts released without veracity labels, with a jury of five vision-language models
+    from four pretraining lineages. Annotators state the proposition they evaluate
+    and may abstain; a post is labelled when at least two decide and a majority agrees.
+    Under the released guideline, 985 posts (38.2 %) are labelled, abstention is strongly
+    shared across annotators, and pairwise verdict k ranges from 0.50 to 0.86. Removing
+    any single annotator changes coverage but reverses no label. Against GPT-4o labels
+    from prior work, the jury agrees on 91.4 % of 257 shared posts; every disagreement
+    that can be located in GPT-4o''s own four-class scheme falls on a post it labels
+    misleading or unverifiable. A domain expert with access to external sources, blind
+    to the jury, adjudicated a stratified sample of 79 posts: the expert agrees with
+    the jury label on 32 of the 44 labelled posts decided (k = 0.48) and on 14 of
+    15 posts decided unanimously by all five annotators, every disagreement is a post
+    the jury labels accurate and the expert misleading, and on the posts where the
+    jury and GPT-4o disagree the expert sides with each about equally often. On the
+    preliminary question of whether a post is checkable, agreement is near chance
+    under the original guideline (k = 0.041 for the most divergent pair), but a one-dimensional
+    Rasch model with one threshold per annotator fits the response patterns better
+    than latent-class alternatives: annotators share a criterion and differ in where
+    they set it. Requiring the annotator to name the settling record halves the threshold
+    dispersion at a large cost in coverage.'
+  arxiv_categories:
+  - cs.AI
+- category: Other
+  title: DENFIS-Informed Reanalysis-Based Wind Speed Forecasting for MPPT Control
+  authors: Floyd L. Mabiala, Atanda Raji, Mohamed T. E. Kahn, Clement N. Nyirenda
+  year: 2026
+  arxiv: 2612.31739v1
+  abstract: Maximum Power Point Tracking (MPPT) in variable-speed Wind Energy Conversion
+    Systems (WECSs) remains challenging under stochastic wind conditions due to nonlinear
+    system dynamics and the reactive nature of conventional controllers. This paper
+    presents a historical wind data-informed and forecast-augmented Dynamic Evolving
+    Neuro-Fuzzy Inference System based MPPT controller for a Permanent Magnet Synchronous
+    Generator (PMSG)-based WECS. Historical wind-speed data from Cape Town are used
+    to develop the DENFIS controller, while a Focused Time-Delay Neural Network (FTDNN)
+    predicts wind-speed variations to support anticipatory control. The proposed approach
+    is evaluated in MATLAB/Simulink under Regions II and III operating conditions.
+    Results show that the controller maintains the optimal tip-speed ratio and power
+    coefficient while ensuring stable power regulation under high wind speeds. Compared
+    with the baseline DENFIS model using measured wind-speed inputs, the forecast-assisted
+    controllers maintain comparable tracking performance and energy-conversion efficiency,
+    while reducing peak, rise, and delay times by more than 98%. These results demonstrate
+    that integrating wind-speed forecasting with DENFIS enhances transient response
+    and reduces control lag, making the proposed framework a promising solution for
+    intelligent MPPT control in PMSG-based WECSs.
+  arxiv_categories:
+  - cs.LG
+- category: Regional Models
+  title: 'ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting'
+  authors: Yifei Ding, Jindong Tian, Ronghui Xu, Chenjuan Guo, Bin Yang
+  year: 2026
+  arxiv: 2612.28822v1
+  abstract: 'Regional weather forecasting is crucial for many domains such as transportation,
+    energy and disaster prevention. Existing data-driven methods typically perform
+    global forecasting directly or build weather forecasting systems tailored to specific
+    regions. However these paradigms present two key limitations: (1) generalization
+    across regions with different geographical locations and spatial extents, and
+    (2) filtering relevant global information to guide regional prediction. To address
+    these challenges, we propose ARGO, a regional--global joint method for region-flexible
+    weather forecasting. To support regions with varying locations and spatial extents,
+    ARGO combines Geo-aware Position Encoding (GaPE), random regional sampling, and
+    an auxiliary alignment loss to learn transferable forecasting patterns and compatible
+    geographical representations. To filter global information, a Global Token Router
+    (GTR) selects relevant nearby and remote tokens while retaining broad global context,
+    followed by latent-space cross-attention for regional--global fusion. Experiments
+    at 0.25° resolution show that ARGO outperforms state-of-the-art baselines in regional
+    forecasting and generalizes across different regions without retraining from scratch.'
+  arxiv_categories:
+  - cs.AI
+- category: Downscaling
+  title: What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study
+    of Topographic Guidance
+  authors: Zihao Luo, Zhonghou Xu, Conrad Zorn, Emily M. Lane, Jingfeng Zhang
+  year: 2026
+  arxiv: 2612.27768v1
+  abstract: Simulating accurate, high-resolution flood maps with hydrodynamic models
+    on fine grids is computationally expensive and time-consuming for large catchments.
+    A cheaper and faster alternative is to simulate the flood on a coarse grid and
+    then apply flood map downscaling, which refines the resulting flood maps onto
+    a fine grid. To address the ill-posedness of the refinement, flood map downscaling
+    should be formulated as a guided super-resolution problem, with the fine-grid
+    topography as the guidance. However, most of the recent studies simply incorporate
+    the fine-grid topography and fuse it with the coarse-grid flood map at a single
+    scale. What the topography tells a flood map downscaling model remains poorly
+    understood. Therefore, we conduct an empirical study of topographic guidance on
+    a public benchmark. We first compare, to our knowledge, all open-source flood
+    map downscaling models. With the strongest of them, the Topography-Guided Progressive
+    Focused Transformer (TG-PFT), we remove and perturb the topographic features,
+    vary the fusion strategy of the fine-grid topography, and evaluate the model under
+    rainfall outside the training distribution and in an unseen catchment. Results
+    show that topographic guidance improves the prediction of the flood extent and
+    the water depths, with most of this improvement provided by the digital elevation
+    model (DEM). Fusing the fine-grid topography at every scale from the coarse to
+    the fine grid outperforms fusing it at a single scale or omitting it altogether.
+    The advantage of this multi-scale topographic guidance over single-scale fusion
+    increases with the downscaling factor. Furthermore, topographic guidance improves
+    out-of-distribution generalization and cross-catchment transferability. Our code
+    will be made publicly available.
+  arxiv_categories:
+  - cs.LG
+  - cs.CV
+  - physics.geo-ph

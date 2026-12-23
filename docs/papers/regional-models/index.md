@@ -8,11 +8,50 @@ hide:
 
 # Regional Models
 
-<p class="page-meta" markdown="span">75 papers · page 1 of 3 · <a href="../../bib/regional-models.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">78 papers · page 1 of 3 · <a href="../../bib/regional-models.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland { #2612.31163 }
+
+    *Shivanshi Asthana, Erwan Koch, Sven Kotlarski, Tom Beucler* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.31163">Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could...</span><span class="abstract-full" id="full-2612.31163" hidden>Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could bridge this gap, but SR is mostly evaluated in idealised 'paired' settings, with coarse inputs derived from fine-scale observations. However, climate projections often require applying SR to bias-corrected (BC) runs with no daily correspondence to observations ('unpaired' setup). It is unclear what BC, SR and their interaction each contribute, and how the result compares with gridwise BC methods. Our ALP-FINEv1.0 framework separates the two: BC of RCM projections at their native ~12 km resolution, followed by SR trained on 1 km MeteoSwiss Spatial Analysis. For daily temperature and precipitation over Switzerland, we demonstrate our approach using three BC methods in combination with a deterministic U-Net and two generative SR models (residual diffusion and full-field conditional flow matching). We apply this BC+SR approach to three CMIP6 EUROCORDEX RCM simulations (SSP3-7.0), and undertake evaluation in both setups using a nine-year independent test set (2015--2023). While in the 'paired' setting, SR models outperform interpolation, the relative performance depends on the BC method in the 'unpaired' setup, with univariate BC providing the most robust inputs to SR models. 'Paired' benchmarks are thus an incomplete test of SR for climate projections, for which testing robustness to bias-corrected inputs, not only to warming, should become the standard. On trend preservation, all BC-SR chains stay within ~ 0.1 deg. of warming simulated by the RCM, whereas precipitation changes are largely affected by the BC method. Overall, combining univariate BC with SR offers an affordable route to km-scale projections where well-tuned km-scale dynamical ensembles remain unavailable.</span> <span class="abstract-toggle" data-id="2612.31163">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.31163v2) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.31163v2) · [:material-content-copy: BibTeX](../../bibtex/2612.31163.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a> <a class="md-tag" href="/explore/?t=daily" data-tag="daily">Daily</a>
+    { .paper-tags }
+
+-   #### Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations { #2612.31047 }
+
+    *Kianusch Vahid Yousefnia, Guido Schröder, Manuel Baumgartner, Cristina Primo Ramos, Tobias Bölle* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.31047">Convection-permitting ensembles are expected to provide better thunderstorm guidance than convection-parameterizing ensembles, but their computational cost limits domain and ensemble sizes. We...</span><span class="abstract-full" id="full-2612.31047" hidden>Convection-permitting ensembles are expected to provide better thunderstorm guidance than convection-parameterizing ensembles, but their computational cost limits domain and ensemble sizes. We investigate whether machine-learning (ML) postprocessing changes the relative value of the two model types for hourly lightning forecasts up to 48 h. We compare forecasts over Central Europe from the convection-permitting ICON-D2-EPS (2 km, 20 members) and the convection-parameterizing ICON-EU-EPS (13 km, 40 members) of the German Meteorological Service, initialized daily in summer 2025. Each ensemble is postprocessed with a neural network that infers the probability of lightning from vertical profiles of NWP state variables, and with a neighborhood method based on the Lightning Potential Index (LPI). For ICON-D2-EPS, we use an existing ML model; for ICON-EU-EPS, we train SALAMA-EU on ICON-DREAM reanalysis. All systems predict lightning within 15 km and 1 h observed by the ground-based LINET network. When its member-wise output is averaged over the ensemble, SALAMA-EU retains its reanalysis skill in terms of resolution, and a saliency analysis indicates physically plausible patterns. With LPI-based guidance, the convection-permitting ensemble is more skillful at nearly all forecast hours. With ML-based guidance, its advantage is limited to the first 18 forecast hours, after which both are equally skillful. This shift mainly results from SALAMA-EU clearly outperforming LPI-based ICON-EU-EPS guidance; from forecast hour 3 on, it is competitive with the LPI-based guidance from the convection-permitting ensemble. ML-based postprocessing can thus substantially change the relative value of convection-permitting and convection-parameterizing ensembles for thunderstorm guidance.</span> <span class="abstract-toggle" data-id="2612.31047">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.31047v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.31047v1) · [:material-content-copy: BibTeX](../../bibtex/2612.31047.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a> <a class="md-tag" href="/explore/?t=hourly" data-tag="hourly">Hourly</a> <a class="md-tag" href="/explore/?t=daily" data-tag="daily">Daily</a>
+    { .paper-tags }
+
+-   #### ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting { #2612.28822 }
+
+    *Yifei Ding, Jindong Tian, Ronghui Xu, Chenjuan Guo, Bin Yang* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.28822">Regional weather forecasting is crucial for many domains such as transportation, energy and disaster prevention. Existing data-driven methods typically perform global forecasting directly or build...</span><span class="abstract-full" id="full-2612.28822" hidden>Regional weather forecasting is crucial for many domains such as transportation, energy and disaster prevention. Existing data-driven methods typically perform global forecasting directly or build weather forecasting systems tailored to specific regions. However these paradigms present two key limitations: (1) generalization across regions with different geographical locations and spatial extents, and (2) filtering relevant global information to guide regional prediction. To address these challenges, we propose ARGO, a regional--global joint method for region-flexible weather forecasting. To support regions with varying locations and spatial extents, ARGO combines Geo-aware Position Encoding (GaPE), random regional sampling, and an auxiliary alignment loss to learn transferable forecasting patterns and compatible geographical representations. To filter global information, a Global Token Router (GTR) selects relevant nearby and remote tokens while retaining broad global context, followed by latent-space cross-attention for regional--global fusion. Experiments at 0.25° resolution show that ARGO outperforms state-of-the-art baselines in regional forecasting and generalizes across different regions without retraining from scratch.</span> <span class="abstract-toggle" data-id="2612.28822">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.28822v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.28822v1) · [:material-content-copy: BibTeX](../../bibtex/2612.28822.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=quarter-degree" data-tag="quarter-degree">0.25°</a>
+    { .paper-tags }
 
 -   #### Forecasting rapid intensity changes and inner-core evolution in tropical cyclones { #2612.26315 }
 
@@ -360,42 +399,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=classical-ml" data-tag="classical-ml">Classical ML</a> <a class="md-tag" href="/explore/?t=precipitation" data-tag="precipitation">Precipitation</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=sub-hourly" data-tag="sub-hourly">Sub-hourly</a>
-    { .paper-tags }
-
--   #### Skillful high-resolution weather forecasting independent of physical models { #2605.28153 }
-
-    *Pengcheng Zhao, Siqi Xiang, Weixin Jin, Zekun Ni, Jiang Bian, Zuliang Fang, Hongyu Sun, Bin Zhang et al.* · May 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2605.28153">Accurate and timely weather forecasts are critical for high-impact decisions in modern society. Machine-learning-based weather prediction is emerging as an alternative for producing initial...</span><span class="abstract-full" id="full-2605.28153" hidden>Accurate and timely weather forecasts are critical for high-impact decisions in modern society. Machine-learning-based weather prediction is emerging as an alternative for producing initial conditions, forecasts, and even both in end-to-end systems. These methods deliver predictions faster and often with higher skill than traditional numerical weather prediction (NWP). However, even end-to-end models typically rely on NWP-generated reanalyses for supervision, thereby inheriting the biases and resolution limitations of those NWPs, and limiting adaptation to settings where suitable reanalysis products are unavailable, infrequently updated, or expensive to produce. Here we introduce ObsCast, a regional system that generates both analysis and predictions, without using any NWP-derived data in either training or inference, while still achieving state-of-the-art performance in short-term high-resolution regional modeling. Over the contiguous United States and Europe, ObsCast outperforms operational NWP for near-surface variables through 18 h and produces skillful precipitation forecasts. It provides a simpler and more adaptable route to build and refine regional forecasting services directly from local observations, without the need to develop complex and costly traditional forecasting pipelines.</span> <span class="abstract-toggle" data-id="2605.28153">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2605.28153v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2605.28153v1) · [:material-content-copy: BibTeX](../../bibtex/2605.28153.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### AirCast-SR: A Foundation Model for Kilometer-Scale Atmospheric Super-Resolution via Latent Consistency Diffusion { #2605.26130 }
-
-    *Somnath Luitel, Manmeet Singh, Joshua Durkee, Abdullah Al Fahad, Naveen Sudharsan, Prabhjot Singh et al.* · May 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2605.26130">Operational weather prediction at kilometer scales remains computationally prohibitive for traditional numerical weather prediction (NWP) models, limiting forecast access for applications in energy,...</span><span class="abstract-full" id="full-2605.26130" hidden>Operational weather prediction at kilometer scales remains computationally prohibitive for traditional numerical weather prediction (NWP) models, limiting forecast access for applications in energy, agriculture, and disaster management that require fine-grained spatiotemporal detail. Here we introduce AirCast-SR, a foundation model for atmospheric super-resolution that downscales global AI weather forecasts from 0.25 degree (~28 km) to 1 km horizontal resolution at hourly temporal resolution, producing 67-hour forecasts of eight coupled surface variables simultaneously. EarthMind-SR employs a three-dimensional U-Net conditioned within a Latent Consistency Model (LCM) diffusion framework, trained on patch-based samples over the contiguous United States (CONUS) using GraphCast forecasts as input and NOAA's Analysis of Record for Calibration (AORC) as the target. The model achieves near-zero bias across all variables and lead times, and its radial power spectral density analysis demonstrates preservation of fine-scale atmospheric structure at wavelengths of 10 km to 100 km where coarser models lose spectral power. We validate EarthMind-SR across three CONUS case studies spanning winter, summer, and spring seasons, and demonstrate zero-shot global transferability over India and Germany using independent surface station observations without any retraining or fine-tuning. As an open-weights foundation model, EarthMind-SR establishes a new paradigm for kilometer-scale AI weather prediction and provides a platform for regional fine-tuning, distillation, and downstream applications in climate services and hazard forecasting.</span> <span class="abstract-toggle" data-id="2605.26130">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2605.26130v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2605.26130v1) · [:material-content-copy: BibTeX](../../bibtex/2605.26130.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a> <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=foundation-models" data-tag="foundation-models">Foundation models</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a> <a class="md-tag" href="/explore/?t=quarter-degree" data-tag="quarter-degree">0.25°</a> <a class="md-tag" href="/explore/?t=hourly" data-tag="hourly">Hourly</a>
-    { .paper-tags }
-
--   #### Exascale Hybrid Numerical-AI Ensembles for Operational Flood-Season Forecasting in East Asia: 15-km Decadal Hindcasts and 1-km High-Resolution Capability { #2605.24896 }
-
-    *Mengxuan Chen, Yunpu Xu, Qiuyan Sun, Han Zhang, Jiayi Lai, Zheng Zhou, Juepeng Zheng, Hongsong Meng et al.* · May 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2605.24896">Seasonal forecasting of summer rainfall in East Asia remains a grand challenge, as predictability at 3 to 6 month lead times is constrained by the spring predictability barrier, weak large-scale...</span><span class="abstract-full" id="full-2605.24896" hidden>Seasonal forecasting of summer rainfall in East Asia remains a grand challenge, as predictability at 3 to 6 month lead times is constrained by the spring predictability barrier, weak large-scale signals, and localized nonlinear convective extremes. We address this challenge with CAPES, which integrates a kilometer-resolution coupled regional model with atmosphere, land, and ocean components and a data-driven AI seasonal forecasting system. At 15 km resolution, the fused workflow combines 174 numerical members from varying start times, physics schemes, and parameter perturbations with 1,600 AI members generated from initial and physical perturbations. Using the full LineShine system, CAPES completes ten annual 1,774-member hindcasts for 2016 to 2025 within 14.6 hours, improving the mean prediction score from ECMWF's 71.8 to 75.9 and delivering a major gain in operational forecasting capability. The 1-km configuration further enables fine-scale typhoon simulation and establishes the feasibility of kilometer-scale fused ensemble forecasting on a one-week timescale.</span> <span class="abstract-toggle" data-id="2605.24896">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2605.24896v3) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2605.24896v3) · [:material-content-copy: BibTeX](../../bibtex/2605.24896.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=tropical-cyclones" data-tag="tropical-cyclones">Tropical cyclones</a> <a class="md-tag" href="/explore/?t=extremes" data-tag="extremes">Extremes</a> <a class="md-tag" href="/explore/?t=subseasonal-to-seasonal" data-tag="subseasonal-to-seasonal">Subseasonal to seasonal</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a> <a class="md-tag" href="/explore/?t=regional" data-tag="regional">Regional</a> <a class="md-tag" href="/explore/?t=km-scale" data-tag="km-scale">Km-scale</a>
     { .paper-tags }
 
 </div>

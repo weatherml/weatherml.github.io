@@ -8,11 +8,60 @@ hide:
 
 # Climate Modeling
 
-<p class="page-meta" markdown="span">332 papers · page 1 of 12 · <a href="../../bib/climate-modeling.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">336 papers · page 1 of 12 · <a href="../../bib/climate-modeling.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy Imbalance { #2612.36256 }
+
+    *Senne Van Loon, Maria Rugenstein, Norman G. Loeb* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.36256">During 2001-2025, instantaneous radiative forcing increased mainly in the longwave, yet Earth's energy imbalance grew because the planet absorbed more sunlight. We use a neural network trained on...</span><span class="abstract-full" id="full-2612.36256" hidden>During 2001-2025, instantaneous radiative forcing increased mainly in the longwave, yet Earth's energy imbalance grew because the planet absorbed more sunlight. We use a neural network trained on climate model simulations to estimate the radiative response to observed surface temperature patterns. We subtract this response from satellite fluxes to estimate effective radiative forcing, then subtract instantaneous forcing to infer forcing adjustments. Shortwave adjustments account for $0.70\,[0.27,1.12]\,\mathrm{W\,m^{-2}}$ of the observed $0.88\,[0.56,1.19]\,\mathrm{W\,m^{-2}}$ per decade increase in absorbed sunlight (90% intervals). In the longwave, our central estimates indicate that adjustments nearly offset the increase in instantaneous forcing. Effective radiative forcing thus increased almost entirely in the shortwave. Over 2001-2019, radiative response trends in coupled and atmosphere-only models span our global estimate, but models generally underestimate the shortwave forcing trend, particularly in the Southern Hemisphere. Understanding what sets the magnitude of forcing adjustments would help assess how long Earth's growing energy imbalance will persist.</span> <span class="abstract-toggle" data-id="2612.36256">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.36256v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.36256v1) · [:material-content-copy: BibTeX](../../bibtex/2612.36256.bib){ .bibtex-link }
+    { .paper-links }
+
+-   #### Grey Swan Tropical Cyclone Risk in an AI Climate Emulator { #2612.31813 }
+
+    *Jing-Yi Zhuo, Gabriel A. Vecchi, Wenchang Yang* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.31813">The risk of catastrophic tropical cyclones (TCs) is difficult to estimate from just a few decades of observations. Here we use an AI climate emulator (ACE2) to generate 300 alternative histories of...</span><span class="abstract-full" id="full-2612.31813" hidden>The risk of catastrophic tropical cyclones (TCs) is difficult to estimate from just a few decades of observations. Here we use an AI climate emulator (ACE2) to generate 300 alternative histories of the past four decades, yielding 12,000 simulation years. Although ACE2 was not designed for TCs, it reproduces observed TC activity as well as or better than two widely used TC hazard models, and its estimates of global population exposure and wind loss are close to those derived from observed tracks. We find that storm intensity alone does not reliably identify the most damaging storms, whose impacts depend strongly on where damaging winds encounter people and assets. Small shifts in track, driven by atmospheric variability, can therefore lead to vastly different impacts from storms in nearly identical states. Revisiting historical catastrophes through simulated storm analogs reveals plausible "grey swan" scenarios in which damaging winds reach cities the original storms missed. The Katrina analog can bring hurricane-force winds to Houston and produces 19 times the loss estimated from Katrina's historical track. Large AI ensembles can thus identify disasters that coastal communities have not yet experienced and estimate their likelihood.</span> <span class="abstract-toggle" data-id="2612.31813">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.31813v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.31813v1) · [:material-content-copy: BibTeX](../../bibtex/2612.31813.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=tropical-cyclones" data-tag="tropical-cyclones">Tropical cyclones</a>
+    { .paper-tags }
+
+-   #### JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model { #2612.31711 }
+
+    *Yilun Han, LaKeta Kemp, Guang J. Zhang, Duncan Watson-Parris* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.31711">Neural network parameterizations of moist physics are usually trained offline, and their errors appear only after coupling. Online training through a differentiable model could reduce such biases,...</span><span class="abstract-full" id="full-2612.31711" hidden>Neural network parameterizations of moist physics are usually trained offline, and their errors appear only after coupling. Online training through a differentiable model could reduce such biases, but unstable gradients have hindered it. We couple ResCu, a convection emulator trained on superparameterized simulations, to the differentiable JAX Circulation Model with ECHAM physics and fine-tune it online against ERA5 with the adjoint through its dynamics and physics. To our knowledge, this is the first such fine-tuning of an offline-trained convection emulator. Lengthening the window from 1 to 4 days, clipping gradients and small learning rates mitigated the gradient explosion and made the training work here. With prescribed ERA5 surface fluxes, online training improves precipitation in 60-day hindcasts and stable five-year integrations. These fluxes preclude a like-for-like comparison with coupled forecast systems. Temperature and moisture biases remain in the free troposphere, although longer windows reduce them.</span> <span class="abstract-toggle" data-id="2612.31711">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.31711v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.31711v1) · [:material-content-copy: BibTeX](../../bibtex/2612.31711.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a>
+    { .paper-tags }
+
+-   #### An Evaluation of Hot and Dry Compound Extremes in AI Climate Models { #2612.31133 }
+
+    *Ashley E. Dwyer, Elizabeth A. Barnes* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.31133">Hot and dry extremes that occur at the same time, in the same place, have long garnered attention due to their potential to significantly impact the environment, agriculture, and human health. Here,...</span><span class="abstract-full" id="full-2612.31133" hidden>Hot and dry extremes that occur at the same time, in the same place, have long garnered attention due to their potential to significantly impact the environment, agriculture, and human health. Here, we provide a first look at their simulation in five AI climate models, as part of the first AI Model Intercomparison Project (AIMIP). We evaluate the simulated monthly frequencies in their raw form compared to observational products over the last 45 years, as well as after applying a simple bias correction. When analyzing raw frequencies, the AIMIP models better agree with observed frequencies compared to a subset of dynamical models from the Atmospheric Model Intercomparison Project due to reduced mean biases in the AI models. When bias corrected, both sets of models largely agree with observational frequencies. The AI models demonstrate realistic covariances between temperature and precipitation, despite never being directly trained to optimize cross-variable relationships. Overall, these results present a somewhat promising view of current AI climate models' ability to simulate monthly-mean hot and dry compound extremes even though the models struggle with seasonality in some regions. Further improvement of extremes in AI climate models could prove the models' applicability as an alternative or complement to dynamical models to reproduce compound events.</span> <span class="abstract-toggle" data-id="2612.31133">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.31133v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.31133v1) · [:material-content-copy: BibTeX](../../bibtex/2612.31133.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=monthly" data-tag="monthly">Monthly</a>
+    { .paper-tags }
 
 -   #### DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk { #2612.26174 }
 
@@ -329,55 +378,6 @@ hide:
     { .paper-links }
 
     <a class="md-tag" href="/explore/?t=reinforcement-learning" data-tag="reinforcement-learning">Reinforcement learning</a> <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
-    { .paper-tags }
-
--   #### FASST: A Compact Stateless Atmosphere Model for Long-Term Ocean Coupling { #2610.36297 }
-
-    *Pratham Aggarwal, Duncan Watson-Parris, William E. Chapman* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.36297">Coupled climate simulations are computationally expensive, largely because of the atmosphere. We introduce FASST, a coupled climate model that retains the prognostic POP2 ocean while replacing the...</span><span class="abstract-full" id="full-2610.36297" hidden>Coupled climate simulations are computationally expensive, largely because of the atmosphere. We introduce FASST, a coupled climate model that retains the prognostic POP2 ocean while replacing the atmosphere and sea ice with lightweight U-Net emulators. The atmospheric emulator is diagnostic, predicting surface fluxes from the evolving ocean-ice state every $6$ simulated hours, while the sea-ice emulator advances the ice state monthly. For $140$ years of unforced integration, FASST maintains a stable global-mean climate without SST restoring, with post-transient global-mean SST of $291.30 \pm 0.22\mathrm{K}$ compared with $291.25 \pm 0.10\mathrm{K}$ in CESM$2$ piControl. FASST also captures interannual Niño-$3.4$ variability, although with weaker amplitude than CESM ($0.62\mathrm{K}$ versus $1.02\mathrm{K}$). These results demonstrate that a stateless learned atmosphere can sustain stable, free-running coupled climate simulations over century-scale integrations.</span> <span class="abstract-toggle" data-id="2610.36297">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.36297v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.36297v1) · [:material-content-copy: BibTeX](../../bibtex/2610.36297.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a> <a class="md-tag" href="/explore/?t=efficiency" data-tag="efficiency">Efficiency</a> <a class="md-tag" href="/explore/?t=monthly" data-tag="monthly">Monthly</a>
-    { .paper-tags }
-
--   #### Application of Artificial Intelligence in the Management of Climate Change-Related Health Issues in Africa { #2610.35294 }
-
-    *Peter Kokol, Martha Kachweka, Helena Blazun Vosner, Samuel Chol Buol, Jernej Zavrsnik et al.* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.35294">While climate change disproportionately impacts African public health, AI predictive modeling remains heavily constrained. Using a Synthetic Knowledge Synthesis approach and VOSviewer, we conducted a...</span><span class="abstract-full" id="full-2610.35294" hidden>While climate change disproportionately impacts African public health, AI predictive modeling remains heavily constrained. Using a Synthetic Knowledge Synthesis approach and VOSviewer, we conducted a bibliometric analysis of Scopus-indexed literature, comparing Global and African corpora. Network analysis reveals stark divergences: global research emphasizes complex, predictive models for planetary health, whereas African research focuses on localized, reactive solutions for immediate infectious disease triage. Severe structural barriers in Africa, including compute deficits, data silos, and energy instability, hinder advanced AI scaling. Ultimately, international funding must shift from siloed pilot projects toward building foundational digital infrastructure and localized AI frameworks.</span> <span class="abstract-toggle" data-id="2610.35294">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.35294v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.35294v1) · [:material-content-copy: BibTeX](../../bibtex/2610.35294.bib){ .bibtex-link }
-    { .paper-links }
-
--   #### Disentangling forced and internal components in observed climate evolution using spatiotemporal deep learning { #2610.28219 }
-
-    *Parvathi Kooloth, Wenyu Zhou, L. Ruby Leung, Shang-Ping Xie, Hailong Wang, Qiang Fu* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.28219">Attribution of observed historical climate evolution to externally forced change and internal variability is fundamental to understanding climate change and evaluating climate models. Yet such...</span><span class="abstract-full" id="full-2610.28219" hidden>Attribution of observed historical climate evolution to externally forced change and internal variability is fundamental to understanding climate change and evaluating climate models. Yet such attribution remains challenging because the forced response is intertwined with internal variability in observations. Here, we develop a convolutional long short-term memory network (ConvLSTM) to disentangle these two components. Trained and evaluated using large-ensemble simulations from multiple climate models, ConvLSTM consistently outperforms existing model-based, statistical, and machine-learning approaches. Applying ConvLSTM to observations reveals an evolving spatial pattern of the forced response and substantial contributions from internal variability to recent multidecadal climate trends. For several key climate features whose attribution remains debated, ConvLSTM indicates that internal variability amplified the forced reversal of Atlantic interhemispheric temperature asymmetry, dominated the observed La Niña-like warming pattern over the equatorial Pacific and the associated precipitation decline over southwestern North America since 1980, and modulated Arctic amplification around its nearly constant threefold forced value. Comparison between the ConvLSTM-estimated and model-simulated forced responses reveals broadly consistent patterns but also important discrepancies, with climate models simulating stronger Northern Hemisphere warming, weaker subtropical high intensification, and smaller land precipitation declines. Overall, ConvLSTM provides a robust framework for attributing historical climate evolution and evaluating the fidelity of climate models</span> <span class="abstract-toggle" data-id="2610.28219">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.28219v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.28219v1) · [:material-content-copy: BibTeX](../../bibtex/2610.28219.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=recurrent-networks" data-tag="recurrent-networks">Recurrent networks</a>
-    { .paper-tags }
-
--   #### Energy-Aware Earth System Science: A Community Roadmap { #2610.23216 }
-
-    *Ioana Colfescu, Annalisa Bracco, Kara Moraw, Chen Lu, Michael Bareford, Tom Beucler et al.* · Oct 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2610.23216">Earth system models underpin the evidence that informs net-zero policy, yet their energy demands are rarely considered when judging model quality. Using archived output from 159 models spanning five...</span><span class="abstract-full" id="full-2610.23216" hidden>Earth system models underpin the evidence that informs net-zero policy, yet their energy demands are rarely considered when judging model quality. Using archived output from 159 models spanning five generations of the Coupled Model Intercomparison Project (CMIP), we show that model error has fallen at a constant rate of 13.5 per cent per doubling of compute since 1995. Halving CMIP6 error would require 28 times more compute. Improvements are uneven, with sea-level pressure and surface air temperature errors declining 3.5-fold and 2.7-fold since CMIP1, but precipitation error by only 7 per cent. Machine-learning weather models match or exceed operational forecast skill at a fraction of the runtime, but none publishes measured energy, and including training changes how they rank. We propose a skill-energy framework that combines an empirical Pareto front with a ranking score. These findings argue for standardised reporting of energy use and performance ahead of CMIP8.</span> <span class="abstract-toggle" data-id="2610.23216">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2610.23216v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2610.23216v1) · [:material-content-copy: BibTeX](../../bibtex/2610.23216.bib){ .bibtex-link }
-    { .paper-links }
-
-    <a class="md-tag" href="/explore/?t=evaluation" data-tag="evaluation">Evaluation</a> <a class="md-tag" href="/explore/?t=energy" data-tag="energy">Energy</a>
     { .paper-tags }
 
 </div>

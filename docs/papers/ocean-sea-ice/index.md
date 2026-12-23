@@ -8,11 +8,24 @@ hide:
 
 # Ocean & Sea Ice
 
-<p class="page-meta" markdown="span">98 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">99 papers · page 1 of 4 · <a href="../../bib/ocean-sea-ice.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2 { #2612.27511 }
+
+    *James P. C. Duncan, Troy Arcomano, Spencer K. Clark, Elynn Wu, Brian Henn, Anna Kwa et al.* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.27511">Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models....</span><span class="abstract-full" id="full-2612.27511" hidden>Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set. In fully coupled abrupt 4xCO2 simulations we show that SamudrACE2 approximately matches CM4.0's atmosphere and ocean response in 90-day rollouts. This is enabled by three key updates in SamudrACE2: 1) Combined training on pre-industrial control and 1%-increasing CO2 simulation outputs as well as training SamudrACE2's atmosphere component following Clark et al. (2026) to disentangle the effects of sea surface temperature and CO2. 2) Modifying SamudrACE2's ocean component to use residual prediction of the 3D potential temperature, resulting in a more accurate ocean thermodynamic evolution. 3) Enforcing global energy conservation via temperature corrections in both the atmosphere and the ocean, where the correction balances the energy flux at the ocean surface. Together these developments represent a new milestone in coupled global climate model emulation on the path toward CMIP DECK-readiness. However, deviations emerge in a 150-year abrupt 4xCO2 run, particularly in the vertical distribution of ocean heat uptake. During the first 20 years, SamudrACE2 warms the upper 300 m of the ocean too slowly and places excess heat between 300 m and 2000 m, suggesting that additional innovation may be necessary in training data, model architecture, and/or physical constraints for best generalizability.</span> <span class="abstract-toggle" data-id="2612.27511">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.27511v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.27511v1) · [:material-content-copy: BibTeX](../../bibtex/2612.27511.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=global" data-tag="global">Global</a>
+    { .paper-tags }
 
 -   #### High ENSO Self-Predictability in CM4-Trained SamudrACE Does Not Translate into Better Forecast Skill { #2612.09865 }
 
@@ -378,16 +391,6 @@ hide:
 
     <a class="md-tag" href="/explore/?t=evaluation" data-tag="evaluation">Evaluation</a>
     { .paper-tags }
-
--   #### What's in the latent space? Exploring coupled tropical Pacific variability within a Multi-branch $β$-Variational Autoencoder { #2604.07137 }
-
-    *Emily F. Wisinski, Maria J. Molina, Kyle J. C. Hall, Hannah Bao, Salil Mahajan, Nan Rosenbloom et al.* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.07137">What is encoded in the latent space of a multi-branch $β$-variational autoencoder ($β$-VAE) trained on coupled tropical Pacific climate fields? To answer this question, we assess the reconstruction...</span><span class="abstract-full" id="full-2604.07137" hidden>What is encoded in the latent space of a multi-branch $β$-variational autoencoder ($β$-VAE) trained on coupled tropical Pacific climate fields? To answer this question, we assess the reconstruction skill and physical interpretability of the latent space of a multi-branch $β$-VAE trained on sea surface temperature, ocean heat content, and outgoing longwave radiation across the tropical Pacific from a 500-year preindustrial control simulation. The model generalizes well, with only modest degradation from training to test performance, and preserves the dominant basin-scale structure of all three fields. Latent-space diagnostics show that variability is organized unevenly across dimensions: sea surface temperature is concentrated in a smaller subset of latent dimensions, whereas ocean heat content and outgoing longwave radiation are more broadly distributed across multiple dimensions. Comparisons with conventional tropical Pacific diagnostics further show that several latent dimensions align with known El Niño and La Niña variability, while others capture related coupled ocean-atmosphere variability on decadal or longer timescales. Sensitivity experiments and latent traversals identify dimensions associated with eastern-Pacific-like, central-Pacific-like, coastal, subsurface-dominant, and atmosphere-dominant variability. Together, these results show that the multi-branch $β$-variational autoencoder yields a skillful and physically informative reduced representation of coupled tropical Pacific variability.</span> <span class="abstract-toggle" data-id="2604.07137">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.07137v2) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.07137v2) · [:material-content-copy: BibTeX](../../bibtex/2604.07137.bib){ .bibtex-link }
-    { .paper-links }
 
 </div>
 

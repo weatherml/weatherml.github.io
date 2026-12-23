@@ -8,11 +8,24 @@ hide:
 
 # Air Quality & Composition
 
-<p class="page-meta" markdown="span">81 papers · page 1 of 3 · <a href="../../bib/air-quality-composition.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">82 papers · page 1 of 3 · <a href="../../bib/air-quality-composition.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### A Divergence-Based Gaussian Process Framework For Emission Quantification And Uncertainty Estimation From Synthetic Satellite Observations { #2612.37073 }
+
+    *Anssi Koskinen, Janne Nurmela, Teemu Härkönen, Johanna Tamminen* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.37073">In this work, we present a divergence-based Gaussian process framework for quantifying emissions from point sources using satellite observations of atmospheric carbon dioxide (CO2) column...</span><span class="abstract-full" id="full-2612.37073" hidden>In this work, we present a divergence-based Gaussian process framework for quantifying emissions from point sources using satellite observations of atmospheric carbon dioxide (CO2) column concentrations. The method is based on Gauss's divergence theorem, which relates total emissions within a region to the spatially integrated divergence of the atmospheric CO2 flux. The wind and concentration fields are modeled using Gaussian processes, enabling estimation of concentration gradients and the resulting CO2 flux divergence through analytical differentiation. The resulting framework provides probabilistic estimates of CO2 emissions from individual satellite overpasses together with principled uncertainty quantification. The method is evaluated using synthetic CO2 observations from the upcoming CO2 Monitoring (CO2M) constellation. The estimated emissions are comparable in accuracy to established methods, with a small negative bias of approximately 1 Mt/yr. The estimated uncertainties yield reliable intervals: around 68 % and 95 % of the true emissions fall within one- and two-standard-deviation intervals, respectively. Natural extensions of the framework include, for example, incorporating observations of co-emitted nitrogen dioxide (NO2) into the model. Furthermore, since our approach yields spatially continuous emission fields, it could be combined with time-domain filtering to estimate emissions continuously over time. An important next step is to apply the method to real satellite observations.</span> <span class="abstract-toggle" data-id="2612.37073">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.37073v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.37073v1) · [:material-content-copy: BibTeX](../../bibtex/2612.37073.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=classical-ml" data-tag="classical-ml">Classical ML</a> <a class="md-tag" href="/explore/?t=uncertainty-ensembles" data-tag="uncertainty-ensembles">Uncertainty & ensembles</a>
+    { .paper-tags }
 
 -   #### Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars { #2612.20405 }
 
@@ -369,16 +382,6 @@ hide:
 
     <a class="md-tag" href="/explore/?t=physics-ml-hybrid" data-tag="physics-ml-hybrid">Physics–ML hybrid</a>
     { .paper-tags }
-
--   #### Style-Based Neural Architectures for Real-Time Weather Classification { #2604.18251 }
-
-    *Hamed Ouattara, Pascal Houssam Salmane, Pierre Duthon, Frédéric Bernardin, Omar Ait Aider* · Apr 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2604.18251">In this paper, we present three neural network architectures designed for real-time classification of weather conditions (sunny, rain, snow, fog) from images. These models, inspired by recent...</span><span class="abstract-full" id="full-2604.18251" hidden>In this paper, we present three neural network architectures designed for real-time classification of weather conditions (sunny, rain, snow, fog) from images. These models, inspired by recent advances in style transfer, aim to capture the stylistic elements present in images. One model, called "Multi-PatchGAN", is based on PatchGANs used in well-known architectures such as Pix2Pix and CycleGAN, but here adapted with multiple patch sizes for detection tasks. The second model, "Truncated ResNet50", is a simplified version of ResNet50 retaining only its first nine layers. This truncation, determined by an evolutionary algorithm, facilitates the extraction of high-frequency features essential for capturing subtle stylistic details. Finally, we propose "Truncated ResNet50 with Gram Matrix and Attention", which computes Gram matrices for each layer during training and automatically weights them via an attention mechanism, thus optimizing the extraction of the most relevant stylistic expressions for classification. These last two models outperform the state of the art and demonstrate remarkable generalization capability on several public databases. Although developed for weather detection, these architectures are also suitable for other appearance-based classification tasks, such as animal species recognition, texture classification, disease detection in medical imaging, or industrial defect identification.</span> <span class="abstract-toggle" data-id="2604.18251">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2604.18251v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2604.18251v1) · [:material-content-copy: BibTeX](../../bibtex/2604.18251.bib){ .bibtex-link }
-    { .paper-links }
 
 </div>
 

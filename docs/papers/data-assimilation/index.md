@@ -8,11 +8,24 @@ hide:
 
 # Data Assimilation
 
-<p class="page-meta" markdown="span">87 papers · page 1 of 3 · <a href="../../bib/data-assimilation.bib" download>:material-download: BibTeX for this topic</a></p>
+<p class="page-meta" markdown="span">88 papers · page 1 of 3 · <a href="../../bib/data-assimilation.bib" download>:material-download: BibTeX for this topic</a></p>
 
 </div>
 
 <div class="grid cards" markdown>
+
+-   #### Sequential Data Assimilation using Rolling Diffusion Models with Editable History { #2612.37501 }
+
+    *Weibin Chen, Taos Transue, Bohan Chen, Hong Zhang, Bao Wang, So Takao* · Dec 2026
+    { .paper-meta }
+
+    <span class="abstract-snippet" id="snip-2612.37501">Data assimilation (DA) combines dynamical models with observations to estimate the hidden states of complex systems. Classical methods such as the ensemble Kalman filter struggle under highly...</span><span class="abstract-full" id="full-2612.37501" hidden>Data assimilation (DA) combines dynamical models with observations to estimate the hidden states of complex systems. Classical methods such as the ensemble Kalman filter struggle under highly non-Gaussian dynamics, while existing diffusion-based approaches are either fixed-window smoothers or bias-prone online filters. We introduce Rolling Diffusion Data Assimilation (RDA), which uses rolling diffusion models for forecasting, and assimilating data sequentially by guiding the denoising process with observations. Additionally, we propose a new rolling diffusion architecture with editable history blocks that can revise past frames as new observations arrive. For an idealized version with exact conditional denoising, our analysis identifies the limiting window posterior and bounds its discrepancy from the full filtering distribution under strong mixing. Across a range of nonlinear dynamical systems, from low-dimensional chaotic dynamics to high-dimensional geophysical settings, RDA matches or outperforms both classical and ML-based filtering methods, especially under sparse and nonlinear observations. Code is available at https://github.com/totony4real/RDA.</span> <span class="abstract-toggle" data-id="2612.37501">more</span>
+
+    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2612.37501v1) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2612.37501v1) · [:fontawesome-brands-github: Code](https://github.com/totony4real/RDA) · [:material-content-copy: BibTeX](../../bibtex/2612.37501.bib){ .bibtex-link }
+    { .paper-links }
+
+    <a class="md-tag" href="/explore/?t=diffusion-flow-matching" data-tag="diffusion-flow-matching">Diffusion & flow matching</a>
+    { .paper-tags }
 
 -   #### Chromatic Gibbs Sampling for Long-Range Data Assimilation { #2612.07667 }
 
@@ -372,16 +385,6 @@ hide:
 
     <a class="md-tag" href="/explore/?t=cnn-u-net" data-tag="cnn-u-net">CNN / U-Net</a>
     { .paper-tags }
-
--   #### Convergence Analysis of a Fully Discrete Observer For Data Assimilation of the Barotropic Euler Equations { #2603.10962 }
-
-    *Aidan Chaumet, Jan Giesselmann* · Mar 2026
-    { .paper-meta }
-
-    <span class="abstract-snippet" id="snip-2603.10962">We study the convergence of a discrete Luenberger observer for the barotropic Euler equations in one dimension, for measurements of the velocity only. We use a mixed finite element method in space...</span><span class="abstract-full" id="full-2603.10962" hidden>We study the convergence of a discrete Luenberger observer for the barotropic Euler equations in one dimension, for measurements of the velocity only. We use a mixed finite element method in space and implicit Euler integration in time. We use a modified relative energy technique to show an error bound comparing the discrete observer to the original system's solution. The bound is the sum of three parts: an exponentially decaying part, proportional to the difference in initial value, a part proportional to the grid sizes in space and time and a part that is proportional to the size of the measurement errors as well as the nudging parameter. The proportionality constants of the second and third parts are independent of time and grid sizes. To the best of our knowledge, this provides the first error estimate for a discrete observer for a quasilinear hyperbolic system, and implies uniform-in-time accuracy of the discrete observer for long-time simulations.</span> <span class="abstract-toggle" data-id="2603.10962">more</span>
-
-    [:material-file-document-outline: arXiv](https://arxiv.org/abs/2603.10962v2) · [:material-file-pdf-box: PDF](https://arxiv.org/pdf/2603.10962v2) · [:material-content-copy: BibTeX](../../bibtex/2603.10962.bib){ .bibtex-link }
-    { .paper-links }
 
 </div>
 
