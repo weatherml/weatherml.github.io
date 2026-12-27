@@ -5,7 +5,57 @@
   <link href="https://weatherml.github.io/"/>
   <link rel="self" href="https://weatherml.github.io/feed.xml"/>
   <id>https://weatherml.github.io/</id>
-  <updated>2026-12-23T20:34:20Z</updated>
+  <updated>2026-12-27T05:05:26Z</updated>
+  <entry>
+    <title>Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</title>
+    <link href="https://arxiv.org/abs/2612.40160"/>
+    <link rel="related" href="https://weatherml.github.io/papers/post-processing/#2612.40160"/>
+    <id>https://arxiv.org/abs/2612.40160</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>Levi Harris, Danish Mansoor, Auroop Ganguly</name></author>
+    <category term="Post-processing"/>
+    <summary>Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.</summary>
+  </entry>
+  <entry>
+    <title>OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction</title>
+    <link href="https://arxiv.org/abs/2612.39547"/>
+    <link rel="related" href="https://weatherml.github.io/papers/other/#2612.39547"/>
+    <id>https://arxiv.org/abs/2612.39547</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>Zuchuan Li, Kaishan Song, Changyou Chen, Yibin Huang, Weiyi Tang, Weilei Wang</name></author>
+    <category term="Other"/>
+    <summary>Learning from sparse labeled data remains a central challenge in machine learning. While large-scale pretraining has driven major advances in domains such as computer vision and natural language processing, its potential for scientific data remains largely unexplored. We introduce Ocean Masked Autoencoders (OcMAE), a self-supervised framework that learns representations from large-scale satellite observations spanning 2003-2023 to improve downstream prediction tasks in ocean biogeochemistry. OcMAE incorporates two key components. First, it discretizes continuous satellite observations into bins, facilitating representation learning while naturally accommodating missing values. Second, it leverages large-scale satellite observations for self-supervised pretraining, enabling the model to learn informative representations of underlying biogeochemical processes. We establish a connection between masked reconstruction and the tracer transport equation, providing a physical interpretation of the learned representations and their relevance to ocean biogeochemical processes. We evaluate OcMAE on nine downstream tasks spanning different levels of data availability and complexity. OcMAE outperforms strong baselines, including random forests (RF), extreme gradient boosting (XGB), and tabular prior-data fitted networks (TabPFN), on three tasks. However, RF and XGB remain competitive and achieve better performance on certain downstream tasks, such as net primary production (NPP). These results demonstrate that large-scale self-supervised pretraining on satellite observations can improve predictive performance on selected ocean biogeochemistry tasks. We hope this work provides a useful baseline and stimulates further research into improving global ocean biogeochemical predictions through transferable representations learned from abundant unlabeled scientific data.</summary>
+  </entry>
+  <entry>
+    <title>Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather</title>
+    <link href="https://arxiv.org/abs/2612.38912"/>
+    <link rel="related" href="https://weatherml.github.io/papers/global-models/#2612.38912"/>
+    <id>https://arxiv.org/abs/2612.38912</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>Shijin Yuan, Ao Li, Bin Mu, Bo Qin, Tianyu Shen, Yuxuan Chen, Xingzhou Wang</name></author>
+    <category term="Global Models"/>
+    <summary>Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures. This requirement challenges existing global AI weather forecasting models and motivates the development of high-resolution regional models. Here, we constructed a 0.1° dataset through dynamical downscaling and developed Tianxing-RHRES, a regional AI model that efficiently integrates information associated with cross-scale energy transport to predict atmospheric states at 0.1° spatial resolution and 6-h intervals. Compared with ERA5, the downscaled dataset better represents extreme weather events and fine-scale atmospheric structures. Tianxing-RHRES outperforms Aurora and IFS-HRES for most variables and lead times and better reproduces the intensity and structural evolution of typhoons, heatwaves, Meiyu fronts and Northeast China cold vortices. Background feature-replacement experiments reveal that Tianxing-RHRES adaptively captures the large-scale circulation features, fine-scale local signals and energy cascade processes linking them required for accurate prediction of extreme-event intensity. These findings demonstrate that high-quality data are a prerequisite for skillful AI weather prediction, while more appropriate modeling strategies can further enhance forecast skill.</summary>
+  </entry>
+  <entry>
+    <title>Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation</title>
+    <link href="https://arxiv.org/abs/2612.38227"/>
+    <link rel="related" href="https://weatherml.github.io/papers/data-assimilation/#2612.38227"/>
+    <id>https://arxiv.org/abs/2612.38227</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>Melissa Adrian, Dibyajyoti Chakraborty, Laura Dailey, Himanshu Singh, Steven J. Greybush, Ricardo Todling, Romit Maulik</name></author>
+    <category term="Data Assimilation"/>
+    <summary>Generative modeling approaches have shown success in emulating physical systems at high resolutions. The atmospheric sciences have particularly seen the successes of generative modeling for short-term weather predictions. With these computationally efficient generative models, large ensembles can be quickly generated, which has vast implications for accelerating ensemble-based data assimilation. In this work, we draw upon the successes of generative modeling approaches for weather prediction to build a diffusion-based generative model that constructs ensembles of 6-hourly forecasts for use in data assimilation. The present work is particularly focused on using the generated ensemble to estimate flow-dependent background error covariance required in hybrid ensemble-variational assimilation procedures. This work demonstrates that 1) our diffusion model can effectively emulate the atmospheric dynamics underlying NASA's GEOS-IT dataset at operational resolution (72 pressure levels on 0.5 $\times$ 0.625 degree resolution for one surface and five vertically-varying fields), 2) the generated ensemble is able to construct reasonable analysis increments, compared against those from NASA's GEOS-FP ensemble backgrounds, and 3) flow-dependent background covariance constructed from our diffusion-based ensembles can effectively be used in a large-scale data assimilation setting when assimilating realistic, synthetically-generated observations. This work provides preliminary evidence towards successful integration of AI-based flow-dependent covariances in operational data assimilation systems.</summary>
+  </entry>
+  <entry>
+    <title>Generative sea ice forecasting with data-driven weather ensembles</title>
+    <link href="https://arxiv.org/abs/2612.37961"/>
+    <link rel="related" href="https://weatherml.github.io/papers/global-models/#2612.37961"/>
+    <id>https://arxiv.org/abs/2612.37961</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>Andrew McDonald, Jonathan Smith, J. Scott Hosking, Andrew Fleming, Richard E. Turner</name></author>
+    <category term="Global Models"/>
+    <summary>Ships in polar waters plan their routes around and among sea ice features that can shift by several kilometres overnight. Yet operational high-resolution sea ice forecasts are scarce, often deterministic and mostly limited to the Arctic, leaving ships outside well-travelled waters largely in the dark. Here we present Nilas, a generative flow matching model that produces 16-member, 15-day ensemble forecasts of daily sea ice concentration at 6.25 km resolution. Trained on two decades of satellite sea ice observations and atmospheric reanalysis, Nilas is driven at inference time by an AI weather ensemble and runs in minutes on a single GPU. Over two years of forecasts in the Barents and Weddell regions, Nilas reduces the continuous ranked probability score (CRPS) by 29-57% relative to operational systems when verified against the satellite retrievals on which it is trained. Verified against independent ice charts in the Barents region, its CRPS is lower than that of every physics-based system. Individual ensemble members there stay sharp, retaining 88% of the observed ice-edge length at day 10 compared with 51% for a deterministic machine learning baseline. An early version of Nilas was used aboard the RRS Sir David Attenborough in December 2025; routes planned retrospectively on Nilas forecasts for a key passage of that cruise would have saved up to 11 hours and 21 tonnes of fuel compared with routes planned on the latest satellite observations. Weather forcing in Nilas reduces forecast error by up to a third compared with a model trained only on ice, and the weather model used for forcing can be exchanged without retraining. Our findings underscore the wider potential for a modular approach to data-driven Earth system modelling, in which a small, specialised model draws on AI weather forecasts to predict another weather-driven component.</summary>
+  </entry>
   <entry>
     <title>Sequential Data Assimilation using Rolling Diffusion Models with Editable History</title>
     <link href="https://arxiv.org/abs/2612.37501"/>
@@ -455,55 +505,5 @@
     <author><name>Moein Darman, Dorian S. Abbot, Ashesh Chattopadhyay</name></author>
     <category term="Other"/>
     <summary>We study gray swan regime transitions in a diffusion emulator of the Holton-Mass stratospheric model, a rough proxy for sudden stratospheric warming state transitions. If the emulator is trained without data in the transition region, it cannot produce transitions through direct sampling (rollout) or initial condition optimization. We show that it is possible to force the emulator to produce gray swan transitions by minimizing the Onsager-Machlup action over a trajectory. In the transition region the optimized path resembles true trajectories, with some expected deviation given that it was not trained there. Our results suggest that minimizing the Onsager--Machlup action can be used to generate plausible gray swan events in a diffusion emulator, although their physical fidelity will be somewhat limited in regions with limited training data. This method should be applicable to diffusion-based operational atmospheric emulators.</summary>
-  </entry>
-  <entry>
-    <title>ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse</title>
-    <link href="https://arxiv.org/abs/2612.09233"/>
-    <link rel="related" href="https://weatherml.github.io/papers/remote-sensing/#2612.09233"/>
-    <id>https://arxiv.org/abs/2612.09233</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Pouya Shaeri, Yasaman Mohammadpour, Ariane Middel</name></author>
-    <category term="Remote Sensing"/>
-    <summary>Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval corpus. After cleaning, deduplication, and temporal alignment, 62,592 contemporary posts are integrated with the static corpus, yielding a 252,413-record extended corpus. The static-only model drops to 0.214 mean macro-F1 on contemporary 2026 data and exhibits majority-class prediction collapse, including negative Cohen's kappa on two tasks. Incorporating the contemporary multi-platform data raises mean macro-F1 on the 2026 evaluation subset to 0.724 while preserving performance on the original static benchmarks (0.779 vs. 0.783). These results show that robust extreme-event discourse analysis is not only a modeling problem but also a data-centric Big Data problem involving multi-source acquisition, heterogeneous schema integration, evolving distributions, and annotation veracity.</summary>
-  </entry>
-  <entry>
-    <title>A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa</title>
-    <link href="https://arxiv.org/abs/2612.08729"/>
-    <link rel="related" href="https://weatherml.github.io/papers/post-processing/#2612.08729"/>
-    <id>https://arxiv.org/abs/2612.08729</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Rogers Mukiibi, Jan Mikelson</name></author>
-    <category term="Post-processing"/>
-    <summary>Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance on satellite-based GHI estimates. Such estimates have been shown to contain substantial bias, which significantly compromises PV project bankability. To address this challenge, we introduce a machine learning framework for GHI bias correction. The method uses a Random Forest model trained on ground measurements from 21 African sites. By integrating multi-scale satellite GHI estimates (NASA CERES, CAMS) alongside atmospheric and topographical variables (MERRA-2) as input features, the model directly predicts local GHI, effectively overriding the systematic biases of the raw satellite data. Validated on an independent network of 53 Ugandan stations, the bias-corrected GHI substantially outperforms uncorrected products. The model achieved an RMSE of $0.582\ \mathrm{kWh\,m^{-2}\,d^{-1}}$, compared with $0.713\ \mathrm{kWh\,m^{-2}\,d^{-1}}$ (NASA CERES), representing an 18.4\% error reduction. These results confirm that machine learning correction strengthens the reliability of satellite-based solar resource assessments in data-scarce regions.</summary>
-  </entry>
-  <entry>
-    <title>A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test</title>
-    <link href="https://arxiv.org/abs/2612.08463"/>
-    <link rel="related" href="https://weatherml.github.io/papers/global-models/#2612.08463"/>
-    <id>https://arxiv.org/abs/2612.08463</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>William Yik, Dale Durran, Akshay Subramaniam, Clément Bouvier</name></author>
-    <category term="Global Models"/>
-    <summary>Machine learning weather prediction (MLWP) models have revolutionized weather forecasting, matching or exceeding the skill of the best traditional, physics-based models, and there is growing interest in using them for climate prediction. Unlike weather prediction, however, climate prediction requires a model to generalize beyond its training data, which requires it to have internalized fundamental atmospheric dynamics rather than simply the historical weather of Earth. Here, we show that DLESyM, a deep learning Earth system model trained solely on historical ERA5 reanalysis, has learned dynamics which transfer to an idealized aquaplanet it has never seen. We use the moist aquaplanet baroclinic wave test of Bouvier et al. (2024), with its analytically derived initial state, as a far out-of-distribution testbed. DLESyM maintains the zonally uniform aquaplanet state and propagates a small perturbation into a baroclinic wave which closely matches that of an ensemble of OpenIFS simulations. In contrast, other MLWP models revert to ERA5-like conditions with continental imprinting or become numerically unstable. DLESyM achieves this while remaining competitive with IFS HRES in medium-range forecasts and producing a plausible response to a uniform 4 K increase in sea surface temperature. We attribute its generalization to its minimal location information, with physical constraints removing a drift in global mass. Adding a positional embedding to DLESyM improves its weather skill but imprints the continents of Earth onto the aquaplanet. Our results highlight the role that idealized tests can play in probing the learned physics of MLWP models alongside real world evaluations.</summary>
-  </entry>
-  <entry>
-    <title>Explainable Image and Weather Fusion with a Calibrated Agentic Verifier for Field Plant Disease Diagnosis</title>
-    <link href="https://arxiv.org/abs/2612.08154"/>
-    <link rel="related" href="https://weatherml.github.io/papers/other/#2612.08154"/>
-    <id>https://arxiv.org/abs/2612.08154</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>P. W. D. M. K. Thushari, M. A. Fathima Azka, M. S. Suhail Razeeth, Thilini Bhagya, M. M. Mohamed Mufassirin</name></author>
-    <category term="Other"/>
-    <summary>Deep learning models identify plant diseases accurately on laboratory images, but their accuracy falls on field photographs and their explanations are rarely tested. This study presents an explainable framework that fuses leaf images with weather context and verifies each diagnosis. PlantVillage and PlantDoc images were paired with real NASA POWER weather records under a controlled coupling strength. A sensor-guided gated multimodal fusion network (SG-GMF) was trained, and Grad-CAM, LayerCAM and SHAP explanations were scored with quantitative faithfulness metrics. A LangGraph agent used calibrated confidence and retrieved disease knowledge to accept or abstain. Laboratory accuracy reached 99.0% to 99.5%, but field accuracy after laboratory training was 27.1% to 42.4%. SG-GMF raised ConvNeXt field accuracy from 36.4% to 41.0%. Field calibration reduced calibration error from 0.35 to 0.07. Accepted diagnoses were 93% correct against 60% for abstained cases. Saliency leaf focus did not predict correctness, so reliable field diagnosis depends on calibrated abstention.</summary>
-  </entry>
-  <entry>
-    <title>Chromatic Gibbs Sampling for Long-Range Data Assimilation</title>
-    <link href="https://arxiv.org/abs/2612.07667"/>
-    <link rel="related" href="https://weatherml.github.io/papers/data-assimilation/#2612.07667"/>
-    <id>https://arxiv.org/abs/2612.07667</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author><name>Fanny Bodart, Gérôme Andry, François Rozet, Gilles Louppe</name></author>
-    <category term="Data Assimilation"/>
-    <summary>Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state estimation, training generative models directly can be prohibitively expensive. The standard alternative is to compose models with short time horizons at inference. Existing composition methods, however, fail to sample from the target assimilation distribution, either due to approximations or intrinsic flaws. Drawing from the Gibbs sampling and graphical model literature, we introduce GiBBS, an iterative method for composing Markov-local generative models that provably converges to the target distribution under reasonable assumptions. We validate and ablate our method on the classical Ornstein-Uhlenbeck system, before scaling it to high-dimensional Kuramoto-Sivashinsky and turbulent Navier-Stokes systems. Across these experiments, GiBBS consistently and substantially improves upon its initial guess in few (1-16) cycles, highlighting its potential for operational assimilation.</summary>
   </entry>
 </feed>

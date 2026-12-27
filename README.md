@@ -60,13 +60,15 @@ uv run python src/build_pages.py
 
 <!-- PAPERS_START -->
 
-## Papers (1770)
+## Papers (1775)
 
 Newest first.
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (425)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/global-models/">Global Models</a></b> (427)</summary>
 
+- **Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather** (Dec 2026) - [arXiv:2612.38912](https://arxiv.org/abs/2612.38912v1)
+- **Generative sea ice forecasting with data-driven weather ensembles** (Dec 2026) - [arXiv:2612.37961](https://arxiv.org/abs/2612.37961v1)
 - **Representational Similarity Across AI Weather Models** (Dec 2026) - [arXiv:2612.30599](https://arxiv.org/abs/2612.30599v1)
 - **Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic)** (Dec 2026) - [arXiv:2612.26768](https://arxiv.org/abs/2612.26768v1)
 - **AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System** (Dec 2026) - [arXiv:2612.23267](https://arxiv.org/abs/2612.23267v1)
@@ -824,8 +826,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/post-processing/">Post-processing</a></b> (30)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/post-processing/">Post-processing</a></b> (31)</summary>
 
+- **Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS** (Dec 2026) - [arXiv:2612.40160](https://arxiv.org/abs/2612.40160v1)
 - **Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives** (Dec 2026) - [arXiv:2612.16160](https://arxiv.org/abs/2612.16160v1)
 - **A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa** (Dec 2026) - [arXiv:2612.08729](https://arxiv.org/abs/2612.08729v1)
 - **Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset** (Dec 2026) - [arXiv:2612.04729](https://arxiv.org/abs/2612.04729v1)
@@ -860,8 +863,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/data-assimilation/">Data Assimilation</a></b> (88)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/data-assimilation/">Data Assimilation</a></b> (89)</summary>
 
+- **Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation** (Dec 2026) - [arXiv:2612.38227](https://arxiv.org/abs/2612.38227v1)
 - **Sequential Data Assimilation using Rolling Diffusion Models with Editable History** (Dec 2026) - [arXiv:2612.37501](https://arxiv.org/abs/2612.37501v1)
 - **Chromatic Gibbs Sampling for Long-Range Data Assimilation** (Dec 2026) - [arXiv:2612.07667](https://arxiv.org/abs/2612.07667v1)
 - **CRPS-Var: Variational data assimilation of noisy and extremely sparse observations** (Dec 2026) - [arXiv:2612.06593](https://arxiv.org/abs/2612.06593v1)
@@ -1659,8 +1663,9 @@ Newest first.
 </details>
 
 <details>
-<summary><b><a href="https://weatherml.github.io/papers/other/">Other</a></b> (242)</summary>
+<summary><b><a href="https://weatherml.github.io/papers/other/">Other</a></b> (243)</summary>
 
+- **OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction** (Dec 2026) - [arXiv:2612.39547](https://arxiv.org/abs/2612.39547v1)
 - **GUST: Graph-Guided Continual Adaptation of Weather and Climate Foundation Models** (Dec 2026) - [arXiv:2612.36999](https://arxiv.org/abs/2612.36999v1)
 - **Abstention-Aware Veracity Annotation of Multimodal Climate Posts** (Dec 2026) - [arXiv:2612.34175](https://arxiv.org/abs/2612.34175v1)
 - **DENFIS-Informed Reanalysis-Based Wind Speed Forecasting for MPPT Control** (Dec 2026) - [arXiv:2612.31739](https://arxiv.org/abs/2612.31739v1)
